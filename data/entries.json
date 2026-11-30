@@ -1,6 +1,24 @@
 {
- "generated_at": "2026-11-29 12:26 UTC",
+ "generated_at": "2026-11-30 14:16 UTC",
  "entries": [
+  {
+   "date": "2026-11-29",
+   "ts": 1795976141,
+   "title": "Defending against ARTEX with Microsoft Perception",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes.",
+   "status": "",
+   "tags": [
+    "Frontier AI models",
+    "Supply chain attack"
+   ]
+  },
   {
    "date": "2026-11-26",
    "ts": 1795652214,
@@ -5600,21 +5618,6 @@
     "ERP",
     "Microsoft Copilot"
    ]
-  },
-  {
-   "date": "2026-11-05",
-   "ts": 1793898614,
-   "title": "New investments to reduce on-premises security risk",
-   "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/new-investments-to-reduce-on-premises-security-risk/4570381",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "We\u2019re announcing a new on-premises security initiative, bringing together guidance, migration, and product investments.",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-11-05",
