@@ -1,6 +1,41 @@
 {
- "generated_at": "2026-12-01 14:34 UTC",
+ "generated_at": "2026-12-01 21:52 UTC",
  "entries": [
+  {
+   "date": "2026-12-01",
+   "ts": 1796145980,
+   "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
+   "url": "https://azure.microsoft.com/updates?id=582081",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "Databases",
+    "Azure Database for MySQL",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796144400,
+   "title": "Microsoft named a Leader in the first-ever Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "\u200bWe\u2019re honored that Microsoft has been named a Leader in the inaugural Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems.",
+   "status": "",
+   "tags": [
+    "Gartner Magic Quadrant"
+   ]
+  },
   {
    "date": "2026-11-30",
    "ts": 1796082975,
@@ -322,6 +357,23 @@
   },
   {
    "date": "2026-11-30",
+   "ts": 1796065200,
+   "title": "What\u2019s new in Dynamics 365 Finance: Greater financial agility for a more resilient and profitable business",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/30/dynamics-365-finance-whats-new/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Explore what's new in Dynamics 365 Finance, from AI-powered financial processes and Copilot experiences to global capabilities that help finance teams work more efficiently.",
+   "status": "",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "date": "2026-11-30",
    "ts": 1796061996,
    "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
@@ -367,6 +419,25 @@
    "date": "2026-11-30",
    "ts": 1796059800,
    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
+   "status": "",
+   "tags": [
+    "AI & ML",
+    "GitHub Copilot",
+    "GitHub Copilot code review"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796059800,
+   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
    "source": "GitHub blog",
    "source_id": "github_blog",
@@ -394,6 +465,30 @@
    "summary": "Streaming data tells you what happened. A Business Event captures why it matters: a station is full, inventory needs replenishment, or a deal requires approval. With Business Events, teams can turn operational data into reusable signals that downstream...",
    "status": "",
    "tags": []
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796054400,
+   "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+   "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "More repositories are opening a private channel for vulnerability reports\u2014and researchers are using it at record scale. Here\u2019s what the data tells us about adoption, response times, advisory metadata, and the work ahead.",
+   "status": "",
+   "tags": [
+    "Security",
+    "Vulnerability research",
+    "GitHub Security Lab",
+    "open source security",
+    "private vulnerability reporting",
+    "repository security advisories",
+    "security research",
+    "supply chain security"
+   ]
   },
   {
    "date": "2026-11-30",
@@ -684,6 +779,23 @@
    "date": "2026-11-25",
    "ts": 1795622400,
    "title": "Art of play in the age of AI",
+   "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [],
+   "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here\u2019s what we can learn through that process as developers.",
+   "status": "",
+   "tags": [
+    "News & insights",
+    "Company news",
+    "GitHub Shop"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "ts": 1795622400,
+   "title": "Art of play in the age of AI",
    "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
    "source": "GitHub blog",
    "source_id": "github_blog",
@@ -695,6 +807,25 @@
     "Company news",
     "News & insights",
     "GitHub Shop"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "ts": 1795618800,
+   "title": "How to choose the next safe step in application modernization",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.",
+   "status": "",
+   "tags": [
+    "AI & ML",
+    "GitHub Copilot",
+    "application modernization"
    ]
   },
   {
@@ -1202,6 +1333,23 @@
     "foundry-iq",
     "governance",
     "Hosted Agents"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "ts": 1795536000,
+   "title": "These are the gifts developers will actually want",
+   "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [],
+   "summary": "The developer you\u2019re shopping for hasn\u2019t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.",
+   "status": "",
+   "tags": [
+    "News & insights",
+    "Company news",
+    "GitHub Shop"
    ]
   },
   {
@@ -2780,6 +2928,44 @@
   {
    "date": "2026-11-19",
    "ts": 1795104000,
+   "title": "Unlock new possibilities for Dynamics 365 ERP with Work IQ and business skills",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/19/unlock-new-possibilities-for-dynamics-365-erp-with-work-iq-and-business-skills/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "See how Dynamics 365 ERP in Work IQ helps organizations connect Copilot and agents to governed ERP data, actions, and reusable business skills.",
+   "status": "",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "ts": 1795104000,
+   "title": "The best things in open source are built together",
+   "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [],
+   "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.",
+   "status": "",
+   "tags": [
+    "Open Source",
+    "Maintainers",
+    "accessibility",
+    "Collaboration",
+    "community",
+    "open source",
+    "open source community"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "ts": 1795104000,
    "title": "The best things in open source are built together",
    "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
    "source": "GitHub blog",
@@ -2796,23 +2982,6 @@
     "community",
     "open source",
     "open source community"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795104000,
-   "title": "Unlock new possibilities for Dynamics 365 ERP with Work IQ and business skills",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/19/unlock-new-possibilities-for-dynamics-365-erp-with-work-iq-and-business-skills/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "See how Dynamics 365 ERP in Work IQ helps organizations connect Copilot and agents to governed ERP data, actions, and reusable business skills.",
-   "status": "",
-   "tags": [
-    "AI"
    ]
   },
   {
@@ -4278,27 +4447,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794946503,
-   "title": "[In preview] Public Preview: Agent Sandbox cluster extension",
-   "url": "https://azure.microsoft.com/updates?id=580916",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Running AI agents that execute untrusted, model-generated code requires isolated environments for each session. Today, teams building on Kubernetes assemble their own sandbox lifecycle, storage, and warm-up logic, adding operational overhead and making us",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Compute",
-    "Containers",
-    "Azure Kubernetes Service (AKS)",
-    "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794945191,
    "title": "Dynamics 365 Project Operations: Enable handling of multiple eliminations in investment projects",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580872",
@@ -4938,6 +5086,27 @@
    "date": "2026-11-17",
    "ts": 1794940169,
    "title": "Maintainers don\u2019t need more AI bug reports. They need fixes.",
+   "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [],
+   "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
+   "status": "",
+   "tags": [
+    "Open Source",
+    "Maintainers",
+    "AI security",
+    "GitHub Security Lab",
+    "maintainers",
+    "open source",
+    "Security"
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "ts": 1794940169,
+   "title": "Maintainers don\u2019t need more AI bug reports. They need fixes.",
    "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
    "source": "GitHub blog",
    "source_id": "github_blog",
@@ -4974,7 +5143,7 @@
    "date": "2026-11-17",
    "ts": 1794939640,
    "title": "Building the Agent Host Protocol for sessions that continue across devices",
-   "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+   "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
    "source": "GitHub blog",
    "source_id": "github_blog",
    "family": "Developer",
@@ -5227,42 +5396,6 @@
    ]
   },
   {
-   "date": "2026-11-13",
-   "ts": 1794529216,
-   "title": "GitHub availability report: October 2026",
-   "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services.",
-   "status": "",
-   "tags": [
-    "Company news",
-    "News & insights",
-    "GitHub Availability Report"
-   ]
-  },
-  {
-   "date": "2026-11-12",
-   "ts": 1794524092,
-   "title": "Build once, run on any agent: A practical guide to agent skills",
-   "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them.",
-   "status": "",
-   "tags": [
-    "AI & ML",
-    "GitHub Copilot",
-    "GitHub Universe"
-   ]
-  },
-  {
    "date": "2026-11-12",
    "ts": 1794502800,
    "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
@@ -5357,25 +5490,6 @@
    "summary": "Microsoft Research has released new threat research detailing how a capable agent model could be turned into a sleeper agent by editing fewer than ten neurons to inject a short payload; Microsoft Research has also found that this threat is detectable by...",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-11-10",
-   "ts": 1794333600,
-   "title": "Git security vulnerabilities announced",
-   "url": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Git is releasing updates addressing six security vulnerabilities affecting clones, reference handling, merges, binary patches, and imports. Here is what users need to know.",
-   "status": "",
-   "tags": [
-    "Git",
-    "Open Source",
-    "Security"
-   ]
   },
   {
    "date": "2026-11-10",
@@ -5509,25 +5623,6 @@
   },
   {
    "date": "2026-11-06",
-   "ts": 1794003359,
-   "title": "Beyond code generation: A developer\u2019s guide to agentic engineering",
-   "url": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Writing code got faster. The work around it didn't. See how you can plan, write code, review changes, and investigate production issues with GitHub Copilot, and what work still needs your judgment.",
-   "status": "",
-   "tags": [
-    "AI & ML",
-    "GitHub Copilot",
-    "GitHub Universe"
-   ]
-  },
-  {
-   "date": "2026-11-06",
    "ts": 1793992124,
    "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
    "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
@@ -5591,24 +5686,6 @@
   },
   {
    "date": "2026-11-05",
-   "ts": 1793922410,
-   "title": "Threat actors use agentic AI tooling to find and abuse exposed secrets",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Agents",
-    "Security happenings"
-   ],
-   "summary": "Microsoft Threat Intelligence has observed threat actors using the agentic offensive security framework ARTEX to search GitHub for OAuth application secrets, which can be used to compromise the associated OAuth application and perform authenticated actions in...",
-   "status": "",
-   "tags": [
-    "Credential theft"
-   ]
-  },
-  {
-   "date": "2026-11-05",
    "ts": 1793912145,
    "title": "Microsoft Foundry extension for Azure Developer CLI is generally available",
    "url": "https://devblogs.microsoft.com/foundry/microsoft-foundry-azure-developer-cli-ga/",
@@ -5628,25 +5705,6 @@
     "ci-cd",
     "evaluations",
     "Hosted Agents"
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "ts": 1793910201,
-   "title": "Inside GitHub\u2019s new Git storage architecture",
-   "url": "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "GitHub's new Git storage architecture is built so thousands of agents can push to a single repository at once. Here's how it works.",
-   "status": "",
-   "tags": [
-    "Architecture & optimization",
-    "Engineering",
-    "Git",
-    "Infrastructure",
-    "technical deep dive"
    ]
   },
   {
@@ -5710,27 +5768,6 @@
    "status": "",
    "tags": [
     "Uncategorized"
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "ts": 1793894400,
-   "title": "Accessibility statements now have a home on GitHub",
-   "url": "https://github.blog/open-source/maintainers/accessibility-statements-now-have-a-home-on-github/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "GitHub now highlights ACCESSIBILITY.md files and helps maintainers document accessibility goals, known barriers, supported environments, contributor expectations, and reporting processes.",
-   "status": "",
-   "tags": [
-    "Maintainers",
-    "Open Source",
-    "accessibility",
-    "community health files",
-    "maintainers",
-    "open source",
-    "repositories"
    ]
   },
   {
@@ -5866,28 +5903,6 @@
   {
    "date": "2026-11-03",
    "ts": 1793721600,
-   "title": "Arnis turns any place on Earth into a Minecraft world",
-   "url": "https://github.blog/open-source/maintainers/arnis-turns-any-place-on-earth-into-a-minecraft-world/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Louis Erbkamm built the first prototype in his free time. Now GitHub Copilot helps him maintain it alone.",
-   "status": "",
-   "tags": [
-    "Maintainers",
-    "Open Source",
-    "GitHub Copilot",
-    "GitHub Copilot app",
-    "open source",
-    "open source community"
-   ]
-  },
-  {
-   "date": "2026-11-03",
-   "ts": 1793721600,
    "title": "Bringing sustainability into the Dynamics 365 ERP portfolio",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/03/bringing-sustainability-into-the-dynamics-365-erp-portfolio/",
    "source": "Dynamics 365 blog",
@@ -5937,6 +5952,19 @@
   {
    "date": "2026-11-02",
    "ts": 1793635200,
+   "title": "Build Asset-as-a-Service models with Rental Management in Dynamics 365",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/02/build-asset-as-a-service-models-with-rental-management-in-dynamics-365/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Explore how Rental Management in Dynamics 365 can help equipment businesses support Asset-as-a-Service models by connecting rental, service, sales, and finance on a shared ERP foundation.",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-11-02",
+   "ts": 1793635200,
    "title": "Dataverse goes where you build: Copilot Cowork, coding agents and n8n",
    "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/02/dataverse-for-coding-agents-n8n-copilot-cowork/",
    "source": "Power Platform blog",
@@ -5946,19 +5974,6 @@
     "Agents"
    ],
    "summary": "The Dataverse plugin and native integrations now reach Copilot Cowork, GitHub Copilot, Claude, Codex and ChatGPT, Cursor, Gemini CLI, Google Antigravity and n8n, so developers and makers get the same trusted business data and guardrails in the tools they...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-02",
-   "ts": 1793635200,
-   "title": "Build Asset-as-a-Service models with Rental Management in Dynamics 365",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/02/build-asset-as-a-service-models-with-rental-management-in-dynamics-365/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Explore how Rental Management in Dynamics 365 can help equipment businesses support Asset-as-a-Service models by connecting rental, service, sales, and finance on a shared ERP foundation.",
    "status": "",
    "tags": []
   },
@@ -6267,19 +6282,6 @@
     "Agents"
    ],
    "summary": "Discover how Microsoft Power Platform and Microsoft Copilot Studio are shaping the next generation of business software with AI-powered development, agents, apps, workflows, and enterprise governance. Learn why Microsoft was recognized as a Leader in two 2026...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-10-22",
-   "ts": 1792681200,
-   "title": "Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Cloud ERP Finance",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/10/22/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-erp-finance/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Microsoft has been named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Cloud ERP Finance.\u00b9 We believe this recognition reflects something finance leaders are seeing as AI moves into their work: the financial system of record matters more than ever.",
    "status": "",
    "tags": []
   },
