@@ -1,6 +1,424 @@
 {
- "generated_at": "2026-11-30 14:16 UTC",
+ "generated_at": "2026-12-01 14:34 UTC",
  "entries": [
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582254",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Meeting recordings and notes now automatically inherit your meeting\u2019s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Microsoft Teams",
+    "Android"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Dynamics 365 Sales: Configure the fields AI-powered Data Enrichment updates and test the agent before rollout",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582072",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "AI-powered Data Enrichment now shows admins which fields the agent updates and lets them test it on a sample email or meeting before sellers see any suggestions. Both are available automatically in the Data Enrichment settings, so admins can tune the agent on...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Sales",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Dynamics 365 Project Operations: Project Level Policy Documents",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581902",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Lets projects use their own time, expense, and material policy documents when the Approvals Agent reviews submitted entries. Project-specific rules can reflect individual customer agreements or delivery requirements, while organization-wide policies remain...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Microsoft Teams: Make hybrid meetings feel like everyone's in the room",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581892",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Help remote attendees see who's in the room and feel like part of the conversation. In meetings in Teams Rooms on Android with Cloud IntelliFrame, Teams recognizes you, adds you to the meeting roster and adjusts camera views to frame the people in the room....",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Android"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581795",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Customize how citations are copied Choose whether citations are included when you copy a Copilot response. Keep Copy with sources turned on to include citations with your copied content, making it easier to preserve and reference the original sources. Turn it...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Power Automate: Find UI elements visually with computer vision in desktop flows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581789",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Power Automate for desktop brings computer vision to UI automation. Desktop flows can now see the screen the way a person does. They find buttons, fields and other elements by how they look, not only by an app's internal structure. Makers can automate screens...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Power Automate",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Power Automate: Automatically create and maintain tests for desktop flows with AI assisted testing",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581788",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "The AI assisted testing feature automatically creates test cases for desktop flows in Power Automate for desktop. As makers create new flows or change their flows, AI monitors the flow and either creates new tests or updates existing tests to keep them in...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Power Automate",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Power Automate: Get help while you build desktop flows with AI assisted authoring",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581787",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "AI-assisted authoring works alongside makers as they build desktop flows. It points out issues early and explains errors, design problems, and rule violations in plain language, then guides makers step-by-step to fix them. Makers can also ask questions about...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Power Automate",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Viva",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Dynamics 365 Customer Insights - Data: Monitor capacity and quota usage",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580485",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "A new Quota page in Dynamics 365 Customer Insights - Data provides administrators with a centralized view of their organization's unified persons entitlement and current usage. The quota page shows the total usage across all the Customer Insights - Data...",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Data",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "PowerPoint: Customize your Presenter view layout",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579891",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "New controls in Presenter view will let you reposition and resize the speaker notes, set speaker notes to a specific text size, and customize the position of slides and notes into a view that works for you. The existing layout will remain the default unless...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "PowerPoint",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796082975,
+   "title": "Dynamics 365 Contact Center: Let representatives set next presence to handle routing of work items",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577395",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "When enabled by administrators, next presence lets service representatives schedule a future presence status, such as Away , Do Not Disturb , or Offline , while they are still handling active customer conversations. When a representative selects a new...",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Contact Center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796077005,
+   "title": "[In preview] Public Preview: PITR Immutability",
+   "url": "https://azure.microsoft.com/updates?id=582185",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
+   "status": "In preview",
+   "tags": [
+    "In preview",
+    "Databases",
+    "Hybrid + multicloud",
+    "Azure Database for PostgreSQL",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796072627,
+   "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+   "url": "https://azure.microsoft.com/updates?id=582195",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios. Learn more.",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "Databases",
+    "Hybrid + multicloud",
+    "Azure SQL Database",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796068751,
+   "title": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 \u2013 Azure Database for MySQL",
+   "url": "https://azure.microsoft.com/updates?id=582067",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password aut",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "Databases",
+    "Azure Database for MySQL",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796068661,
+   "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
+   "url": "https://azure.microsoft.com/updates?id=582247",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways or proxies. Your",
+   "status": "In preview",
+   "tags": [
+    "In preview",
+    "Storage",
+    "Azure Blob Storage",
+    "Azure Files",
+    "Features"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796061996,
+   "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Microsoft is introducing a new way to consume Fabric called&nbsp; on-demand billing . This includes a new F0 SKU , enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F SKU with the flexibility...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796061600,
+   "title": "On-Demand Billing for OneLake: Pay Only for What You Use",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-Demand-Billing-for-OneLake-Pay-Only-for-What-You-Use/ba-p/5428932",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Microsoft OneLake brings your entire data estate, whether in OneLake or across multiple clouds, into a single, open data lake for analytics, AI, and business applications. Until now, accessing OneLake required active Fabric capacity, so pausing or throttling...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796060489,
+   "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
+   "url": "https://azure.microsoft.com/updates?id=582307",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance, flexibility and compatibility of your on-premises Windows file",
+   "status": "",
+   "tags": [
+    "Storage",
+    "Azure Files",
+    "Announcement"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796059800,
+   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
+   "status": "",
+   "tags": [
+    "AI & ML",
+    "GitHub Copilot",
+    "GitHub Copilot code review"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796058000,
+   "title": "Publish and consume Business Events with Eventstream (Generally Available)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publish-and-consume-Business-Events-with-Eventstream-Generally/ba-p/5410767",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Streaming data tells you what happened. A Business Event captures why it matters: a station is full, inventory needs replenishment, or a deal requires approval. With Business Events, teams can turn operational data into reusable signals that downstream...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-11-30",
+   "ts": 1796054400,
+   "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+   "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "More repositories are opening a private channel for vulnerability reports\u2014and researchers are using it at record scale. Here\u2019s what the data tells us about adoption, response times, advisory metadata, and the work ahead.",
+   "status": "",
+   "tags": [
+    "Security",
+    "Vulnerability research",
+    "GitHub Security Lab",
+    "open source security",
+    "private vulnerability reporting",
+    "repository security advisories",
+    "security research",
+    "supply chain security"
+   ]
+  },
   {
    "date": "2026-11-29",
    "ts": 1795976141,
@@ -17,6 +435,28 @@
    "tags": [
     "Frontier AI models",
     "Supply chain attack"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "ts": 1795652214,
+   "title": "Microsoft Teams: Open and collaborate on Pages in Teams",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580886",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "When someone shares a page in chat or a channel, you can open it in Teams, edit, and discuss with teammates. Open a page in your main Teams window or a new window, whichever works best for you. More info:...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Microsoft Teams"
    ]
   },
   {
@@ -145,28 +585,6 @@
   {
    "date": "2026-11-26",
    "ts": 1795652214,
-   "title": "Microsoft Teams: Open and collaborate on Pages in Teams",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580886",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "When someone shares a page in chat or a channel, you can open it in Teams, edit, and discuss with teammates. Open a page in your main Teams window or a new window, whichever works best for you. More info:...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Targeted Release",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "GCC High",
-    "DoD"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "ts": 1795652214,
    "title": "Microsoft Viva: Access Management for Copilot Analytics",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578862",
    "source": "Microsoft 365 roadmap",
@@ -241,7 +659,9 @@
    ],
    "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential...",
    "status": "",
-   "tags": []
+   "tags": [
+    "ARTEX"
+   ]
   },
   {
    "date": "2026-11-25",
@@ -836,13 +1256,13 @@
   {
    "date": "2026-11-24",
    "ts": 1795479191,
-   "title": "Microsoft Teams: Raise your hand to speak up at large events with up to 100,000 attendees",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581720",
+   "title": "Microsoft Teams: Share reactions at events with up to 100,000 attendees",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581719",
    "source": "Microsoft 365 roadmap",
    "source_id": "m365_roadmap",
    "family": "Modern Work",
    "lenses": [],
-   "summary": "Ask your questions live and take part in the conversation, even at events with up to 100,000 attendees. In events this size, attendees can now raise their hand in Teams when they have a question. Organizers can then let people with a raised hand turn on their...",
+   "summary": "Stay more engaged and connected with the audience, even at events with up to 100,000 attendees. Teams now supports reactions in events at this scale. You can send reactions during the event and see the reactions others send, so everyone can share the moment...",
    "status": "In development",
    "tags": [
     "In development",
@@ -858,13 +1278,13 @@
   {
    "date": "2026-11-24",
    "ts": 1795479191,
-   "title": "Microsoft Teams: Share reactions at events with up to 100,000 attendees",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581719",
+   "title": "Microsoft Teams: Raise your hand to speak up at large events with up to 100,000 attendees",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581720",
    "source": "Microsoft 365 roadmap",
    "source_id": "m365_roadmap",
    "family": "Modern Work",
    "lenses": [],
-   "summary": "Stay more engaged and connected with the audience, even at events with up to 100,000 attendees. Teams now supports reactions in events at this scale. You can send reactions during the event and see the reactions others send, so everyone can share the moment...",
+   "summary": "Ask your questions live and take part in the conversation, even at events with up to 100,000 attendees. In events this size, attendees can now raise their hand in Teams when they have a question. Organizers can then let people with a raised hand turn on their...",
    "status": "In development",
    "tags": [
     "In development",
@@ -1381,19 +1801,6 @@
    "family": "Power Platform & Fabric",
    "lenses": [],
    "summary": "Only pay for what you consume &nbsp; Many warehouse workloads are highly variable. In some cases, a few peak periods demand significant compute, while the rest of the month usage is much lower. Shared capacity is a great fit for steady, predictable workloads,...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-23",
-   "ts": 1795460400,
-   "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "Microsoft is introducing a new way to consume Fabric called&nbsp; on-demand billing . This includes a new F0 SKU , enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F SKU with the flexibility...",
    "status": "",
    "tags": []
   },
@@ -3892,96 +4299,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794945632,
-   "title": "[Launched] Generally Available: IBM Spectrum LSF integration with Azure Compute Fleet",
-   "url": "https://azure.microsoft.com/updates?id=581259",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "IBM Spectrum LSF integrates with Azure Compute Fleet for elastic, cost-efficient HPC workload orchestration. The IBM LSF Resource Connector for Azure Compute Fleet provisions and releases compute capacity based on workload demand. Extend on-premises LSF en",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "Features",
-    "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794945632,
-   "title": "[In preview] Public Preview: Azure Artifact Validation for VM images",
-   "url": "https://azure.microsoft.com/updates?id=581249",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Azure Artifact Validation, in public preview, lets VM image publishers and enterprise platform teams run Azure's certification-grade quality and security checks on their images in their own Azure subscriptions, at any point in the build process. Previously",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Compute",
-    "Virtual Machines",
-    "Features",
-    "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794945632,
-   "title": "[In preview] Public Preview: VM adaptive placement",
-   "url": "https://azure.microsoft.com/updates?id=581244",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "VM adaptive placement, now in public preview, helps increase Azure VM deployment success when capacity is constrained. With a standard VM create, you specify one exact size, and the deployment fails if that size isn't available. With adaptive placement, yo",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Compute",
-    "Virtual Machines",
-    "Features",
-    "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794945632,
-   "title": "[Launched] Generally Available: Discover Data Guardian from Sovereign Control Panel",
-   "url": "https://azure.microsoft.com/updates?id=581226",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "Customers can now discover Data Guardian directly from the Sovereign Control Panel, now in Public Preview. Data Guardian provides enhanced operational oversight of qualifying remote access by Microsoft engineers to in-scope production systems in the EU da",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "Features",
-    "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794945632,
-   "title": "Announcing: Production Touch Ledger (PTL) Assessment Report",
-   "url": "https://azure.microsoft.com/updates?id=581221",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "The Production Touch Ledger (PTL) Assessment Report is now available. Capgemini, an independent third party, has validated the design of PTL for its ability to preserve the completeness, tamper-evidence, and non-repudiation of production-access records. T",
-   "status": "",
-   "tags": [
-    "Microsoft Ignite",
-    "Announcement"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794945191,
    "title": "Dynamics 365 Project Operations: Enable handling of multiple eliminations in investment projects",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580872",
@@ -4515,251 +4832,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Refund retainers feature",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580477",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Supports returning unused retainer balances through the project invoice rather than correcting previously confirmed invoices solely to release the remaining amount. Billing teams can choose whether to retain or refund the balance, simplifying project closeout...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Project Operations: Optimize Project Operations: Billing hub updates",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580475",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Extends Billing Hub with clearer visibility into transactions that are not ready for invoicing and additional billing views. Billing users gain a more complete picture of the backlog and can manage invoice preparation with fewer manual steps, helping them...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Project Operations: Intercompany Expenses in Expense Management",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580462",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Customers using Dynamics 365 Finance &amp; Operations for project-based expense management need taxes on intercompany expenses to be processed correctly and consistently, irrespective of whether intercompany tax posting is configured in the source or...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Outlook: Share Availability",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580444",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Easily share proposed meeting times directly from your calendar or while composing an email in Outlook. Select time slots and insert them into your message without manually typing dates and times. For one-on-one meetings, recipients can select an available...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Outlook",
-    "Desktop",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Finance: Electronic invoicing formats generation in Oman",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580435",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Generation of electronic invoices for sales and project invoices and credit notes in the Omani extension of the PEPPOL International (PINT) format. GA date: January CY2027",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Dynamics 365 Supply Chain Management",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Power Apps: Build model-driven apps with Copilot Cowork",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579979",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Information workers can now use model-app-builder skill in Copilot Cowork to create and refine model-driven apps from natural-language requirements. Cowork turns a business scenario into an app specification and build plan for review before creating the...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Power Apps",
-    "Microsoft Copilot (Microsoft 365)",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Sales: An agentic home for all sales AI",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579978",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "When sellers open Dynamics 365 Sales, they can land in Sales agent: an agentic home for all sales AI instead of a traditional dashboard. Structured workflows in Sales agent bring agent recommendations and customer-engagement preparation together, giving...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Dynamics 365 Sales",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Finance: Multi-ledger cost accounting",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579970",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Enable distribution businesses to maintain inventory costs and valuations independently in a parallel ledger, using that ledger\u2019s own currency and costing method. This supports parallel inventory valuation alongside the existing primary-ledger costing...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Dynamics 365 Supply Chain Management",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Finance: Credit segments",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579967",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Credit management in Dynamics 365 Finance has traditionally applied one credit limit to each customer account. That makes it hard to see which parts of a customer's business are using credit and where the risk is. Credit segments let organizations divide a...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Dynamics 365 Finance and Operations cross-app",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Finance: Journal entry creation and supporting documents",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579963",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Create a controlled, traceable draft journal entry in Dynamics 365 Finance from approved business intent, ready for review before posting. Upload and attach supporting documents to a journal entry in Dynamics 365 Finance, keeping the evidence alongside the...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Finance: Meet requirements for electronic invoicing in the United Arab Emirates",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579962",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "This feature enables compliance with UAE electronic invoicing requirements for business-to-business (B2B) transactions. The mandate applies from January 01, 2027, for large and major companies, and from July 01, 2027, for small and medium\u2011sized companies. The...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Dynamics 365 Supply Chain Management",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Project Operations: Journal line improvements",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579916",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Journal line improvements in Dynamics 365 Project Operations simplifies journal entry with a Quick create dialog that displays fields relevant to the selected transaction class and transaction type. For example, role information appears for time entries,...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794940500,
    "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
    "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
@@ -4897,19 +4969,6 @@
    "tags": [
     "PC"
    ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794939651,
-   "title": "OneLake: The unified foundation for data, context, governance, and AI",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/OneLake-The-unified-foundation-for-data-context-governance-and/ba-p/5423035",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "If you haven\u2019t already, read&nbsp; Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. Most organizations' data is scattered across dozens of...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-11-17",
@@ -5130,19 +5189,6 @@
     "PC",
     "Windows Insider Program"
    ]
-  },
-  {
-   "date": "2026-11-15",
-   "ts": 1794781658,
-   "title": "Fabric Influencers Spotlight: October 2026",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Influencers-Spotlight-October-2026/ba-p/5420043",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "The October Fabric Influencers Spotlight brings together 46 posts, videos and tutorials from Microsoft MVPs, Fabric Super Users and community contributors, many of them inspired by the announcements at FabCon Barcelona. This month opens with a special look at...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-11-13",
@@ -5917,23 +5963,6 @@
    "tags": []
   },
   {
-   "date": "2026-11-01",
-   "ts": 1793568960,
-   "title": "Game Off 2026: The theme is SHIFT",
-   "url": "https://github.blog/open-source/gaming/game-off-2026-the-theme-is-shift/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "GitHub\u2019s annual month-long game jam is back for its 14th year! This November, make a game inspired by the theme SHIFT. Change gears, swap perspectives, bend reality, or just press a certain key.",
-   "status": "",
-   "tags": [
-    "Gaming",
-    "Open Source",
-    "GitHub Game Off"
-   ]
-  },
-  {
    "date": "2026-10-30",
    "ts": 1793379933,
    "title": "Announcing new builds for 30 October 2026",
@@ -6076,25 +6105,6 @@
     "Microsoft Foundry",
     "agent-service",
     "ai-agents"
-   ]
-  },
-  {
-   "date": "2026-10-28",
-   "ts": 1793203768,
-   "title": "GitHub Universe 2026: Evolving every layer of the stack",
-   "url": "https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "Today, we laid out our vision for GitHub as the most comprehensive, end-to-end software delivery system in the world.",
-   "status": "",
-   "tags": [
-    "Company news",
-    "News & insights",
-    "GitHub Copilot",
-    "GitHub Copilot app",
-    "GitHub Universe"
    ]
   },
   {
