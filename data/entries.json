@@ -1,6 +1,483 @@
 {
- "generated_at": "2026-12-01 21:52 UTC",
+ "generated_at": "2026-12-02 13:42 UTC",
  "entries": [
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Planner: Custom templates in shared and private channels in Microsoft Teams",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582255",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "You can now use custom templates in Planner through shared and private channels in Microsoft Teams. This will let you create and publish a new template or reuse an existing template published to the channel. GA date: February CY2027 Preview date: January...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Planner",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Desktop",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Planner: Search tasks by keyword across task fields, notes, checklists and attachments",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582252",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Filter by keyword in Planner now searches beyond task titles. Find tasks by task fields such as Labels, Bucket, Dates, Priority and custom fields, plus Notes, Checklists and Attachments. Matches are highlighted. Also available in My Day and My Tasks. GA date:...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "Planner",
+    "Desktop",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Teams: See two shared screens side by side in Teams Rooms",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582103",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Keep meetings in Teams Rooms on Android moving with fewer interruptions from passing screen sharing back and forth. You can now view up to two shared screens side by side and switch to an expanded view when you want to focus on one. You can see who is...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Android"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Dynamics 365 Commerce: Advanced product search",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582071",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Advanced product search prepares and publishes product data for search in Microsoft Dynamics 365 Commerce. It combines product, variant, channel, and attribute relationships in headquarters to simplify search publishing. Administrators turn on the pipeline...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Supply Chain Management",
+    "Dynamics 365 Commerce",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582069",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft 365 app",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project\u2019s context and outputs to inform chat responses in the...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft 365 app",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Power Automate: Invoke LLM with expanded model and tool support in desktop flows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582057",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "We're expanding the Invoke LLM action in Power Automate for desktop, enabling makers to incorporate AI-powered reasoning, content processing, and tool-based capabilities into their desktop flows. Makers can connect to their preferred AI models, submit natural...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Power Automate"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Clipchamp: Create videos from PowerPoint with Copilot",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582054",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "We're introducing a new way to transform PowerPoint presentations into engaging, shareable videos using Copilot and Clipchamp. Users can create videos directly from PowerPoint, making it easier to repurpose existing presentations into compelling video...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Clipchamp",
+    "Desktop",
+    "Mac"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Dynamics 365 Finance: Financial Close Center",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581966",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Run and steer the financial close in Dynamics 365 Finance from one workspace, with a live view of close progress, risk by legal entity, task dependencies and blockers. Turn your existing close checklist into a period plan, choose which tasks are completed...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Finance",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Power Platform governance and administration: Operational health metrics for Power Pages sites in Power Platform Monitor",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581786",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "What's changing: Power Pages sites now appear in Monitor in the Power Platform admin center. Admins can track site health in the same place they already monitor apps, flows and agents. Each site shows three daily metrics with 30 days of history: Session count...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Power Platform governance and administration",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Power Platform governance and administration: Low-latency alerts and metrics in Monitor",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581785",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "What's changing: Monitor can now check alert rules on business-critical resources every hour instead of once a day. When admins create an alert rule, they can set the Data review period to 1 hour for a supported metric on a specific app, flow or agent. You...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Power Platform governance and administration",
+    "Microsoft 365 admin center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Power Platform governance and administration: Export Monitor metrics via API or PAC CLI",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581784",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "What's changing: Tenant admins can now export Monitor metrics out of the Power Platform admin center or the Microsoft admin center through a new Power Platform API endpoint or the Power Platform CLI (PAC CLI). The export returns daily metric totals for...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Power Platform governance and administration",
+    "Microsoft 365 admin center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Dynamics 365 Commerce: Czech Republic EET 2.0 fiscal integration",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581781",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "This feature provides an EFSTA/EFR fiscal integration sample for implementation partners and developers connecting Store Commerce transactions to the Czech Republic's EET 2.0 electronic sales reporting model. The sample uses EFSTA's unified integration...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Commerce",
+    "Android",
+    "Desktop",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Power Platform governance and administration: Route Monitor alert notifications to any connector backed destination",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581767",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "What's changing: Power Platform Monitor alerts no longer have to reach your team only by email. A new \"When an alert fires\" trigger in the Power Platform for Admins V2 connector lets tenant admins build a Power Automate cloud flow that runs whenever an...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Power Platform governance and administration",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Viva: Inline images in discussion posts",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581740",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Viva Engage is introducing support for inline images in discussion posts, making it easier to create rich, visually engaging conversations. Users will be able to insert images directly within the body of a post, alongside text, rather than having images...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Viva",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Teams: Share key moments from your large events with Event Highlights",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581727",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Help people quickly catch up on what mattered after your large events in Teams. Event Highlights is coming soon for eligible users and uses AI to create highlights from the transcript of events optimized for scale (previously called town halls). After your...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Clipchamp: Copilot features and interface improvements for Clipchamp Player in web app",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580874",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Enhancements to the Copilot experience in Clipchamp Player help deliver insights from your videos faster on the web. Ask questions, understand key information, and interact with video content through a familiar Microsoft 365 Copilot experience, all without...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Clipchamp",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Dynamics 365 Customer Insights - Data: Enhanced Addresses and Brands and Interests enrichments",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580486",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Enhanced Addresses and Brands and Interests enrichments are now generally available in Dynamics 365 Customer Insights - Data. Enhanced Addresses helps improve the accuracy and completeness of customer address information, while Brands and Interests enriches...",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Data",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Dynamics 365 Customer Insights - Data: Simplify segment creation for marketers by hiding unwanted tables and columns",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580484",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Administrators can configure which tables and columns are visible to users when creating segments in Dynamics 365 Customer Insights - Data. By hiding irrelevant or unnecessary data, administrators can provide a more focused segmentation experience without...",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Data",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Dynamics 365 Project Operations: Withhold and release retention on project invoices",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579964",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "In construction, engineering, infrastructure, and facilities management, customers often withhold a percentage of each invoice, called retention or retainage, until the work is certified complete. Until now, Project Operations billed the full value of...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Dynamics 365 Contact Center: Microsoft Teams presence sync",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577886",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Customers who are using both Dynamics 365 Contact Center and Microsoft Teams often find their representatives getting interrupted by an incoming voice conversation from other tool while they are in active conversation on one tool. Microsoft Teams presence...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Contact Center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796164497,
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.",
+   "status": "",
+   "tags": [
+    "CyberStrike",
+    "Lateral movement",
+    "Linux",
+    "Malware"
+   ]
+  },
   {
    "date": "2026-12-01",
    "ts": 1796145980,
@@ -50,12 +527,12 @@
    "tags": [
     "In development",
     "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
     "GCC",
     "GCC High",
     "DoD",
     "Microsoft Teams",
-    "Android"
+    "Android",
+    "Desktop"
    ]
   },
   {
@@ -867,6 +1344,25 @@
   {
    "date": "2026-11-25",
    "ts": 1795565431,
+   "title": "Microsoft Teams: Share HDMI content on both room displays outside of meetings",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582052",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Make presentations easier to see from anywhere in the room, even when you're not in a Teams meeting. On Microsoft Teams Rooms on Android with dual displays, content you share through an HDMI connection can now appear on both screens at once. You can start or...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Android"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "ts": 1795565431,
    "title": "Microsoft Teams: External bot detection and activity reports in Admin Center",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582050",
    "source": "Microsoft 365 roadmap",
@@ -883,25 +1379,6 @@
     "GCC",
     "Microsoft Teams",
     "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Microsoft Teams: Show your shared content on both room displays",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582052",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Make presentations easier to see from anywhere in the room, even when you're not in a Teams meeting. On Microsoft Teams Rooms on Android with dual displays, content you share through an HDMI connection can now appear on both screens at once. You can start or...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android"
    ]
   },
   {
@@ -1404,6 +1881,28 @@
   {
    "date": "2026-11-24",
    "ts": 1795479191,
+   "title": "Microsoft Teams: Improved device settings experience on Teams Rooms on Android",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581965",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "We\u2019re enhancing the on-device admin settings experience for Teams Rooms on Android by improving information structure, organization and navigation. These updates make it easier for admins to find, understand, and adjust device settings directly from the...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Microsoft Teams",
+    "Android"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "ts": 1795479191,
    "title": "Microsoft Teams: Share reactions at events with up to 100,000 attendees",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581719",
    "source": "Microsoft 365 roadmap",
@@ -1462,25 +1961,6 @@
     "Worldwide (Standard Multi-Tenant)",
     "Dynamics 365 Customer Insights - Journeys",
     "Web"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Microsoft Teams: Improved device settings experience on Teams Rooms on Android",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581965",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "We\u2019re enhancing the on-device admin settings experience for Teams Rooms on Android by improving information structure, organization and navigation. These updates make it easier for admins to find, understand, and adjust device settings directly from the...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android"
    ]
   },
   {
@@ -4510,228 +4990,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794944239,
-   "title": "Power Apps: Start SharePoint-connected canvas apps with a modern, responsive template (preview)",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580458",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "During public preview in early-release environments, the updated SharePoint/Microsoft Lists app-from-data experience gives makers responsive record browsing with grid and list views, plus separate screens for creating and editing records. It creates a...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Power Apps",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794944239,
-   "title": "Dynamics 365 Commerce: Payments-as-a-Service for Dynamics 365",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577896",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "This feature provides a shared payment service on Microsoft Dataverse that organisations can integrate into Dynamics 365 business workflows. Scenarios include collecting payments for invoices, sales orders, and work orders in supported applications....",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Commerce",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794944239,
-   "title": "Dynamics 365 Contact Center: Biometric authentication and fraud detection",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575281",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Together, voice biometric authentication and fraud detection deliver business value by reducing fraud and agent operating costs in contact centers (note: these two capabilities can be used independently or together). Voice biometric authentication allows...",
-   "status": "General Availability",
-   "tags": [
-    "Rolling out",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Contact Center",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794942312,
-   "title": "Dynamics 365 Project Operations: Track task- and project-level staffing as a team member",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580891",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Team member license holders of Project Operations can now use new views to track project-level staffing (including bookings) and weekly task-level assignments. These views provide real-time visibility into planned work and allow users to break task...",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794942312,
-   "title": "Power Apps: Create responsive, multi-column forms for SharePoint lists (preview)",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580457",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "The public preview of SharePoint Customize Forms introduces a responsive, multi-column starting layout for new forms in eligible commercial SharePoint tenants. Makers can customize these forms while preserving their connection to SharePoint list actions....",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Power Apps",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794942312,
-   "title": "Power Apps: New canvas controls - Card gallery, Persona, Avatar group, and Metrics card",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580456",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "The following controls for canvas apps are reaching general availability: \u2022 Card gallery \u2022 Persona \u2022 Avatar group \u2022 Metrics card These controls provide reusable patterns for responsive record cards, individual and grouped identities, and key metrics. Makers...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Power Apps",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794942312,
-   "title": "Power Apps: Browse data with automatic loading and numbered pages in Data Grid",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580454",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "Makers can configure the modern Data Grid in canvas apps to load more records automatically as users scroll or display numbered pages with a configurable page size. Existing apps retain their current behavior unless makers enable pagination. Connector and...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Power Apps",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794942312,
-   "title": "Microsoft Purview: Information Protection - Improved sensitive information types",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579195",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Security & Identity",
-   "lenses": [],
-   "summary": "Improved Microsoft out-of-the-box sensitive information types (SITs) to identify sensitive data more precisely and reliably. GA date: March CY2027 Preview date: January CY2027",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Purview",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794942312,
-   "title": "Microsoft Purview: recurring classifier refresh",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579194",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Security & Identity",
-   "lenses": [],
-   "summary": "Evolve On-Demand Classification into recurring classification refreshes that help keep existing content classification current as data and context change. GA date: April CY2027 Preview date: February CY2027",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Purview",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794942312,
-   "title": "Microsoft Purview: Endpoint Data Loss Prevention-Protect sensitive data across agent-to-human and agent-to-tool interactions with expanded DLP controls across local agents",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577862",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Security & Identity",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Microsoft Purview Data Loss Prevention (DLP) now expands inline protection to supported local AI agents, helping safeguard sensitive data across human-to-agent and agent-to-tool interactions. Organizations can apply DLP policies to prompts, files, and tool...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Purview",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794942312,
-   "title": "Microsoft Viva: Interactive Insights in the A365 Business Analytics app",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577181",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Interactive Insights is an AI-powered feature in A365 Business Analytics that lets users ask natural-language questions to explore AI adoption, engagement and consumption data. It produces summaries, visualizations and reports that breakout patterns,...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Viva",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794940843,
    "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
    "url": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
@@ -4750,232 +5008,6 @@
     "browser security for AI",
     "Cowork in Edge for Business",
     "enterprise browser"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces updates",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579889",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "With new Copilot Workspaces updates, Work IQ can suggest relevant workspaces based on current workstreams to help people get started quickly. Once in a workspace, team members can work together on shared documents while Copilot connects the dots across the...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Desktop",
-    "Mobile",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Customer Service: Dynamics 365 Activate - CRM Migrate",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581155",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Dynamics 365 Activate - CRM Migrate, is an AI-powered migration solution that simplifies and accelerates the transition from legacy CRMs (currently supporting migrations from Salesforce) to Microsoft Dynamics 365. It helps organizations assess their existing...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sales",
-    "Dynamics 365 Customer Service",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Project Operations: Availability aware sales estimation",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580888",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Sales and account teams can now see whether delivery capacity is available while they build project quote estimates. They can spot staffing shortfalls before the deal closes, which helps them make delivery commitments they can meet, avoid staffing conflicts...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Sustainability: Ledger in Dynamics 365 Finance",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580887",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Dynamics 365 Finance introduces a Sustainability Ledger that brings carbon and sustainability data into the financial system. Organizations can calculate emissions from operational and financial activity data, preserve the connection to source transactions,...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sustainability",
-    "Dynamics 365 Finance",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Microsoft 365: [Education] Classroom - a dedicated platform for teaching and learning",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580883",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "[Education]Microsoft Classroom is a new, standalone Microsoft 365 experience for teaching and learning, designed for primary , secondary and higher education . It's a front door to familiar Microsoft education tools \u2014 Assignments, Classwork, Grades, OneNote...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft 365",
-    "Android",
-    "Desktop",
-    "iOS"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Planner: Task Hierarchy for Unified Plans",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580879",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Task Hierarchy for Unified Plans in Planner introduces nested tasks to organize complex work, making plan structure clearer and execution easier. GA date: March CY2027",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Planner",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Microsoft Teams: New VDI solution for Omnissa on Mac",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580870",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "This feature allows Mac endpoints to optimize Microsoft Teams in VDI environments with the new SlimCore-based media engine, providing an expanded feature set and multiple improvements in quality, reliability and performance. GA date: February CY2027 Preview...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Microsoft Teams",
-    "Mac"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Updated workspace memory",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580869",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "With Work IQ, Copilot can now retain useful context from how you work in a workspace so future responses are more relevant, consistent, and personalized. Copilot can use saved memory such as workspace details, working preferences, and recurring instructions...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Desktop",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Project Operations: Optimize Project Operations: Enhanced proforma invoice",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580480",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "The modern invoice form brings contract information, invoice lines and billable transactions into one workspace, making proforma invoices easier to prepare and review. Billing teams can edit supported transaction details individually or in bulk, review...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Project Operations: Optimize Project Operations: TZ Independent Milestone Date",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580479",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Keeps project billing milestone dates consistent regardless of the signed-in user's local time zone. Using time zone independent milestone dates on quote and contract records helps globally distributed teams work from the same billing date and reduces date...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940601,
-   "title": "Dynamics 365 Project Operations: Optimize Project Operations - TZ Independent Accounting date",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580478",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Provides a time zone independent accounting date for invoiced project transactions in resource-based deployments. Keeping the intended accounting date consistent across users helps prevent local time zone conversions from shifting the voucher date when...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
    ]
   },
   {
@@ -5601,25 +5633,6 @@
    "summary": "We&#8217;re excited to announce the public preview of new authentication governance controls in Power Pages. Administrators can now allow or block individual authentication protocols, supported OAuth 2.0 identity providers, and local authentication from the...",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-11-07",
-   "ts": 1794019474,
-   "title": "ARTEX abuse expands as cybercriminals target financial sector",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Agents",
-    "Security happenings"
-   ],
-   "summary": "In October 2026, the financially motivated threat actor Storm-3358 began targeting organizations in the financial sector using the agentic AI offensive framework ARTEX.",
-   "status": "",
-   "tags": [
-    "Credential theft",
-    "Storm"
-   ]
   },
   {
    "date": "2026-11-06",
