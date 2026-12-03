@@ -1,6 +1,427 @@
 {
- "generated_at": "2026-12-02 13:42 UTC",
+ "generated_at": "2026-12-03 02:58 UTC",
  "entries": [
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Microsoft Edge: Energy saver toolbar icon",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582587",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Energy saver will have an icon in the toolbar when the feature is active. Users will be able to see when energy saver is active and have an option to temporarily off the feature. GA date: April CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Edge",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Customer Insights - Journeys: Understand account engagement in one view",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582574",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "See how accounts respond to marketing, which people are interacting and where new leads are emerging, all in one account-level view. Spot rising or declining account interest over time, so you know when to engage or adjust your approach. See the latest...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Customer Insights - Journeys: Turn your account strategy into a ready-to-engage audience",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582573",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Turn an account strategy into a people audience. Select accounts or account criteria and reach the associated contacts or leads in their account context. Start with selected accounts or account attributes, such as industry, size or region. Build a segment of...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Customer Insights - Journeys: Engage the right people and nurture target accounts with personalized journeys",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582572",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Create account-aware journeys that preserve the person-account relationship from targeting to follow-up, enabling personalized engagement and accurate attribution. Create account-aware journeys using segment or triggers that support channels, wait conditions,...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys. Add confirmed contacts as...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Reach the right decision-makers across every account. The Target Group skill in&nbsp;Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision. Share your outreach goal and...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Turn an outreach prompt into a reviewed account list. The&nbsp;Account Context skill&nbsp;in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts&nbsp;to engage for your outreach. Describe your...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582049",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share....",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Desktop",
+    "Mac"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Human Resources: Accelerate talent sourcing with centralized talent pools",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581901",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "The Talent Pool Management capability in Dynamics 365 Human Resources Recruiting enables recruiters to create and manage centralized collections of potential candidates based on their skills, qualifications, experience, and future hiring requirements....",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Human Resources",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Human Resources: Simplify candidate evaluation with AI-generated interview feedback summaries",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581900",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "MLOps"
+   ],
+   "summary": "The AI-powered interview feedback summarization capability in Dynamics 365 Human Resources Recruiting helps recruiters and hiring managers efficiently review candidate evaluations by automatically consolidating feedback submitted by multiple interviewers into...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Human Resources",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Human Resources: Accelerate candidate screening with AI-powered profile matching",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581899",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "The AI-powered applicant profile matching capability in Dynamics 365 Human Resources Recruiting helps recruiters efficiently evaluate applicants by automatically analyzing candidate profiles against job requirements. Using AI, the system evaluates relevant...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Human Resources",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Get recommendations for resources to be staffed",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581765",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Overview The Resource Recommendations feature provides intelligent, data-driven recommendations by evaluating available resources against project requirements using factors such as relevant past experience, skills, availability, and cost impact. Each resource...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - View and add weekly time entry notes",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581764",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Overview The Weekly Time Entry Notes feature in Dynamics 365 Project Operations enables team members to view and edit descriptions and external comments for multiple time entries within a week from a single interface. Instead of opening individual time...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Enhance experience for project team members",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581763",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Overview The Enhanced Team Member experience in Dynamics 365 Project Operations provides team members with a centralized experience to track their project bookings, manage assigned tasks, organize their work, and streamline time entry. Team members can view...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Delegate time entries during a specified date range",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581762",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Supported deployments: Project Operations Core and Project Operations Integrated with ERP. Overview Time Entry Delegation in Dynamics 365 Project Operations allows team members to temporarily delegate time entry responsibilities to another user. Delegates can...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Project Operations: Manage task grid column permissions",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581761",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Enable granular control over which task grid columns users can edit in Dynamics 365 Project Operations through reusable privilege templates. Administrators can define editable and read-only standard and custom columns, set an organization-wide default, and...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Project Operations: Default task grid view",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581760",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Configure consistent, project-ready task grid layouts using reusable Grid View Templates in Dynamics 365 Project Operations. Administrators can define which standard and custom columns appear and their display order, then set an organization-wide default for...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Invoice Editing Updates",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580481",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Enhances the project invoicing experience by allowing billing teams to edit invoice line details and billable transactions directly within the modern invoice form. Users can make individual or bulk updates, review pending charges, and validate adjustments...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796243222,
+   "title": "What\u2019s new in Dynamics 365 Human Resources",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/02/ynamics-365-human-resources-innovations/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Explore the latest Dynamics 365 Human Resources innovations across Copilot, recruiting, onboarding, talent development, benefits, absence management, and workforce insights.",
+   "status": "",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796236234,
+   "title": "How do you build securely when AI is writing more of the code?",
+   "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.",
+   "status": "",
+   "tags": [
+    "Security",
+    "Application security",
+    "application security"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796231947,
+   "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
+   "url": "https://azure.microsoft.com/updates?id=582395",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "Shared capacity for Azure Virtual Network routing appliance is now available in public preview, enabling customers to share provisioned network bandwidth across multiple routing appliances within the same Azure region. Instead of reserving dedicated bandw",
+   "status": "In preview",
+   "tags": [
+    "In preview",
+    "Networking",
+    "Virtual Network",
+    "Features"
+   ]
+  },
   {
    "date": "2026-12-01",
    "ts": 1796169572,
@@ -3989,26 +4410,6 @@
   },
   {
    "date": "2026-11-18",
-   "ts": 1794962987,
-   "title": "Dynamics 365 Commerce: Enable Margin Check at Price Override in Commerce Scale Unit & POS in Unified Pricing Management",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577840",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Overview Price override is a capability that allows sales representatives and retail associates to adjust the pre-set price of a product during a transaction, typically for business purposes such as customer negotiations and retention. Previously, price...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Commerce",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-18",
    "ts": 1794960009,
    "title": "[In preview] Public Preview: Immutable snapshots for Azure Disk Storage",
    "url": "https://azure.microsoft.com/updates?id=581503",
@@ -4302,132 +4703,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794955529,
-   "title": "Microsoft Copilot (Microsoft 365): Use Copilot to make on canvas edits on Pages",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580449",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Bring Copilot into the flow of collaboration on your Page, not just the chat box. Leave comments on your Page to ask Copilot questions or request targeted edits directly, and have people and Copilot work across the Page while seeing their presence and changes...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794955529,
-   "title": "Microsoft Copilot (Microsoft 365): Build interactive reports and dashboards with Pages",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580445",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Turn ideas and source material into rich, interactive reports and dashboards with Pages. Start with a prompt and bring together content, visuals, charts, and interactive elements in one shareable Page where you can work with your collaborators and agents....",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794955529,
-   "title": "Dynamics 365 Sales: Customer Context",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577899",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Sellers and service reps lose time piecing together a customer picture from tabs, records, and reports, and still miss the signals that matter. Account and Contact 360 delivers one AI-powered view of every account and contact, with relationship, engagement,...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sales",
-    "Dynamics 365 Customer Service",
-    "Dynamics 365 Customer Insights - Data",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794955529,
-   "title": "Microsoft Copilot (Microsoft 365): Service Agent in Microsoft 365 - your dedicated service specialist",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577829",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "\u2022 Rapid onboarding to a hybrid workforce:Service Agent in Microsoft 365 can be hired and onboard with your company's knowledge sources, communication guidelines and escalation rules etc. in minutes. Manager can choose the semi or full autonomous mode. \u2022 24/7...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794955529,
-   "title": "Dynamics 365 Contact Center: Use after conversation presence status for wrap-up activities",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577396",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "After conversation work presence is a system-generated status that's automatically set when a customer service representative is finishing tasks after a customer interaction, such as writing notes, updating records, selecting dispositions, or completing...",
-   "status": "General Availability",
-   "tags": [
-    "Rolling out",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Contact Center",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794955529,
-   "title": "Dynamics 365 Project Operations: Enhance intercompany invoicing filters and details",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576292",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "This feature contains several related enhancements. New functionality includes: \u2022 When you create project intercompany customer invoices, you can choose Both, Invoices, or Credit notes to control whether charges and credits are processed together or...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794955381,
    "title": "[In preview] Public Preview: Database Agent for SQL with contextual Copilot",
    "url": "https://azure.microsoft.com/updates?id=580091",
@@ -4715,177 +4990,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794946945,
-   "title": "Microsoft Contact Center Intelligence: connecting to Genesys.",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575279",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Microsoft now supports out-of-the-box integration with Genesys Cloud through the publicly available connectors and APIs exposed by Genesys. Customers can quickly connect Microsoft AI-powered voice and chat experiences to their existing Genesys environment...",
-   "status": "General Availability",
-   "tags": [
-    "Rolling out",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Contact Center Intelligence",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794946933,
-   "title": "Dynamics 365 Sales: Plan accounts from Microsoft 365 Copilot Cowork with Sales Research Agent",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580440",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Sellers can draft, review, and work their Dynamics 365 Sales account plans from Cowork. Sales Research Agent brings the same account-planning experience - objectives, targets, actions, and gaps grounded in CRM data - into the place sellers already work, and...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sales",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794946933,
-   "title": "Dynamics 365 Sales: Plan your sales portfolio with Sales Research Agent",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580438",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Portfolio planning is an AI-first capability in Sales Research Agent that turns CRM data, lakehouse signals (such as budgets, targets, usage, billing, and adoption), and web context into a continuously updated plan across accounts, segments, and partners....",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sales",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794946933,
-   "title": "Dynamics 365 Sales: Create custom blueprints in Sales Research Agent",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580437",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Blueprint Builder lets makers define a reusable, AI-driven planning experience in Sales Research Agent - the starter prompt, sections, data sources, narratives, and visualizations - and save it as a custom blueprint that runs across every account, portfolio,...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sales",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794946933,
-   "title": "Dynamics 365 Sales: Build business functions for Sales Research Agent",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580436",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "A business function gives Sales Research Agent the context and instructions it needs for a specific use case, such as account planning, territory planning, pipeline review, or engagement analysis. Business Function Builder creates that configuration from your...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sales",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794946933,
-   "title": "Dynamics 365 Sales: Plan Accounts with Sales Research Agent",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580434",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Account planning gives sellers one place in Dynamics 365 Sales to decide what they want to achieve with an account, how they'll get there, and how they're tracking against it. The plan lives next to the account, reads live from CRM data, and moves through...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sales",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794946933,
-   "title": "Microsoft Contact Center Intelligence: usage-based billing for agents and features",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575276",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [],
-   "summary": "Microsoft Contact Center Intelligence uses consumption-based billing for AI-powered interactions. Usage generated by voice and digital agents is metered and billed based on actual consumption, including AI model processing, tool usage, orchestration, and...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Contact Center Intelligence",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794946933,
-   "title": "Work IQ: Dynamic skills",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570869",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [],
-   "summary": "Enable agents to select and use the most relevant skills dynamically for each request. GA date: November CY2026 Preview date: October CY2026",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Work IQ",
-    "Microsoft Copilot (Microsoft 365)",
-    "Developer"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794946503,
    "title": "[In preview] Public Preview: Azure API Management Application",
    "url": "https://azure.microsoft.com/updates?id=581277",
@@ -4903,89 +5007,6 @@
     "Web",
     "API Management",
     "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794946503,
-   "title": "[In preview] Public Preview: Scale ExpressRoute Direct connectivity with link groups",
-   "url": "https://azure.microsoft.com/updates?id=580926",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "Azure ExpressRoute is introducing link groups for ExpressRoute Direct, enabling high-throughput workloads to scale network connectivity while reducing operational complexity. Instead of managing multiple independent ExpressRoute connections, you can aggre",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Hybrid + multicloud",
-    "Networking",
-    "Azure ExpressRoute",
-    "Microsoft Ignite",
-    "Feature"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794945191,
-   "title": "Dynamics 365 Project Operations: Enable handling of multiple eliminations in investment projects",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580872",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "When you enable the Enable Handling of Multiple Eliminations in Investment Projects setting, you activate this feature. Multiple eliminations : The system lets you configure project groups to allow you to eliminate the investment project multiple times when...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794945191,
-   "title": "Dynamics 365 Sales: Plan and rebalance territories with Sales Research Agent",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580439",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Territory planning in Sales Research Agent helps sales leaders and sales operations decide where to focus coverage. It combines CRM pipeline and activity with signals such as targets, account potential, and capacity to show how each territory is performing...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sales",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794945191,
-   "title": "Work IQ: Granular MCP policies",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570671",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [],
-   "summary": "Provide granular policies that restrict MCP access to trusted platforms, workloads, and supported operations. GA date: January CY2027 Preview date: November CY2026",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Work IQ",
-    "Microsoft Copilot (Microsoft 365)",
-    "Developer"
    ]
   },
   {
@@ -5169,26 +5190,6 @@
    "status": "",
    "tags": [
     "PC"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794939640,
-   "title": "Building the Agent Host Protocol for sessions that continue across devices",
-   "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.",
-   "status": "",
-   "tags": [
-    "Engineering",
-    "Engineering principles",
-    "GitHub Copilot",
-    "VS Code"
    ]
   },
   {
@@ -6267,19 +6268,6 @@
    "family": "Business Apps (D365)",
    "lenses": [],
    "summary": "Discover how the new What\u2019s New experience in Dynamics 365 Contact Center helps admins find AI-powered capabilities, guidance, and updates where they already work.",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-10-22",
-   "ts": 1792692900,
-   "title": "Microsoft is named a Visionary in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Contact Center as a Service",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/10/22/microsoft-is-named-a-visionary-in-the-2026-gartner-magic-quadrant-for-contact-center-as-a-service/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Contact centers are where customer loyalty is won or lost, and they're changing fast.",
    "status": "",
    "tags": []
   },
