@@ -1,6 +1,429 @@
 {
- "generated_at": "2026-12-03 02:58 UTC",
+ "generated_at": "2026-12-04 04:43 UTC",
  "entries": [
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Outlook: Calendar Lock Screen Widget for iOS",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582705",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Stay on top of your day with the new Outlook calendar widget for the iPhone and iPad lock screen. See what your next meeting is, when it starts, and where it is at a glance, without opening Outlook. Tap the widget to go straight to the meeting or your...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "Outlook",
+    "iOS"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582703",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3\u20134 key points based on related emails, documents and chats...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "Outlook",
+    "Android",
+    "iOS"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027 Preview date: December CY2026",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Purview",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Microsoft Edge: \u201cFix an issue\u201d experience in Edge Settings",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582586",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Microsoft Edge is introducing a new troubleshooting experience in Settings. Enterprise users signed into Edge with a personal Microsoft Account (MSA) can describe an issue and, with their consent, Edge can use relevant browser diagnostic and settings...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Edge",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Outlook: Custom MailTips",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582585",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Outlook for iOS and Android will support custom MailTips configured by your organization in Exchange Online. These messages provide users with additional information about recipients while composing an email, helping them make informed decisions before...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Outlook",
+    "Android"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Dynamics 365 Project Operations: Subcontract PO enhancement - Reversals",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582584",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "This enhancement improves subcontract reversal processing in Project Operations integrated with Finance. When a subcontract-related project actual is reversed, the system handles the associated subcontract receipt and product receipt based on their current...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Dynamics 365 Project Operations: Shorten or extend bookings for project team members",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582576",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Overview This feature enables project managers and resource managers to easily extend or shorten existing resource bookings when project timelines change. The system automatically adjusts booked hours for the updated date range, considering the resource's...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Dynamics 365 Project Operations: Update booking duration for project team members",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582575",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Overview This feature enables project managers and resource managers to increase or decrease the booked hours of project team members (keeping booking dates unchanged) directly from the Team tab of a project. Users can specify a new total duration, choose how...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Dynamics 365 Contact Center: Contact Center actions on AI agent non-responsiveness",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582566",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Conversation continuity for Digital Messaging \u2013 AI agent non-response timeout rules This feature keeps messaging conversations from stalling when an AI agent has a glitch or fails to respond. Admins set a timer for Contact Center to monitor responsiveness...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "Dynamics 365 Contact Center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582559",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Purview",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Microsoft Edge: Private on-device translation for webpages",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582260",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Microsoft Edge can now translate webpages on your device. Users choose supported language pairs in Settings &gt; Languages and download the language models. For the selected pairs, webpage text and translated output stay on the device. Admins can manage this...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Edge",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Microsoft Edge: Qualified website identity information",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582257",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Microsoft Edge will support Qualified Website Authentication Certificates (QWACs), allowing users to view verified organization identity information in Page Info for websites that successfully complete qualified certificate verification. This provides...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Edge",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Dynamics 365 Contact Center: View performance metrics from QAA and impact on business KPIs",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580873",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "See how the Quality Assurance Agent is performing across your contact center. Supervisors and admins get metrics such as the number of conversations evaluated, the average quality score, and the conversations that fall below the quality threshold and need...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Contact Center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Microsoft Copilot (Microsoft 365): Business Skill learning from your system",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579976",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Power Apps",
+    "Microsoft Copilot (Microsoft 365)",
+    "Work IQ",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796325692,
+   "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+   "url": "https://azure.microsoft.com/updates?id=582734",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "Features"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796320800,
+   "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your existing reports, notebooks, and...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317328,
+   "title": "Continue reading: MAI Transcribe 2.5: The new frontier of speech recognition",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "source": "Microsoft AI news",
+   "source_id": "mai_news",
+   "family": "AI & Copilot",
+   "lenses": [
+    "MAI models"
+   ],
+   "summary": "",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317234,
+   "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+   "url": "https://azure.microsoft.com/updates?id=582683",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [
+    "AIOps"
+   ],
+   "summary": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and",
+   "status": "In preview",
+   "tags": [
+    "In preview",
+    "DevOps",
+    "Management and governance",
+    "Azure Monitor",
+    "Management",
+    "Open Source",
+    "SDK and Tools",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
+   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
+   "title": "What\u2019s new in Microsoft Security: December 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "This month\u2019s In the Loop focuses on their practical implications for security, endpoint, and identity teams.",
+   "status": "",
+   "tags": [
+    "In the Loop",
+    "Microsoft Agent 365"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
+   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
+   "status": "",
+   "tags": [
+    "PC",
+    "Accessibility"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796265266,
+   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.",
+   "status": "",
+   "tags": [
+    "Malware"
+   ]
+  },
   {
    "date": "2026-12-02",
    "ts": 1796255907,
@@ -36,115 +459,6 @@
     "General Availability",
     "Preview",
     "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Customer Insights - Journeys: Turn your account strategy into a ready-to-engage audience",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582573",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Turn an account strategy into a people audience. Select accounts or account criteria and reach the associated contacts or leads in their account context. Start with selected accounts or account attributes, such as industry, size or region. Build a segment of...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Customer Insights - Journeys: Engage the right people and nurture target accounts with personalized journeys",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582572",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Create account-aware journeys that preserve the person-account relationship from targeting to follow-up, enabling personalized engagement and accurate attribution. Create account-aware journeys using segment or triggers that support channels, wait conditions,...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys. Add confirmed contacts as...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Reach the right decision-makers across every account. The Target Group skill in&nbsp;Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision. Share your outreach goal and...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Turn an outreach prompt into a reviewed account list. The&nbsp;Account Context skill&nbsp;in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts&nbsp;to engage for your outreach. Describe your...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
     "Dynamics 365 Customer Insights - Journeys",
     "Web"
    ]
@@ -370,6 +684,115 @@
   },
   {
    "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Customer Insights - Journeys: Turn your account strategy into a ready-to-engage audience",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582573",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Turn an account strategy into a people audience. Select accounts or account criteria and reach the associated contacts or leads in their account context. Start with selected accounts or account attributes, such as industry, size or region. Build a segment of...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Customer Insights - Journeys: Engage the right people and nurture target accounts with personalized journeys",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582572",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Create account-aware journeys that preserve the person-account relationship from targeting to follow-up, enabling personalized engagement and accurate attribution. Create account-aware journeys using segment or triggers that support channels, wait conditions,...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys. Add confirmed contacts as...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Reach the right decision-makers across every account. The Target Group skill in&nbsp;Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision. Share your outreach goal and...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Turn an outreach prompt into a reviewed account list. The&nbsp;Account Context skill&nbsp;in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts&nbsp;to engage for your outreach. Describe your...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Dynamics 365 Customer Insights - Journeys",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
    "ts": 1796243222,
    "title": "What\u2019s new in Dynamics 365 Human Resources",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/02/ynamics-365-human-resources-innovations/",
@@ -420,6 +843,28 @@
     "Networking",
     "Virtual Network",
     "Features"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796230800,
+   "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+   "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+   "source": "Azure blog",
+   "source_id": "azure_blog",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.",
+   "status": "",
+   "tags": [
+    "AI + machine learning",
+    "Compute",
+    "Containers",
+    "DevOps",
+    "Hybrid + multicloud",
+    "Internet of things",
+    "Management and governance",
+    "Storage"
    ]
   },
   {
@@ -2302,6 +2747,28 @@
   {
    "date": "2026-11-24",
    "ts": 1795479191,
+   "title": "Microsoft Teams: Raise your hand to speak up at large events with up to 100,000 attendees",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581720",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Ask your questions live and take part in the conversation, even at events with up to 100,000 attendees. In events this size, attendees can now raise their hand in Teams when they have a question. Organizers can then let people with a raised hand turn on their...",
+   "status": "General Availability",
+   "tags": [
+    "Rolling out",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Android",
+    "Desktop",
+    "iOS",
+    "Mac"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "ts": 1795479191,
    "title": "Microsoft Teams: Improved device settings experience on Teams Rooms on Android",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581965",
    "source": "Microsoft 365 roadmap",
@@ -2331,28 +2798,6 @@
    "family": "Modern Work",
    "lenses": [],
    "summary": "Stay more engaged and connected with the audience, even at events with up to 100,000 attendees. Teams now supports reactions in events at this scale. You can send reactions during the event and see the reactions others send, so everyone can share the moment...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android",
-    "Desktop",
-    "iOS",
-    "Mac"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Microsoft Teams: Raise your hand to speak up at large events with up to 100,000 attendees",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581720",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Ask your questions live and take part in the conversation, even at events with up to 100,000 attendees. In events this size, attendees can now raise their hand in Teams when they have a question. Organizers can then let people with a raised hand turn on their...",
    "status": "In development",
    "tags": [
     "In development",
@@ -3164,6 +3609,27 @@
   {
    "date": "2026-11-20",
    "ts": 1795216827,
+   "title": "Work IQ: Listen",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570867",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "Enable agents to listen for supported Work IQ events and respond as relevant changes occur. GA date: January CY2027 Preview date: December CY2026",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Work IQ",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "ts": 1795216827,
    "title": "Planner: Tab support for shared and private channels in Microsoft Teams in GCC, GCC-H and DoD",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581866",
    "source": "Microsoft 365 roadmap",
@@ -3301,27 +3767,6 @@
     "Preview",
     "Worldwide (Standard Multi-Tenant)",
     "Dynamics 365 Human Resources",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "ts": 1795216827,
-   "title": "Work IQ: Listen",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570867",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [],
-   "summary": "Enable agents to listen for supported Work IQ events and respond as relevant changes occur. GA date: January CY2027 Preview date: November CY2026",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Work IQ",
-    "Microsoft Copilot (Microsoft 365)",
     "Web"
    ]
   },
@@ -3723,27 +4168,6 @@
   },
   {
    "date": "2026-11-19",
-   "ts": 1795123810,
-   "title": "Microsoft Copilot Studio: Service principal owner for workflows",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580863",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Workflows can now be owned under a service principal (a Microsoft Entra app registration) instead of a named user account. GA date: December CY2026",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot Studio",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-19",
    "ts": 1795120459,
    "title": "[In preview] Public Preview: Zone resilience for Azure VMs",
    "url": "https://azure.microsoft.com/updates?id=581254",
@@ -3886,89 +4310,6 @@
    ]
   },
   {
-   "date": "2026-11-19",
-   "ts": 1795048527,
-   "title": "Microsoft Purview: Information Protection-Sensitivity label inheritance for Teams meeting artifacts",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581739",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Security & Identity",
-   "lenses": [],
-   "summary": "Teams meeting artifacts, including recordings, transcripts, and Loop notes, can now be configured to automatically inherit the sensitivity label from the meeting. This ensures content generated during meetings is consistently protected without requiring...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "GCC",
-    "GCC High",
-    "DoD",
-    "Microsoft Purview",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795048527,
-   "title": "Microsoft Teams: Focus on the conversation while Facilitator in Teams mobile takes the notes, now with speaker attribution",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579864",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Use Facilitator in Teams mobile to turn in-person conversations into useful notes and follow-ups with speaker attribution. Start note-taking from your phone and let Facilitator capture and transcribe the ad hoc discussion, with speaker attribution helping...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android",
-    "iOS"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795048527,
-   "title": "Dynamics 365 Contact Center: Bullseye routing with dynamic user groups and skill relaxation",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577885",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Bullseye routing now supports dynamic user groups and skill relaxation. Administrators can define dynamic groups using representatives\u2019 skills and proficiency levels, and use them at different expansion levels. If work remains unassigned, required skills can...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Contact Center",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795048527,
-   "title": "Microsoft Contact Center Intelligence: D365 Contact Center Admin Center users can create CCI agents",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575277",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents",
-    "MLOps"
-   ],
-   "summary": "Use the customer conversation harness agent builder to create, test, and refine AI-powered customer service agents. Accelerate agent development with built-in tools for conversation design, orchestration, evaluation, and deployment across customer engagement...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Contact Center Intelligence",
-    "Web"
-   ]
-  },
-  {
    "date": "2026-11-18",
    "ts": 1795028400,
    "title": "Turn AI ambition into real business value with Power Platform",
@@ -3993,108 +4334,6 @@
    "summary": "If you haven\u2019t already, read&nbsp; Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. ________________________ Welcome to the November 2026 Microsoft...",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1795026728,
-   "title": "Microsoft Copilot Studio: PPAC Reporting API",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579968",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Power Platform reporting API for Copilot credits provides customers with access to Copilot Credit usage from Copilot Studio through the Power Platform API, extending the existing reports available in the Power Platform Admin Center. Details of the API methods...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot Studio",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1795026728,
-   "title": "Planner: Sprints and backlogs in unified plans",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581629",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Sprints and backlogs in unified plans let users organize and prioritize work in a product backlog, plan time-boxed sprints, and focus on the current sprint. Sprint planning stays separate from buckets, so teams can continue using buckets to organize work. GA...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Planner",
-    "Desktop",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1795026728,
-   "title": "Dynamics 365 Supply Chain Management: Track price changes in Unified pricing management",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577853",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Multiple factors (including seasonal adjustments, promotions, and market dynamics) can influence a product's active sales price, causing it to fluctuate over time. Businesses need a reliable way to detect and act on these changes. For example: Retail stores...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Supply Chain Management",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1795026728,
-   "title": "Dynamics 365 Commerce: Enable price change tracking in Unified pricing management",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577852",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Multiple factors, such as seasonal adjustments, promotions, and market dynamics, influence a product\u2019s active sales price and cause it to fluctuate over time. Businesses need a reliable way to detect and act on these changes: Retail stores must update shelf...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Commerce",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1795026728,
-   "title": "Dynamics 365 Commerce: Unified Pricing Management - Manage purchase prices and discounts with attribute-based pricing",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577416",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Procurement teams can manage supplier pricing with the same flexible, attribute-based model already used for sales, instead of maintaining large numbers of separate trade agreement lines. With this feature, Unified Pricing Management attributes extend to...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Commerce",
-    "Web"
-   ]
   },
   {
    "date": "2026-11-18",
@@ -4326,86 +4565,6 @@
    "status": "",
    "tags": [
     "AI"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1794962987,
-   "title": "Dynamics 365 Commerce: Unified pricing management - manage procurement charges with attribute-based pricing",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577850",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Procurement teams can apply supplier charges, such as freight, handling or surcharges, consistently, without setting them up manually on each purchase order. With this feature, pricing managers can use unified pricing management to define procurement charges...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Commerce",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1794962987,
-   "title": "Dynamics 365 Supply Chain Management: Unified Pricing Management Manage purchase prices and discounts with attribute-based pricing",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577848",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Procurement teams can manage supplier pricing with the same flexible, attribute-based model already used for sales, instead of maintaining large numbers of separate trade agreement lines. With this feature, Unified Pricing Management attributes extend to...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Supply Chain Management",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1794962987,
-   "title": "Dynamics 365 Supply Chain Management: Unified pricing management - Rental Management - retrieve rental prices through an API",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577847",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "The rental pricing API runs on the commerce scale unit and supports headless experiences such as rental e-commerce price queries. It calculates prices from your rental pricing rules with better performance, so every channel can get fast, more consistent...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Supply Chain Management",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1794962987,
-   "title": "Dynamics 365 Supply Chain Management: Unified Pricing Management: Require approval for price overrides and manual discounts that exceed margin limits on sales orders",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577844",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Businesses can protect their profitability on sales orders created in the back office sale, while still letting sales teams adjust prices to win deals. Any change that would push an item below the allowed margin goes for review, so discounting decisions stay...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Supply Chain Management",
-    "Web"
    ]
   },
   {
@@ -4967,50 +5126,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794947118,
-   "title": "[In preview] Public Preview: Azure Bastion RDP and SSH vision",
-   "url": "https://azure.microsoft.com/updates?id=580699",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Azure Bastion RDP and SSH vision is now in public preview, bringing AI-assisted review to recorded privileged sessions. Security and operations teams can use session summaries and insights into noteworthy and risky activity to understand administrative ac",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Networking",
-    "Security",
-    "Azure Bastion",
-    "Microsoft Ignite",
-    "Security",
-    "Feature"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794946503,
-   "title": "[In preview] Public Preview: Azure API Management Application",
-   "url": "https://azure.microsoft.com/updates?id=581277",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "The Applications feature in Azure API Management is now available in public preview to all customers, with no sign-up or registration required. Applications provide a streamlined way to organize APIs around consuming applications and manage application-lev",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Integration",
-    "Internet of Things",
-    "Mobile",
-    "Web",
-    "API Management",
-    "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794940843,
    "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
    "url": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
@@ -5106,32 +5221,6 @@
    "family": "Power Platform & Fabric",
    "lenses": [],
    "summary": "If you haven\u2019t already, read&nbsp; Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. AI-powered development tools are making it faster than ever to...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940200,
-   "title": "Microsoft Fabric is Fueling Frontier Transformation",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Microsoft-Fabric-is-Fueling-Frontier-Transformation/ba-p/5422989",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "If you haven\u2019t already, read&nbsp; Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. I am elated to be stepping into an expanded role leading...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940200,
-   "title": "Build governed data apps with Microsoft Fabric Apps (Generally Available)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Build-governed-data-apps-with-Microsoft-Fabric-Apps-Generally/ba-p/5423011",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "If you haven\u2019t already, read&nbsp; Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. AI has made it much faster to create an initial version of an...",
    "status": "",
    "tags": []
   },
@@ -5510,22 +5599,6 @@
   },
   {
    "date": "2026-11-10",
-   "ts": 1794351600,
-   "title": "Detecting sleeper agents hiding in AI model neurons",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Agents",
-    "Security happenings"
-   ],
-   "summary": "Microsoft Research has released new threat research detailing how a capable agent model could be turned into a sleeper agent by editing fewer than ten neurons to inject a short payload; Microsoft Research has also found that this threat is detectable by...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-10",
    "ts": 1794326437,
    "title": "What\u2019s new in Power Platform: October/November 2026 feature update",
    "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-october-2026-feature-update/",
@@ -5552,25 +5625,6 @@
    "status": "",
    "tags": [
     "CRM"
-   ]
-  },
-  {
-   "date": "2026-11-09",
-   "ts": 1794255451,
-   "title": "FORGE Lab uses agentic tools to identify memory safety issues in Rust",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/09/forge-lab-uses-agentic-tools-to-identify-memory-safety-issues-in-rust/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Agents",
-    "Security happenings"
-   ],
-   "summary": "Microsoft FORGE Lab researchers found memory-safety bugs in Rust's core and std libraries, including cases where safe Rust code can trigger undefined behavior. Using Hyenas, FORGE's frontier research version of codename MDASH, the team investigated three...",
-   "status": "",
-   "tags": [
-    "Frontier AI models",
-    "Vulnerability"
    ]
   },
   {
@@ -5993,22 +6047,6 @@
   },
   {
    "date": "2026-10-30",
-   "ts": 1793379933,
-   "title": "Announcing new builds for 30 October 2026",
-   "url": "https://blogs.windows.com/windows-insider/2026/10/30/announcing-new-builds-for-30-october-2026/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "Hello Windows Insiders, Today, we\u2019re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels, as well as introducing a new commercial Feedback Hub policy for commercial customers. New builds this week",
-   "status": "",
-   "tags": [
-    "PC",
-    "Windows Insider Program"
-   ]
-  },
-  {
-   "date": "2026-10-30",
    "ts": 1793364554,
    "title": "Does \u2018eval\u2019 in the workspace path change what your agent does?",
    "url": "https://devblogs.microsoft.com/blog/does-eval-in-the-workspace-path-change-what-your-agent-does/",
@@ -6320,23 +6358,6 @@
     "AI",
     "Agent Experience",
     "AX"
-   ]
-  },
-  {
-   "date": "2026-10-19",
-   "ts": 1792436400,
-   "title": "Designing for sovereign AI: A shared foundation from edge to cloud",
-   "url": "https://azure.microsoft.com/en-us/blog/designing-for-sovereign-ai-a-shared-foundation-from-edge-to-cloud/",
-   "source": "Azure blog",
-   "source_id": "azure_blog",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "A flexible sovereign architecture allows organizations to place each workload in the right environment, apply the controls it requires, and maintain consistency.",
-   "status": "",
-   "tags": [
-    "Hybrid + multicloud",
-    "AI",
-    "Microsoft Sovereign Cloud"
    ]
   },
   {
