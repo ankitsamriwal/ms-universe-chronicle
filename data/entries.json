@@ -1,6 +1,360 @@
 {
- "generated_at": "2026-12-04 04:43 UTC",
+ "generated_at": "2026-12-05 12:29 UTC",
  "entries": [
+  {
+   "date": "2026-12-05",
+   "ts": 1796428816,
+   "title": "Post-quantum certificate changes coming to Microsoft Edge",
+   "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Recent developments, including the U. S. National Security Agency\u2019",
+   "status": "",
+   "tags": [
+    "Uncategorized"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796428500,
+   "title": "Work IQ: Introducing SharePoint Tool in Work IQ",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570156",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "We are introducing the tools backing Copilot in SharePoint to Work IQ so that developers can incorporate the extensive capabilities and bespoke agentic actions within their applications. GA date: February CY2027 Preview date: October CY2026",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Work IQ",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796426389,
+   "title": "Dynamics 365 Human Resources: Copilot in Dynamics 365 - agentic case management",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581898",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Enable employees to create, manage, and track HR-related cases using Copilot and agentic capabilities. Employees can submit HR inquiries, report issues, and request assistance for scenarios related to leave and absence, benefits, and personnel management. The...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Human Resources",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796426377,
+   "title": "Microsoft Copilot (Microsoft 365): Richer, more visual responses with generative UI",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581864",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Experience richer, more visual and interactive responses with generative UI designed to help you explore information, make informed decisions, and take action with ease. GA date: December CY2026",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Desktop",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796426362,
+   "title": "Dynamics 365 Contact Center: Quality Evaluation Agent- Historical Analytics dashboard",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581802",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents",
+    "MLOps"
+   ],
+   "summary": "The out-of-the-box Quality Evaluation historical dashboard now has a question responses page. It shows how evaluations answered each question in an evaluation criterion over time. Quality managers can see the responses recorded for each question across...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Contact Center",
+    "Dynamics 365 Customer Service",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796426348,
+   "title": "Dynamics 365 Project Operations: Bill items and defer revenue on project subscriptions",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578906",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "When recurring billing runs in a separate workflow, it's hard to tie what you deliver on a project to what you bill. Subscription billing in Project Operations, now in public preview for fee-based subscriptions, brings recurring invoicing into the project...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796426154,
+   "title": "Microsoft 365: Introducing Ink Canvas for capturing and developing ideas with pen and touch",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571190",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Introducing Ink Canvas for capturing and developing ideas with pen, touch, and Copilot. GA date: April CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft 365",
+    "Desktop",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796425839,
+   "title": "Microsoft Copilot (Microsoft 365): Add Microsoft 365 Copilot to Teams workflows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582104",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Make Teams workflows more powerful with Microsoft 365 Copilot. Use prebuilt templates or create custom workflows that leverage Copilot to summarize information, generate content, and transform data. Include human review steps when needed to keep people in...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Microsoft Copilot (Microsoft 365)",
+    "Android",
+    "Desktop",
+    "iOS"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796425832,
+   "title": "Microsoft Teams: Generate workflow field values with AI",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582564",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "When building workflows in Microsoft Teams, you can use AI to generate values for supported fields. Simply describe what you want in natural language, and AI uses information available from earlier steps in your workflow to generate the value when the...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Desktop",
+    "Mac"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796425825,
+   "title": "Dynamics 365 Sustainability: Work IQ business skills",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582695",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Work IQ business skills bring AI-assisted workflows into Dynamics 365 Sustainability, helping users complete common sustainability tasks faster and with less manual effort. Business skills span the core product workflows, including data collection,...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Sustainability",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796425819,
+   "title": "Dynamics 365 Sustainability: AI-powered calculated metrics to reporting facts",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582696",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "This feature uses AI to identify relevant calculated sustainability metrics and automatically populate them as facts in reporting assessments, starting with CSRD. Instead of manually locating and entering calculated values for each disclosure, users can...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Sustainability",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796425809,
+   "title": "Microsoft Purview: DLP for Copilot Studio agents",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582697",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Copilot Studio. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Purview",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796425771,
+   "title": "Microsoft Teams: Explicit Consent now covers Copilot for phone participants (PSTN)",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582700",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "People who join Teams meetings and one-on-one calls by phone (PSTN) can now choose how their audio is used, including when Copilot is on. Explicit Consent can now cover Copilot as well as recording and transcription. When the policy is applied, ne decision...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC High",
+    "DoD",
+    "Microsoft Teams",
+    "Android",
+    "iOS"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796425756,
+   "title": "Microsoft Copilot (Microsoft 365): Government Cloud Support for Copilot on Edge Sidebar and Edge NTP",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582706",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Copilot on the right hand sidepane in Edge as well as the Edge New Tab Page will support government clouds (GCC-M, GCC-H, and DoD). GA date: January CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796407610,
+   "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you\u2019ve been wishing for",
+   "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Hello Windows Insiders, Most of us have a tool we wish existed: a tracker for a side business, a dashboard for the household budget, a study app built fr",
+   "status": "",
+   "tags": [
+    "PC",
+    "Windows Insider Program"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796407550,
+   "title": "Announcing new builds for 4 December 2026",
+   "url": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "Hello Windows Insiders, Today, we\u2019re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta:",
+   "status": "",
+   "tags": [
+    "PC",
+    "Windows Insider Program"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
+   "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Purview",
+    "Web"
+   ]
+  },
   {
    "date": "2026-12-04",
    "ts": 1796343424,
@@ -44,26 +398,6 @@
     "Outlook",
     "Android",
     "iOS"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "ts": 1796343424,
-   "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Security & Identity",
-   "lenses": [],
-   "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027 Preview date: December CY2026",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Purview",
-    "Web"
    ]
   },
   {
@@ -363,6 +697,22 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
+   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
+   "status": "",
+   "tags": [
+    "PC",
+    "Accessibility"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
    "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
    "source": "Fabric updates blog",
@@ -389,22 +739,6 @@
    "tags": [
     "In the Loop",
     "Microsoft Agent 365"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
-   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
-   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
-   "status": "",
-   "tags": [
-    "PC",
-    "Accessibility"
    ]
   },
   {
@@ -440,26 +774,6 @@
     "General Availability",
     "Worldwide (Standard Multi-Tenant)",
     "Microsoft Edge",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Customer Insights - Journeys: Understand account engagement in one view",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582574",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "See how accounts respond to marketing, which people are interacting and where new leads are emerging, all in one account-level view. Spot rising or declining account interest over time, so you know when to engage or adjust your approach. See the latest...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Journeys",
     "Web"
    ]
   },
@@ -679,6 +993,26 @@
     "General Availability",
     "Worldwide (Standard Multi-Tenant)",
     "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Dynamics 365 Customer Insights - Journeys: Understand account engagement in one view",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582574",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "See how accounts respond to marketing, which people are interacting and where new leads are emerging, all in one account-level view. Spot rising or declining account interest over time, so you know when to engage or adjust your approach. See the latest...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Journeys",
     "Web"
    ]
   },
@@ -3651,127 +3985,6 @@
   },
   {
    "date": "2026-11-20",
-   "ts": 1795216827,
-   "title": "Dynamics 365 Finance: B2B electronic invoicing in Spain",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581800",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "To support Spain's upcoming mandatory B2B electronic invoicing requirements under the Crea y Crece legislation, Microsoft Dynamics 365 Finance will introduce capabilities for domestic B2B electronic invoicing through a phased rollout. The planned rollout...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Dynamics 365 Supply Chain Management",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "ts": 1795216827,
-   "title": "Dynamics 365 Commerce: Update e-commerce integration with Adyen and introduce ACH and Pay by Bank payment methods",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581780",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "This feature applies to Dynamics 365 Commerce e-commerce. It updates the Adyen API integration to address co-branded card processing requirements and adds support for ACH and Pay by Bank, both directly at checkout and through Pay by Link. Administrators...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Commerce",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "ts": 1795216827,
-   "title": "Dynamics 365 Finance: Collection Coordinator Skill",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581779",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Start every collections day with one prioritized view of your receivables portfolio that explains each recommendation. The skill shows which customers need attention, why, and what to do next. It helps collectors, collection managers and accounts receivable...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "ts": 1795216827,
-   "title": "Exchange: Enable High Volume Email (HVE) for External Recipients",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581778",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "High Volume Email (HVE) External Sending extends HVE in Exchange Online, which today sends only to recipients inside your organization, so it can also deliver bulk email to external recipients such as customers and partners. It is designed for operational and...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Exchange",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "ts": 1795216827,
-   "title": "Dynamics 365 Human Resources: Ask HR - conversational HR self-service grounded in your own worker record",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581776",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Business value Employees and managers routinely contact HR for answers their HR system already holds \u2014 how much leave they have, what their policy allows in their location, where a request has reached. The information exists, but it is spread across separate...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Human Resources",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "ts": 1795216827,
-   "title": "Dynamics 365 Human Resources: Streamline the employee offboarding experience",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581773",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Business value When an employee leaves, HR, managers, IT, facilities and payroll all have work to do, but the termination hasn't been connected to the request that starts the exit or the work that follows. Manual coordination can leave access open, property...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Human Resources",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-20",
    "ts": 1795216591,
    "title": "Retirement: Support for Azure Functions OpenAI Extension ends on April 20, 2027",
    "url": "https://azure.microsoft.com/updates?id=579952",
@@ -3949,26 +4162,6 @@
   },
   {
    "date": "2026-11-20",
-   "ts": 1795137893,
-   "title": "Microsoft Teams: Pick up where you left off in channels on desktop",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579890",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Stay on top of channel conversations by picking up right where you left off. Choose to open Teams channels at your last read message instead of the most recent message, making it easier to catch up on conversations and follow discussions without losing your...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Desktop",
-    "Mac"
-   ]
-  },
-  {
-   "date": "2026-11-20",
    "ts": 1795132814,
    "title": "Announcing: Multiparty private offers in Microsoft Marketplace expands to Malaysia and Saudi Arabia",
    "url": "https://azure.microsoft.com/updates?id=580700",
@@ -3998,47 +4191,6 @@
     "Launched",
     "Features",
     "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795131474,
-   "title": "Microsoft Teams: Configure a list of allowed external meeting notetaker bots for your Teams meetings",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580451",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Admins will be able to configure more granular and advanced controls for managing external bots and their access to meetings hosted in their organization. Admins will be able to configure a list of external meeting bots which are allowed to join meetings...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Microsoft Teams",
-    "Android",
-    "Desktop",
-    "iOS"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795131474,
-   "title": "Microsoft Edge: Smarter and faster update application",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581801",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Microsoft Edge can now apply pending updates when your browser is idle. We've updated the Relaunch Notification policy to allow you to manage idle restarts for your organization. More info:...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Edge",
-    "Web"
    ]
   },
   {
@@ -4077,93 +4229,6 @@
     "AI",
     "AI APIs",
     "Web Platform"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795123810,
-   "title": "Microsoft Teams: Voice phishing detection for external calls",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580443",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Voice phishing detection helps protect Microsoft Teams users from potential scams during one-to-one calls with people outside their organization. Using AI, Teams analyzes conversations for signs of social engineering and alerts recipients when suspicious...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android",
-    "Desktop",
-    "iOS"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795123810,
-   "title": "Microsoft Copilot Studio: Run Python code as a step in workflows",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580866",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "The new Code node lets makers run Python as a step in a workflow for logic that expressions and connectors can't handle. Data transforms, calculations, regex, and advanced parsing. File conversion and parsing (for example PDF \u2192 text, CSV, XML). Generate the...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot Studio",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795123810,
-   "title": "Microsoft Copilot Studio: Generate documents from the Agent node in workflows",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580865",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "The Agent node can now return files that the agent generates, such as PDF, Word, Excel, PowerPoint, and CSV, as workflow outputs. Works with both inline agents and existing (published) agents. Generated files appear as an ordered files output (name, content...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot Studio",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795123810,
-   "title": "Microsoft Copilot Studio: Share workflows with co-owners for collaborative editing",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580864",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot Studio",
-    "Web"
    ]
   },
   {
@@ -5825,21 +5890,6 @@
   },
   {
    "date": "2026-11-05",
-   "ts": 1793897767,
-   "title": "Discover more of what matters, every time you open a new tab in Microsoft Edge",
-   "url": "https://blogs.windows.com/msedgedev/2026/11/05/discover-more-of-what-matters-every-time-you-open-a-new-tab-in-microsoft-edge/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "A new browser tab is full of possibilities. It can be the start of something you set out to do\u2014or a chance to discover something you didn't know. As the amount of content online has grown, Edge users have told us they want more help cutting through",
-   "status": "",
-   "tags": [
-    "Uncategorized"
-   ]
-  },
-  {
-   "date": "2026-11-05",
    "ts": 1793894400,
    "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
    "url": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/",
@@ -5937,21 +5987,6 @@
   },
   {
    "date": "2026-11-03",
-   "ts": 1793725248,
-   "title": "Raising the bar for 8 GB Windows 11 PCs: what\u2019s improved and how to get it",
-   "url": "https://blogs.windows.com/windowsexperience/2026/11/03/raising-the-bar-for-8-gb-windows-11-pcs-whats-improved-and-how-to-get-it/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "A great Windows experience starts with a simple expectation: your PC should respond when you need it to. You open Start. You launch an app. You switch back to the document or browser tab you left an hour ago and pick up whe",
-   "status": "",
-   "tags": [
-    "PC"
-   ]
-  },
-  {
-   "date": "2026-11-03",
    "ts": 1793723400,
    "title": "Sales Development Agent: Setup Best Practices for Enterprise-Grade Autonomous Prospecting",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/03/sales-development-agent-enterprise-setup-best-practices/",
@@ -5983,23 +6018,6 @@
     "ERP",
     "Microsoft Copilot",
     "Power Platform"
-   ]
-  },
-  {
-   "date": "2026-11-02",
-   "ts": 1793657153,
-   "title": "Client-side threat detection: how Scareware blocker uncovered malicious notification abuse",
-   "url": "https://blogs.windows.com/msedgedev/2026/11/02/client-side-threat-detection-how-scareware-blocker-uncovered-malicious-notification-abuse/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Website notifications were designed to help us stay informed. They can alert you to a new message, remind you of an upcoming event, or share an important update from a service you trust. But scammers are turning this useful browser feature into a pe",
-   "status": "",
-   "tags": [
-    "Uncategorized"
    ]
   },
   {
