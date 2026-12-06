@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 12:29 UTC",
+ "generated_at": "2026-12-06 12:27 UTC",
  "entries": [
   {
    "date": "2026-12-05",
@@ -301,6 +301,34 @@
     "Microsoft Copilot (Microsoft 365)",
     "Web"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796425200,
+   "title": "What\u2019s new in Dynamics 365 Supply Chain Management: Build operations that adapts faster than your markets shift",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-supply-chain-management-whats-new/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Discover what\u2019s new in Dynamics 365 Supply Chain Management and how the latest capabilities help organizations build more agile, resilient operations that can adapt faster as markets shift.",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796413923,
+   "title": "What\u2019s new in Dynamics 365 Project Operations: Turn project performance into more profitable growth",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-project-operations-profitable-growth/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Discover what\u2019s new in Dynamics 365 Project Operations, including Copilot and agents, flexible resource planning, connected service delivery, enhanced financial management, and new billing models. See how these capabilities help project-based businesses...",
+   "status": "",
+   "tags": []
   },
   {
    "date": "2026-12-04",
@@ -6117,22 +6145,6 @@
    ]
   },
   {
-   "date": "2026-10-29",
-   "ts": 1793287800,
-   "title": "Dynamics 365 CX MCP Server \u2013 Sales: Bringing headless CRM to supported AI experiences",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/10/29/dynamics-365-cx-mcp-server-sales/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Dynamics 365 CX MCP Server - Sales brings governed CRM capabilities to supported AI agents and seller experiences, helping sellers take action wherever they work.",
-   "status": "",
-   "tags": [
-    "AI",
-    "Microsoft Dataverse"
-   ]
-  },
-  {
    "date": "2026-10-28",
    "ts": 1793220601,
    "title": "From one prompt to a governed Dataverse app: the Dataverse plugin lands in Copilot Cowork",
@@ -6311,19 +6323,6 @@
     "Agents"
    ],
    "summary": "With business applications in Work IQ, now in public preview, Copilot and agents understand your business too.",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-10-23",
-   "ts": 1792769400,
-   "title": "Helping contact center admins discover what matters, where they work",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/10/23/dynamics-365-contact-center-whats-new-admins/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Discover how the new What\u2019s New experience in Dynamics 365 Contact Center helps admins find AI-powered capabilities, guidance, and updates where they already work.",
    "status": "",
    "tags": []
   },
