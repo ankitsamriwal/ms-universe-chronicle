@@ -1,6 +1,366 @@
 {
- "generated_at": "2026-12-07 14:02 UTC",
+ "generated_at": "2026-12-08 13:44 UTC",
  "entries": [
+  {
+   "date": "2026-12-08",
+   "ts": 1796689169,
+   "title": "Microsoft Purview: DLP for Microsoft Foundry agents",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582698",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Foundry. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Purview",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796689169,
+   "title": "OneNote: Dark Mode in OneNote for the web",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582579",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Users can turn on Dark Mode in OneNote for the web from View &gt; Dark Mode. The ribbon, navigation pane and page switch to a dark color scheme, text and ink colors are adjusted so they stay readable, and OneNote remembers each user's choice. Notebook content...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "OneNote",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796689169,
+   "title": "Microsoft Teams: Spot network issues before your Teams event with expanded support for 1080p resolution",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582565",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Check whether your network is ready for your next Teams event at the resolution you plan to use. IT admins can now choose between 720p and 1080p (4 Mbps) when scheduling a silent test for Teams events in the Teams admin center. This helps you assess bandwidth...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Desktop",
+    "Mac"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796689169,
+   "title": "Planner: Measurable goals in Microsoft Planner",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581741",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Define and track measurable outcomes for your goals in Planner. Set initial, target, current, and aspirational values, and capture progress updates in Notes. View current values directly in the Goals grid, open goal details to make updates, and include the...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Planner",
+    "Desktop",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796689169,
+   "title": "SharePoint: SharePoint setting modernization",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581730",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Classic SharePoint site settings pages will be updated to match the modern SharePoint visual style. As part of this update, the Site Settings page will use a two-level menu instead of a list of links, making it easier for you to find settings by category. The...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "SharePoint",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796689169,
+   "title": "Dynamics 365 Contact Center: Queued webhook recovery for messaging API",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580882",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Queued webhook recovery enables messaging API customers to receive and process messages sent by their contact center representatives while the customer's webhook service was offline. When a customer's webhook service stops responding, Dynamics 365 Contact...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Contact Center",
+    "Developer"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796689169,
+   "title": "Dynamics 365 Contact Center: Contact Center Workspace Embedded experience",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580461",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Contact Center Workspace is a new, performance-oriented experience that embeds in a customer\u2019s CRM, including Salesforce. Rebuilt from the ground up around contact center workflows, it brings incoming requests, active sessions, customer context, and transfers...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Contact Center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796689126,
+   "title": "Microsoft Contact Center Intelligence: conversational agent builder",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575273",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "The new Contact Center Intelligence Conversational Agent Builder provides an end-to-end experience for creating and managing omnichannel conversational agents across voice and chat. Makers can author, test, evaluate, deploy, and monitor agents through a...",
+   "status": "General Availability",
+   "tags": [
+    "Rolling out",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Contact Center Intelligence",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796689126,
+   "title": "Microsoft Copilot (Microsoft 365): Dataverse Data Available in Agent Builder Declarative Agents",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573289",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Makers can now select Power Apps and Dynamics 365 data as a knowledge data source when creating and editing Declarative Agents built in Agent Builder. GA date: November CY2026 Preview date: September CY2026",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Microsoft Dataverse",
+    "Work IQ",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "ts": 1796680800,
+   "title": "Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "When a query in Fabric Data Warehouse runs slower than usual, the first question is usually simple: was the warehouse busy? Until now, Query Insights could tell you whether a SQL pool was under pressure, but not how much of its compute it was actually using....",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-07",
+   "ts": 1796679158,
+   "title": "Hosted agents on your own AKS cluster, in public preview",
+   "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+   "source": "Microsoft Foundry blog",
+   "source_id": "foundry_blog",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and invokes the agents with the same APIs, azd flow and endpoint; the compute runs on your cluster. Here's how it...",
+   "status": "",
+   "tags": [
+    "Microsoft Foundry",
+    "aks",
+    "byo-aks",
+    "Foundry Agent Service",
+    "Hosted Agents",
+    "kubernetes"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "ts": 1796670000,
+   "title": "What\u2019s new in Dynamics 365 Field Service: Improve service performance and unlock new revenue opportunities",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/whats-new-dynamics-365-field-service/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Discover what\u2019s new in Dynamics 365 Field Service, including AI-powered scheduling, asset maintenance, mobile capabilities, and new service models.",
+   "status": "",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "ts": 1796667641,
+   "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+   "url": "https://azure.microsoft.com/updates?id=582748",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768. The rollo",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "Compute",
+    "Mobile",
+    "Web",
+    "Containers",
+    "Internet of Things",
+    "App Service",
+    "Azure Functions"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "ts": 1796666531,
+   "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+   "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+   "source": "Microsoft Foundry blog",
+   "source_id": "foundry_blog",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "Azure Speech LLM 11-2026 expands multilingual transcription to 103 languages across 114 locales, with faster processing and improved recognition.",
+   "status": "",
+   "tags": [
+    "Microsoft Foundry",
+    "azure-ai-speech",
+    "llm-speech",
+    "multilingual-speech",
+    "speech-to-text"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "ts": 1796664869,
+   "title": "[In preview] Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces",
+   "url": "https://azure.microsoft.com/updates?id=582502",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "Customers who meet the prerequisites can now open a support case with Databricks directly from their Azure Databricks workspace, using the Get support form. The feature is in Public Preview and is currently available in global Azure public regions only. T",
+   "status": "In preview",
+   "tags": [
+    "In preview",
+    "AI + machine learning",
+    "Analytics",
+    "Azure Databricks",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "ts": 1796662800,
+   "title": "B2B commerce with Dynamics 365: Simplify complex buying",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/07/b2b-commerce-with-dynamics-365-simplify-complex-buying/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Discover how B2B commerce is evolving across digital self-service, trade counter sales, ERP, and agent-assisted experiences to support the way businesses actually buy.",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-07",
+   "ts": 1796662469,
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
+   "status": "",
+   "tags": [
+    "AI & ML"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "ts": 1796662346,
+   "title": "[Launched] Generally Available: Terraform support for Azure HorizonDB",
+   "url": "https://azure.microsoft.com/updates?id=578291",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows. With this support, you can: Define supported Azure HorizonDB resources",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "Databases",
+    "Azure HorizonDB",
+    "Microsoft Ignite",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "ts": 1796659200,
+   "title": "Service Agent in Microsoft 365: Scale customer service across your organization",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Service Agent in Microsoft 365 brings autonomous service capabilities into the flow of work, helping employees resolve issues, coordinate follow-up, and deliver consistent customer experiences across the enterprise.",
+   "status": "",
+   "tags": [
+    "AI"
+   ]
+  },
   {
    "date": "2026-12-05",
    "ts": 1796428816,
@@ -192,7 +552,8 @@
     "Worldwide (Standard Multi-Tenant)",
     "Microsoft Teams",
     "Desktop",
-    "Mac"
+    "Mac",
+    "Web"
    ]
   },
   {
@@ -272,11 +633,11 @@
     "In development",
     "General Availability",
     "Worldwide (Standard Multi-Tenant)",
+    "GCC",
     "GCC High",
     "DoD",
     "Microsoft Teams",
-    "Android",
-    "iOS"
+    "Android"
    ]
   },
   {
@@ -725,6 +1086,19 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
+   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
    "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
    "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
    "source": "Windows blog",
@@ -737,19 +1111,6 @@
     "PC",
     "Accessibility"
    ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
-   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-12-03",
@@ -3109,28 +3470,6 @@
   {
    "date": "2026-11-24",
    "ts": 1795479191,
-   "title": "Microsoft Teams: Raise your hand to speak up at large events with up to 100,000 attendees",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581720",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Ask your questions live and take part in the conversation, even at events with up to 100,000 attendees. In events this size, attendees can now raise their hand in Teams when they have a question. Organizers can then let people with a raised hand turn on their...",
-   "status": "General Availability",
-   "tags": [
-    "Rolling out",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android",
-    "Desktop",
-    "iOS",
-    "Mac"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
    "title": "Microsoft Teams: Improved device settings experience on Teams Rooms on Android",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581965",
    "source": "Microsoft 365 roadmap",
@@ -3148,6 +3487,28 @@
     "DoD",
     "Microsoft Teams",
     "Android"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "ts": 1795479191,
+   "title": "Microsoft Teams: Raise your hand to speak up at large events with up to 100,000 attendees",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581720",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Ask your questions live and take part in the conversation, even at events with up to 100,000 attendees. In events this size, attendees can now raise their hand in Teams when they have a question. Organizers can then let people with a raised hand turn on their...",
+   "status": "General Availability",
+   "tags": [
+    "Rolling out",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Android",
+    "Desktop",
+    "iOS",
+    "Mac"
    ]
   },
   {
@@ -3308,69 +3669,6 @@
     "Worldwide (Standard Multi-Tenant)",
     "Microsoft Edge",
     "Web"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Microsoft Copilot (Microsoft 365): The more you use Copilot in Office the better it gets",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580889",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Copilot in Word, Excel, PowerPoint, and Workspaces across Copilot App and OneNote will use memory to learn your work patterns and personalize responses. With memory, Copilot can offer more relevant suggestions, hold the pen in a way that represents you, and...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "Current Channel",
-    "General Availability",
-    "Preview",
-    "Targeted Release",
-    "Worldwide (Standard Multi-Tenant)",
-    "Excel",
-    "Microsoft 365"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Outlook: Add Custom Flag Descriptions for Clearer Follow-Ups",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580885",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "You can add custom text to an email's follow-up flag to describe what you need to do. Use your own words to capture the next step for each flagged message. This gives you a clear reminder of why you flagged the email when you return to it....",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Outlook",
-    "Desktop",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "PowerPoint: Customize your Presenter view layout",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579892",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "New controls in Presenter view will let you reposition and resize the speaker notes, set speaker notes to a specific text size, and customize the position of slides and notes into a view that works for you. The existing layout will remain the default unless...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "PowerPoint",
-    "Mac"
    ]
   },
   {
@@ -3842,72 +4140,6 @@
   },
   {
    "date": "2026-11-21",
-   "ts": 1795229745,
-   "title": "Manage workforce requests in Microsoft 365 Copilot",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581992",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Dynamics 365 Workforce Engagement Management (WEM) integrates with Microsoft 365 Copilot through Model Context Protocol (MCP) tools. These tools connect Microsoft 365 Copilot with Dynamics 365 and Dataverse so supervisors and customer service representatives...",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Dynamics 365 Customer Service",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "ts": 1795229745,
-   "title": "Trigger quality evaluations when a support case is resolved",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581987",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "MLOps"
-   ],
-   "summary": "Quality evaluation plans can now run automatically when a support case is resolved. This helps organizations evaluate customer interactions at the right point in the service lifecycle, without relying only on scheduled or manual review processes. By...",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Service",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "ts": 1795229696,
-   "title": "Sampling bulk records for quality evaluation equally by representatives",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581993",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "MLOps"
-   ],
-   "summary": "Quality evaluaton allows quality managers to create bulk record samples with equal distribution across representatives. This helps ensure sampling is balanced and avoids over- or under-representing any individual representative in review sets. When generating...",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Contact Center",
-    "Dynamics 365 Customer Service",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-21",
    "ts": 1795221913,
    "title": "[Launched] Generally Available: Governance policy guidance in Foundry Canvas and VS Code",
    "url": "https://azure.microsoft.com/updates?id=581463",
@@ -3946,69 +4178,6 @@
     "Microsoft Foundry",
     "Features",
     "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "ts": 1795220095,
-   "title": "Microsoft Teams: Set and manage meeting timers in Teams Rooms on Windows",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581893",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Keep meetings on track with a shared countdown timer in Microsoft Teams Rooms on Windows. Start, pause, resume, or cancel a timer from the room\u2019s touch console, with the countdown visible on the front-of-room display and in participants\u2019 meeting views....",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Desktop",
-    "Teams and Surface Devices"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "ts": 1795216827,
-   "title": "Work IQ: Listen",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570867",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [],
-   "summary": "Enable agents to listen for supported Work IQ events and respond as relevant changes occur. GA date: January CY2027 Preview date: December CY2026",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Work IQ",
-    "Microsoft Copilot (Microsoft 365)",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "ts": 1795216827,
-   "title": "Planner: Tab support for shared and private channels in Microsoft Teams in GCC, GCC-H and DoD",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581866",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Now you can add Microsoft Planner as a tab in shared and private channels in Microsoft Teams, which allows to create and manage tasks directly within the channel. GA date: January CY2027",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "GCC",
-    "GCC High",
-    "DoD",
-    "Microsoft Teams",
-    "Planner",
-    "Desktop"
    ]
   },
   {
@@ -5154,71 +5323,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794948451,
-   "title": "[In preview] Public Preview: Agent Grid helping secure AI agent communications",
-   "url": "https://azure.microsoft.com/updates?id=580684",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Security & Identity",
-   "lenses": [
-    "Agents",
-    "Security happenings"
-   ],
-   "summary": "Agent Grid is now in public preview, bringing identity-based Zero Trust network security to AI agents on supported Azure environments. Security teams can govern communications among agents, models, tools, and external services through centrally managed po",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Microsoft Ignite",
-    "Security",
-    "Services"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794947353,
-   "title": "[In preview] Public Preview: Azure Adaptive Virtual Patching",
-   "url": "https://azure.microsoft.com/updates?id=580689",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Azure Adaptive Virtual Patching introduces an AI-orchestrated Adaptive Shield designed to reduce exposure to new, emerging, and newly disclosed zero-day vulnerabilities while customers test and deploy software patches. The initial workload focus is Linux",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Microsoft Ignite",
-    "Security",
-    "Services"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794947249,
-   "title": "[In preview] Public Preview: AI Security add-on for Azure Firewall Premium",
-   "url": "https://azure.microsoft.com/updates?id=580694",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "AI Security, a new add-on for Azure Firewall Premium, is now in public preview. Announced at Microsoft Ignite, it introduces five capabilities to help you protect AI applications, safeguard sensitive data, strengthen malware and application defenses, and",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Networking",
-    "Security",
-    "Azure Firewall",
-    "Microsoft Ignite",
-    "Security",
-    "Services",
-    "Feature"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794940843,
    "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
    "url": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
@@ -5306,19 +5410,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794940200,
-   "title": "Build and operate intelligent apps with Microsoft Fabric: New capabilities at Ignite 2026",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Build-and-operate-intelligent-apps-with-Microsoft-Fabric-New/ba-p/5423020",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "If you haven\u2019t already, read&nbsp; Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. AI-powered development tools are making it faster than ever to...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794940169,
    "title": "Maintainers don\u2019t need more AI bug reports. They need fixes.",
    "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
@@ -5331,27 +5422,6 @@
    "tags": [
     "Open Source",
     "Maintainers",
-    "AI security",
-    "GitHub Security Lab",
-    "maintainers",
-    "open source",
-    "Security"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940169,
-   "title": "Maintainers don\u2019t need more AI bug reports. They need fixes.",
-   "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
-   "status": "",
-   "tags": [
-    "Maintainers",
-    "Open Source",
     "AI security",
     "GitHub Security Lab",
     "maintainers",
@@ -5973,30 +6043,6 @@
    ]
   },
   {
-   "date": "2026-11-05",
-   "ts": 1793878848,
-   "title": "What\u2019s new in Microsoft Foundry | October 2026",
-   "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-october-2026/",
-   "source": "Microsoft Foundry blog",
-   "source_id": "foundry_blog",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Plan your Microsoft Ignite November 17-20 viewing, then explore October's Copilot harness preview, GA browser automation and hosted-agent resilience, Decisions API, and SDK updates with chapter-linked Handoff demos.",
-   "status": "",
-   "tags": [
-    "Microsoft Foundry",
-    "What's New",
-    "agents",
-    "Browser Automation",
-    "decisions-api",
-    "Foundry Agent Service",
-    "Foundry Local",
-    "Hosted Agents"
-   ]
-  },
-  {
    "date": "2026-11-04",
    "ts": 1793808000,
    "title": "Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads",
@@ -6014,41 +6060,6 @@
    ]
   },
   {
-   "date": "2026-11-03",
-   "ts": 1793723400,
-   "title": "Sales Development Agent: Setup Best Practices for Enterprise-Grade Autonomous Prospecting",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/03/sales-development-agent-enterprise-setup-best-practices/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents",
-    "Security happenings"
-   ],
-   "summary": "Learn best practices for setting up Sales Development Agent for enterprise prospecting, including governance, CRM integration, security, testing, and scalable deployment.",
-   "status": "",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "date": "2026-11-03",
-   "ts": 1793721600,
-   "title": "Bringing sustainability into the Dynamics 365 ERP portfolio",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/03/bringing-sustainability-into-the-dynamics-365-erp-portfolio/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Introducing Microsoft Dynamics 365 Sustainability, which brings Microsoft Sustainability Manager into the Dynamics 365 ERP portfolio. Explore how connected sustainability and business data can help organizations record environmental impact, report progress,...",
-   "status": "",
-   "tags": [
-    "ERP",
-    "Microsoft Copilot",
-    "Power Platform"
-   ]
-  },
-  {
    "date": "2026-11-02",
    "ts": 1793652742,
    "title": "The Platform Behind the Next AI Breakthrough",
@@ -6062,19 +6073,6 @@
    "tags": [
     "AI + machine learning"
    ]
-  },
-  {
-   "date": "2026-11-02",
-   "ts": 1793635200,
-   "title": "Build Asset-as-a-Service models with Rental Management in Dynamics 365",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/02/build-asset-as-a-service-models-with-rental-management-in-dynamics-365/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Explore how Rental Management in Dynamics 365 can help equipment businesses support Asset-as-a-Service models by connecting rental, service, sales, and finance on a shared ERP foundation.",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-11-02",
@@ -6181,27 +6179,6 @@
     "Extensions",
     "OIDC",
     "Trusted Publishing"
-   ]
-  },
-  {
-   "date": "2026-10-28",
-   "ts": 1793205906,
-   "title": "Introducing the Microsoft Copilot harness in Foundry Agent Service",
-   "url": "https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/",
-   "source": "Microsoft Foundry blog",
-   "source_id": "foundry_blog",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "A model can reason about a task. Completing that task takes more: the right context, tools, execution environment, and controls, and an agent loop that brings them together. Microsoft\u2019s unified harness strategy brings a shared execution foundation across our...",
-   "status": "",
-   "tags": [
-    "Agents",
-    "Foundry Agent Service",
-    "Microsoft Foundry",
-    "agent-service",
-    "ai-agents"
    ]
   },
   {
