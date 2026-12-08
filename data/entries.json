@@ -1,6 +1,29 @@
 {
- "generated_at": "2026-12-08 13:44 UTC",
+ "generated_at": "2026-12-08 14:49 UTC",
  "entries": [
+  {
+   "date": "2026-12-08",
+   "ts": 1796740468,
+   "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+   "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+   "source": "Microsoft Foundry blog",
+   "source_id": "foundry_blog",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Entra identity, with no AI gateway and no API key. Every session gets its own sandbox and keeps its home folder....",
+   "status": "",
+   "tags": [
+    "Microsoft Foundry",
+    "agent-identity",
+    "coding-agents",
+    "Foundry Agent Service",
+    "Hosted Agents",
+    "opencode",
+    "pi"
+   ]
+  },
   {
    "date": "2026-12-08",
    "ts": 1796689169,
@@ -6018,28 +6041,6 @@
     "AI",
     "Agent Experience",
     "AX"
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "ts": 1793887238,
-   "title": "Bring Agentic Coding On-Device with Foundry Local",
-   "url": "https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/",
-   "source": "Microsoft Foundry blog",
-   "source_id": "foundry_blog",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Foundry Local brings agentic coding directly to developer hardware.",
-   "status": "",
-   "tags": [
-    "Microsoft Foundry",
-    "coding",
-    "Foundry Local",
-    "GitHub Copilot",
-    "Local AI",
-    "on-device"
    ]
   },
   {
