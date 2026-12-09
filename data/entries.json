@@ -1,6 +1,125 @@
 {
- "generated_at": "2026-12-08 14:49 UTC",
+ "generated_at": "2026-12-09 13:46 UTC",
  "entries": [
+  {
+   "date": "2026-12-09",
+   "ts": 1796775127,
+   "title": "Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581796",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Business skills for Dynamics 365 Business Performance Planning let customer, partner and Copilot agents work directly with Business Performance Planning through Dataverse MCP. Users describe what they need in business terms, and the agent can call the right...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Finance",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796760386,
+   "title": "Secure your repository in two minutes with gh secure",
+   "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.",
+   "status": "",
+   "tags": [
+    "Security",
+    "GitHub Security Lab"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796758292,
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Agents",
+    "Security happenings"
+   ],
+   "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.",
+   "status": "",
+   "tags": [
+    "ClickFix",
+    "Social engineering"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796754610,
+   "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+   "url": "https://azure.microsoft.com/updates?id=582662",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "Regions & Datacenters",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796752800,
+   "title": "Strengthening security in Microsoft Fabric: Outbound Access Protection expands to more workloads",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Protecting sensitive data and preventing unauthorized data movement are critical priorities for organizations adopting modern analytics platforms. As organizations bring more data and analytics workloads into Microsoft Fabric, they need consistent security...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796749200,
+   "title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Your real-time data is already flowing through Azure Event Hubs. Now you can bring that stream into Microsoft Fabric without creating another copy for the eventstream's default stream.&nbsp; Today, we're announcing&nbsp; Azure Event Hubs shortcuts to...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796743872,
+   "title": "Continue reading: Governments must now define the safe frontier of AI development",
+   "url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
+   "source": "Microsoft AI news",
+   "source_id": "mai_news",
+   "family": "AI & Copilot",
+   "lenses": [
+    "MAI models"
+   ],
+   "summary": "",
+   "status": "",
+   "tags": []
+  },
   {
    "date": "2026-12-08",
    "ts": 1796740468,
@@ -1109,6 +1228,24 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
+   "title": "What\u2019s new in Microsoft Security: December 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "This month\u2019s In the Loop focuses on their practical implications for security, endpoint, and identity teams.",
+   "status": "",
+   "tags": [
+    "In the Loop",
+    "Microsoft Agent 365"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
    "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
    "source": "Fabric updates blog",
@@ -1137,24 +1274,6 @@
   },
   {
    "date": "2026-12-03",
-   "ts": 1796317200,
-   "title": "What\u2019s new in Microsoft Security: December 2026",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "This month\u2019s In the Loop focuses on their practical implications for security, endpoint, and identity teams.",
-   "status": "",
-   "tags": [
-    "In the Loop",
-    "Microsoft Agent 365"
-   ]
-  },
-  {
-   "date": "2026-12-03",
    "ts": 1796265266,
    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
@@ -1168,6 +1287,27 @@
    "status": "",
    "tags": [
     "Malware"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ts": 1796255907,
+   "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582049",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share....",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Desktop",
+    "Mac"
    ]
   },
   {
@@ -1187,26 +1327,6 @@
     "Worldwide (Standard Multi-Tenant)",
     "Microsoft Edge",
     "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582049",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share....",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Desktop",
-    "Mac"
    ]
   },
   {
@@ -1616,6 +1736,47 @@
   {
    "date": "2026-12-01",
    "ts": 1796169572,
+   "title": "Microsoft Teams: See two shared screens side by side in Teams Rooms",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582103",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Keep meetings in Teams Rooms on Android moving with fewer interruptions from passing screen sharing back and forth. You can now view up to two shared screens side by side and switch to an expanded view when you want to focus on one. You can see who is...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Android"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
+   "title": "Microsoft Teams: Share key moments from your large events with Event Highlights",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581727",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Help people quickly catch up on what mattered after your large events in Teams. Event Highlights is coming soon for eligible users and uses AI to create highlights from the transcript of events optimized for scale (previously called town halls). After your...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Microsoft Teams",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ts": 1796169572,
    "title": "Planner: Custom templates in shared and private channels in Microsoft Teams",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582255",
    "source": "Microsoft 365 roadmap",
@@ -1676,25 +1837,6 @@
     "Planner",
     "Desktop",
     "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Teams: See two shared screens side by side in Teams Rooms",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582103",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Keep meetings in Teams Rooms on Android moving with fewer interruptions from passing screen sharing back and forth. You can now view up to two shared screens side by side and switch to an expanded view when you want to focus on one. You can see who is...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android"
    ]
   },
   {
@@ -1951,25 +2093,6 @@
     "Worldwide (Standard Multi-Tenant)",
     "Microsoft Viva",
     "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Teams: Share key moments from your large events with Event Highlights",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581727",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Help people quickly catch up on what mattered after your large events in Teams. Event Highlights is coming soon for eligible users and uses AI to create highlights from the transcript of events optimized for scale (previously called town halls). After your...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Desktop"
    ]
   },
   {
@@ -3676,25 +3799,6 @@
    ]
   },
   {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Microsoft Edge: Choose a Profile at Startup",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581721",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Microsoft Edge is introducing a profile picker at startup, making it easier to begin each browsing session with the right profile. Users can choose among their work, personal, or other available profiles, add a new profile, or browse as a guest before opening...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Edge",
-    "Web"
-   ]
-  },
-  {
    "date": "2026-11-23",
    "ts": 1795468592,
    "title": "[In preview] Public Preview: Enterprise Knowledge Graph in Foundry IQ",
@@ -4538,23 +4642,6 @@
   {
    "date": "2026-11-19",
    "ts": 1795104000,
-   "title": "Unlock new possibilities for Dynamics 365 ERP with Work IQ and business skills",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/19/unlock-new-possibilities-for-dynamics-365-erp-with-work-iq-and-business-skills/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "See how Dynamics 365 ERP in Work IQ helps organizations connect Copilot and agents to governed ERP data, actions, and reusable business skills.",
-   "status": "",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795104000,
    "title": "The best things in open source are built together",
    "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
    "source": "GitHub blog",
@@ -4595,6 +4682,23 @@
    ]
   },
   {
+   "date": "2026-11-19",
+   "ts": 1795104000,
+   "title": "Unlock new possibilities for Dynamics 365 ERP with Work IQ and business skills",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/19/unlock-new-possibilities-for-dynamics-365-erp-with-work-iq-and-business-skills/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "See how Dynamics 365 ERP in Work IQ helps organizations connect Copilot and agents to governed ERP data, actions, and reusable business skills.",
+   "status": "",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
    "date": "2026-11-18",
    "ts": 1795028400,
    "title": "Turn AI ambition into real business value with Power Platform",
@@ -4604,19 +4708,6 @@
    "family": "Power Platform & Fabric",
    "lenses": [],
    "summary": "At Microsoft Ignite 2026, see how Power Platform helps you put AI to work without starting over.",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1795027044,
-   "title": "Fabric November 2026 Feature Summary",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-November-2026-Feature-Summary/ba-p/5414311",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "If you haven\u2019t already, read&nbsp; Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. ________________________ Welcome to the November 2026 Microsoft...",
    "status": "",
    "tags": []
   },
@@ -4698,19 +4789,6 @@
     "Microsoft Ignite",
     "Feature"
    ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1795024786,
-   "title": "Bringing trusted Fabric IQ context to wherever people and agents work",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bringing-trusted-Fabric-IQ-context-to-wherever-people-and-agents/ba-p/5423049",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "If you haven\u2019t already, read&nbsp; Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. Over the past year, AI has moved from answering questions to...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-11-18",
@@ -5325,27 +5403,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794948673,
-   "title": "[In preview] Public Preview: Perimeter link (cross perimeter) in network security perimeter",
-   "url": "https://azure.microsoft.com/updates?id=579206",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "This capability enables secure connectivity between resources protected by different network security perimeters, while maintaining strong perimeter-based access controls. With this release, customers can confidently adopt network security perimeter acros",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Networking",
-    "Azure Private Link",
-    "Microsoft Ignite",
-    "Feature"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794940843,
    "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
    "url": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
@@ -5429,27 +5486,6 @@
     "Microsoft Fabric",
     "Microsoft Ignite",
     "Microsoft IQ"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940169,
-   "title": "Maintainers don\u2019t need more AI bug reports. They need fixes.",
-   "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
-   "status": "",
-   "tags": [
-    "Open Source",
-    "Maintainers",
-    "AI security",
-    "GitHub Security Lab",
-    "maintainers",
-    "open source",
-    "Security"
    ]
   },
   {
@@ -5764,24 +5800,6 @@
    "summary": "Spot performance and reliability issues sooner with hourly alerts in Monitor. By checking supported health metrics hourly instead of daily, these alerts help your team identify issues across apps, flows, and agents\u2014and respond faster when thresholds are...",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-11-11",
-   "ts": 1794416100,
-   "title": "Lessons from 59 Linux Kernel Bug Reports",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Microsoft FORGE Lab researchers used codename MDASH to investigate Linux kernel vulnerabilities, resulting in 59 upstream bug reports, 33 assigned CVEs, and 38 merged fixes. The research includes eight demonstrated local root privilege-escalation exploits and...",
-   "status": "",
-   "tags": [
-    "Frontier AI models",
-    "Linux"
-   ]
   },
   {
    "date": "2026-11-10",
