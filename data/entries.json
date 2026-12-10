@@ -1,6 +1,223 @@
 {
- "generated_at": "2026-12-09 17:14 UTC",
+ "generated_at": "2026-12-10 13:32 UTC",
  "entries": [
+  {
+   "date": "2026-12-10",
+   "ts": 1796866601,
+   "title": "GitHub availability report: November 2026",
+   "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [],
+   "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.",
+   "status": "",
+   "tags": [
+    "News & insights",
+    "Company news"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796861387,
+   "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583106",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "SharePoint",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796861387,
+   "title": "Microsoft 365 Apps: Cloud Update \u2013 Improvements to update delivery and rollout scheduling",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582983",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Cloud Update is introducing improvements to policy delivery and update scheduling, making rollouts more predictable and giving IT admins more control over timing. Here is what this means for you: Updates start sooner: Each device will receive its update...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft 365",
+    "Microsoft 365 app",
+    "Desktop",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796861387,
+   "title": "Microsoft Edge: Skills Recorder",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582978",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later. GA date: March CY2027 Preview date: December...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Edge",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796861387,
+   "title": "Microsoft Teams: Drag and Drop Video Participants in a meeting",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582831",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Meeting participants can now drag and drop video tiles on the main meeting stage to rearrange the order in which people appear. This lets you keep the people who matter most to the conversation in view. Changes apply only to your view and don't affect what...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "Microsoft Teams",
+    "Desktop",
+    "Mac"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796861387,
+   "title": "Dynamics 365 Finance: Recipient generated electronic self-billed invoices in India",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582699",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Starting from 01 January 2027, taxpayers in India must submit electronic invoices on behalf of their vendors for any acquisitions from unregistered Indian suppliers or when ordering services from foreign suppliers. GA date: December CY2026",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Finance",
+    "Dynamics 365 Supply Chain Management",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796861387,
+   "title": "Dynamics 365 Project Operations: Expense Agent using MCP & business skills",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581897",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "The Expense Agent in Dynamics 365 Project Operations takes the manual work out of expense reporting by automatically creating, itemizing and matching expenses. With MCP and business skills, you can also manage your expenses by chatting with an assistant on...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Dynamics 365 Project Operations"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "ts": 1796840977,
+   "title": "Creative coding from algoraves to quantum computing",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [],
+   "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.",
+   "status": "",
+   "tags": [
+    "AI & ML",
+    "Generative AI",
+    "GitHub Podcast"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "ts": 1796840003,
+   "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+   "url": "https://azure.microsoft.com/updates?id=582477",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "We\u2019re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
+   "status": "In preview",
+   "tags": [
+    "In preview",
+    "Databases",
+    "Hybrid + multicloud",
+    "Azure Database for PostgreSQL",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "ts": 1796839268,
+   "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Data agents in Microsoft Fabric let people ask questions about their data in plain language. Behind every answer, the agent has to turn that question into the right SQL or DAX query. For new or complex questions, the agent needs to explore the schema, reason...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-09",
+   "ts": 1796839200,
+   "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+   "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+   "source": "Azure blog",
+   "source_id": "azure_blog",
+   "family": "Azure",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and...",
+   "status": "",
+   "tags": [
+    "Storage",
+    "AI"
+   ]
+  },
   {
    "date": "2026-12-09",
    "ts": 1796835710,
@@ -39,6 +256,21 @@
    "tags": [
     "PC"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "ts": 1796828400,
+   "title": "Delivering the next wave of agentic business processes in Dynamics 365",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Discover the latest Dynamics 365 innovations bringing Copilot, agents, and business context together to help organizations transform business processes across sales, service, finance, and operations.",
+   "status": "",
+   "tags": []
   },
   {
    "date": "2026-12-09",
@@ -143,6 +375,23 @@
    "summary": "Your real-time data is already flowing through Azure Event Hubs. Now you can bring that stream into Microsoft Fabric without creating another copy for the eventstream's default stream.&nbsp; Today, we're announcing&nbsp; Azure Event Hubs shortcuts to...",
    "status": "",
    "tags": []
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796749200,
+   "title": "What\u2019s new in Dynamics 365 Commerce: Turn changing buying behavior into profitable growth",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Discover the latest Dynamics 365 Commerce innovations across Copilot and agents, B2B selling, mobile POS, pricing, inventory, fulfillment, and extensibility.",
+   "status": "",
+   "tags": [
+    "AI"
+   ]
   },
   {
    "date": "2026-12-08",
@@ -1282,6 +1531,19 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
+   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
    "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
    "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
    "source": "Windows blog",
@@ -1312,19 +1574,6 @@
     "In the Loop",
     "Microsoft Agent 365"
    ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
-   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-12-03",
@@ -2794,6 +3043,7 @@
    "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes.",
    "status": "",
    "tags": [
+    "ARTEX",
     "Frontier AI models",
     "Supply chain attack"
    ]
@@ -3620,23 +3870,6 @@
   },
   {
    "date": "2026-11-24",
-   "ts": 1795536000,
-   "title": "These are the gifts developers will actually want",
-   "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "The developer you're shopping for hasn\u2019t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.",
-   "status": "",
-   "tags": [
-    "Company news",
-    "News & insights",
-    "GitHub Shop"
-   ]
-  },
-  {
-   "date": "2026-11-24",
    "ts": 1795533793,
    "title": "Is \u201csort by impact\u201d just vibes?",
    "url": "https://devblogs.microsoft.com/blog/is-sort-by-impact-just-vibes/",
@@ -3731,125 +3964,6 @@
     "Desktop",
     "iOS",
     "Mac"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Dynamics 365 Customer Insights - Journeys: Stop tracking email opens without disabling other tracking",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581967",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Choose whether to track email opens separately from other tracking in Dynamics 365 Customer Insights - Journeys. A dedicated consent purpose lets you omit tracking pixels from new emails while link clicks, website interactions, UTM parameters, and form...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Dynamics 365 Contact Center: Set wait times as short as 5 seconds in orchestration playbooks",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581803",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Orchestration playbooks can now re-evaluate the conditions every 5 seconds instead of every 30 seconds. With this shorter interval, you get finer control over priority escalation and Bullseye pool expansion. As a result, conversations reach the right queue or...",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Contact Center",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Dynamics 365 Human Resources: Expand talent sourcing through employee referrals",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581791",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Employee referrals provide organizations with an additional talent-sourcing channel by enabling employees to participate actively in the recruitment process. This capability helps organizations: Expand talent reach: Access potential candidates through...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Human Resources",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Dynamics 365 Sales: Customize how Recommended Actions are prioritized with custom instructions",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581790",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Administrators can customize how the Recommended Actions agent prioritizes actions by configuring natural-language instructions for individual source agents. This gives organizations greater flexibility to align AI-generated recommendations with their sales...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sales",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Dynamics 365 Contact Center: Trace conversation journeys end to end across your contact center",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581759",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Journey Visualization brings live conversation data onto the map of your contact center configuration, so admins can see how conversations actually flow, not just how they were designed to flow. Admins can spot patterns across many conversations, then select...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Contact Center",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Dynamics 365 Contact Center: Visualize and manage your contact center setup with visual designer",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581758",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Visual Designer shows your entire contact center configuration as one interactive map: channels, workstreams, classification and routing rules, queues, and overflow handling, and how they connect. Admins can see how conversations will flow, spot gaps or...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Contact Center",
-    "Web"
    ]
   },
   {
@@ -4660,19 +4774,6 @@
   },
   {
    "date": "2026-11-19",
-   "ts": 1795110505,
-   "title": "Run proactive operations with Real-Time Intelligence in Microsoft Fabric",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Run-proactive-operations-with-Real-Time-Intelligence-in/ba-p/5414256",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "If you haven\u2019t already, read&nbsp; Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. AI is changing how every organization works. For most teams, the...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-19",
    "ts": 1795109128,
    "title": "[In preview] Public Preview: Database Agent for Azure Database for PostgreSQL",
    "url": "https://azure.microsoft.com/updates?id=579579",
@@ -4691,27 +4792,6 @@
     "Azure Database for PostgreSQL",
     "Microsoft Ignite",
     "Feature"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "ts": 1795104000,
-   "title": "The best things in open source are built together",
-   "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.",
-   "status": "",
-   "tags": [
-    "Open Source",
-    "Maintainers",
-    "accessibility",
-    "Collaboration",
-    "community",
-    "open source",
-    "open source community"
    ]
   },
   {
@@ -5415,27 +5495,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794948748,
-   "title": "[In preview] Public Preview: Service tags for inbound rules in network security perimeter",
-   "url": "https://azure.microsoft.com/updates?id=579201",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Announcing the public preview of 'service tags as inbound rules' support for third-party customers in network security perimeter. This new capability simplifies how customers manage access to in network security perimeter-protected resources by allowing t",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Networking",
-    "Azure Private Link",
-    "Microsoft Ignite",
-    "Feature"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794940843,
    "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
    "url": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
@@ -5943,23 +6002,6 @@
   },
   {
    "date": "2026-11-06",
-   "ts": 1793991600,
-   "title": "Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Cloud ERP for Product-Centric Enterprises",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/06/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-erp-for-product-centric-enterprises/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Microsoft is named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Cloud ERP for Product-Centric Enterprises. Explore how Dynamics 365 helps manufacturers and distributors adapt operations with connected ERP, Copilot, and agents.",
-   "status": "",
-   "tags": [
-    "ERP"
-   ]
-  },
-  {
-   "date": "2026-11-06",
    "ts": 1793988311,
    "title": "Announcing new builds for 6 November 2026",
    "url": "https://blogs.windows.com/windows-insider/2026/11/06/announcing-new-builds-for-6-november-2026/",
@@ -6010,22 +6052,6 @@
     "ci-cd",
     "evaluations",
     "Hosted Agents"
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "ts": 1793903400,
-   "title": "Microsoft Dynamics 365 named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Cloud ERP for Service-Centric Enterprises",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/05/microsoft-dynamics-365-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-erp-for-service-centric-enterprises/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "See why Dynamics 365 was named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Cloud ERP for Service-Centric Enterprises.",
-   "status": "",
-   "tags": [
-    "ERP",
-    "Microsoft Copilot"
    ]
   },
   {
@@ -6352,23 +6378,6 @@
    "summary": "Discover how Microsoft Power Platform and Microsoft Copilot Studio are shaping the next generation of business software with AI-powered development, agents, apps, workflows, and enterprise governance. Learn why Microsoft was recognized as a Leader in two 2026...",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-10-20",
-   "ts": 1792517687,
-   "title": "Advancing digital sovereignty with greater control and choice",
-   "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice/",
-   "source": "Azure blog",
-   "source_id": "azure_blog",
-   "family": "AI & Copilot",
-   "lenses": [],
-   "summary": "Across conversations with leaders in government, critical infrastructure and regulated industries, one priority consistently rises to the top: putting technology to work on the most important systems while maintaining the control those systems require.",
-   "status": "",
-   "tags": [
-    "AI + machine learning",
-    "Hybrid + multicloud",
-    "Microsoft Sovereign Cloud"
-   ]
   },
   {
    "date": "2026-10-20",
