@@ -1,6 +1,23 @@
 {
- "generated_at": "2026-12-10 13:32 UTC",
+ "generated_at": "2026-12-10 18:47 UTC",
  "entries": [
+  {
+   "date": "2026-12-10",
+   "ts": 1796923873,
+   "title": "Making the web a better place to discover and install apps",
+   "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible. We're excited to announce a new feature, ava",
+   "status": "",
+   "tags": [
+    "Uncategorized",
+    "Progressive Web Apps",
+    "Web Platform"
+   ]
+  },
   {
    "date": "2026-12-10",
    "ts": 1796866601,
@@ -1531,19 +1548,6 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
-   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
    "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
    "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
    "source": "Windows blog",
@@ -1556,6 +1560,19 @@
     "PC",
     "Accessibility"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
+   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
+   "status": "",
+   "tags": []
   },
   {
    "date": "2026-12-03",
@@ -6002,22 +6019,6 @@
   },
   {
    "date": "2026-11-06",
-   "ts": 1793988311,
-   "title": "Announcing new builds for 6 November 2026",
-   "url": "https://blogs.windows.com/windows-insider/2026/11/06/announcing-new-builds-for-6-november-2026/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "Hello Windows Insiders, Today, we\u2019re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta:",
-   "status": "",
-   "tags": [
-    "PC",
-    "Windows Insider Program"
-   ]
-  },
-  {
-   "date": "2026-11-06",
    "ts": 1793986019,
    "title": "Create and edit non-SPA Power Pages sites with Agentic Coding tools",
    "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/create-and-edit-non-spa-power-pages-sites-with-agentic-coding-tools/",
@@ -6553,21 +6554,6 @@
    "ts": 1788444000,
    "title": "MAI-Transcribe-2",
    "url": "https://microsoft.ai/models/mai-transcribe-2/",
-   "source": "Microsoft AI news",
-   "source_id": "mai_news",
-   "family": "AI & Copilot",
-   "lenses": [
-    "MAI models"
-   ],
-   "summary": "",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-08-12",
-   "ts": 1786550400,
-   "title": "MAI-Thinking-1",
-   "url": "https://microsoft.ai/models/mai-thinking-1/",
    "source": "Microsoft AI news",
    "source_id": "mai_news",
    "family": "AI & Copilot",
