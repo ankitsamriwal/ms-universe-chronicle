@@ -1,6 +1,184 @@
 {
- "generated_at": "2026-12-10 18:47 UTC",
+ "generated_at": "2026-12-11 13:49 UTC",
  "entries": [
+  {
+   "date": "2026-12-11",
+   "ts": 1796948129,
+   "title": "Outlook: Multiple Intune Account Support for Government Accounts on Mobile",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583170",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "Outlook for iOS and Android will support multiple Intune-managed government accounts in a single app experience. This removes the previous single-account limitation for government tenants, allowing users to add and use more than one managed government account...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Outlook",
+    "Android"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1796947440,
+   "title": "Power Automate: Power Automate for desktop: Invoke computer use action in public preview",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582056",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "We're introducing Invoke computer use in public preview, a new Power Automate for desktop action that enables UI automation using AI-powered Computer Use Agent (CUA) models. Makers can describe a task in natural language and let the AI model determine and...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Power Automate"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1796947434,
+   "title": "Microsoft Copilot (Microsoft 365): Empower ERP users with Microsoft 365 Copilot Chat, combining ERP and workplace intelligence for fast decisions",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582070",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Microsoft 365 Copilot Chat is now embedded directly in Dynamics 365 finance and operations, giving users a conversational way to navigate, understand, and act on ERP data. Instead of searching through menus or drilling across multiple pages, users can ask...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Dynamics 365 Finance and Operations cross-app",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1796947408,
+   "title": "OneDrive: Add blank pages, reorder and delete pages in PDFs on iOS devices",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582960",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "We are adding PDF page-management capabilities to the OneDrive app on iOS devices. Users will be able to add blank pages, reorder existing pages and delete pages directly within a PDF, reducing the need to switch to a separate editing app. GA date: February...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "OneDrive",
+    "iOS"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1796947387,
+   "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583087",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "GCC High",
+    "SharePoint",
+    "SharePoint Syntex",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1796947366,
+   "title": "Microsoft Copilot (Microsoft 365): Copilotforce - Salesforce Plugin launched in Microsoft 365 Copilot",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583107",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Salesforce in Microsoft Copilot, also known as Copilotforce, is available in public preview. It brings live Salesforce data into supported Microsoft Copilot experiences. More info:...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796940104,
+   "title": "Update on the May 2026 GitHub security incident",
+   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "AIOps",
+    "Security happenings"
+   ],
+   "summary": "We have completed our review of this incident. In this post, we\u2019re sharing the root cause, impact, and what we\u2019re changing.",
+   "status": "",
+   "tags": [
+    "Security"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796936687,
+   "title": "Share ontologies across organizations with IQ Sharing (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Share-ontologies-across-organizations-with-IQ-Sharing-Preview/ba-p/5464304",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Organizations everywhere are deploying agents to boost productivity. To turn data into reliable insights, those agents need context: what each entity represents and how entities relate to each other. The people who produce the data understand that meaning...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796935038,
+   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+   "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact.",
+   "status": "",
+   "tags": []
+  },
   {
    "date": "2026-12-10",
    "ts": 1796923873,
@@ -17,6 +195,36 @@
     "Progressive Web Apps",
     "Web Platform"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796922000,
+   "title": "Microsoft named a Leader in the 2026 IDC MarketScape for AI-Enabled Manufacturing ERP",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/10/microsoft-named-a-leader-in-the-2026-idc-marketscape-for-ai-enabled-manufacturing-erp/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Microsoft is named a Leader in the 2026 IDC MarketScape for AI-Enabled Manufacturing ERP. Explore how Dynamics 365 brings together manufacturing capabilities, Copilot, and agents to support more connected operations.",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-10",
+   "ts": 1796918400,
+   "title": "Microsoft Copilot in Dynamics 365 ERP apps now in public preview: Chat with Copilot in the apps you use every day",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/10/microsoft-copilot-in-dynamics-365-erp-apps-now-in-public-preview-chat-with-copilot-in-the-apps-you-use-every-day/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Copilot is now in public preview in Dynamics 365 Finance and Supply Chain Management. Discover how users can access live ERP data, ask questions, and take supported actions without leaving their workflow.",
+   "status": "",
+   "tags": []
   },
   {
    "date": "2026-12-10",
@@ -1548,22 +1756,6 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
-   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
-   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
-   "status": "",
-   "tags": [
-    "PC",
-    "Accessibility"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
    "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
    "source": "Fabric updates blog",
@@ -1590,6 +1782,22 @@
    "tags": [
     "In the Loop",
     "Microsoft Agent 365"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
+   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
+   "status": "",
+   "tags": [
+    "PC",
+    "Accessibility"
    ]
   },
   {
@@ -1627,7 +1835,8 @@
     "Worldwide (Standard Multi-Tenant)",
     "Microsoft Teams",
     "Desktop",
-    "Mac"
+    "Mac",
+    "Web"
    ]
   },
   {
@@ -3622,68 +3831,6 @@
    ]
   },
   {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Dynamics 365 Field Service: Custom tooltips and templates on schedule board aggregate views",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579965",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Scheduling teams planning multiday work do so using the aggregate views on the schedule board - the daily, weekly, and monthly views. On those views, multiple bookings are aggregated into a single object that spans the entire period. This improvement will...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Dynamics 365 Field Service",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Dynamics 365 Project Operations: Activity Approvals Agent",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578903",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "The Approvals Agent in Dynamics 365 Project Operations uses AI to perform an initial review of submitted time, expense, and material entries against policy documents written in natural language. It classifies entries as Ready for approval or Needs review,...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Dynamics 365 Project Operations: Mark all eligible actuals ready to invoice in bulk",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578902",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Before you can invoice a project, every eligible unbilled sales actual has to be marked ready to invoice. Today, project managers and billing administrators do that by selecting records in a grid that's capped at 1,000 per page, then repeating the action page...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
    "date": "2026-11-24",
    "ts": 1795542502,
    "title": "[Launched] Generally Available: Azure Site Recovery support for zonal disaster recovery for Ultra disks",
@@ -3870,23 +4017,6 @@
   },
   {
    "date": "2026-11-24",
-   "ts": 1795536000,
-   "title": "These are the gifts developers will actually want",
-   "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "The developer you\u2019re shopping for hasn\u2019t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.",
-   "status": "",
-   "tags": [
-    "News & insights",
-    "Company news",
-    "GitHub Shop"
-   ]
-  },
-  {
-   "date": "2026-11-24",
    "ts": 1795533793,
    "title": "Is \u201csort by impact\u201d just vibes?",
    "url": "https://devblogs.microsoft.com/blog/is-sort-by-impact-just-vibes/",
@@ -3916,72 +4046,6 @@
    "summary": "Link to Fabric helps customers bring Microsoft Dataverse data into Fabric without building and maintaining complex data pipelines. Today, we are announcing two updates that make creating and managing these links simpler and more resilient: \u2022 Cross-region Link...",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Microsoft Teams: Improved device settings experience on Teams Rooms on Android",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581965",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "We\u2019re enhancing the on-device admin settings experience for Teams Rooms on Android by improving information structure, organization and navigation. These updates make it easier for admins to find, understand, and adjust device settings directly from the...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "GCC High",
-    "DoD",
-    "Microsoft Teams",
-    "Android"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Microsoft Teams: Raise your hand to speak up at large events with up to 100,000 attendees",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581720",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Ask your questions live and take part in the conversation, even at events with up to 100,000 attendees. In events this size, attendees can now raise their hand in Teams when they have a question. Organizers can then let people with a raised hand turn on their...",
-   "status": "General Availability",
-   "tags": [
-    "Rolling out",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android",
-    "Desktop",
-    "iOS",
-    "Mac"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "ts": 1795479191,
-   "title": "Microsoft Teams: Share reactions at events with up to 100,000 attendees",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581719",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Stay more engaged and connected with the audience, even at events with up to 100,000 attendees. Teams now supports reactions in events at this scale. You can send reactions during the event and see the reactions others send, so everyone can share the moment...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android",
-    "Desktop",
-    "iOS",
-    "Mac"
-   ]
   },
   {
    "date": "2026-11-23",
@@ -4638,21 +4702,6 @@
    "family": "Power Platform & Fabric",
    "lenses": [],
    "summary": "The November 2026 release of the on-premises data gateway (version 3000.342) continues our commitment to secure, reliable and accessible connectivity between on-premises data sources and Microsoft Fabric services. This release focuses on strengthening gateway...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-20",
-   "ts": 1795176223,
-   "title": "Fabric Data Warehouse at Ignite: Built for AI-era analytics",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Data-Warehouse-at-Ignite-Built-for-AI-era-analytics/ba-p/5414274",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "If you haven\u2019t already, read&nbsp; Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. Our telemetry shows that agentic analytics has arrived. Agents...",
    "status": "",
    "tags": []
   },
@@ -5718,23 +5767,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794939046,
-   "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Discover what's new for Dynamics 365 at Microsoft Ignite 2026, with innovations across Copilot and agents that help businesses work smarter.",
-   "status": "",
-   "tags": [
-    "Microsoft Copilot"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794938700,
    "title": "Introducing the new Microsoft IQ: Putting your organization\u2019s intelligence to work in every agent",
    "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
@@ -5867,23 +5899,6 @@
   },
   {
    "date": "2026-11-11",
-   "ts": 1794426597,
-   "title": "The global socket: how threat actors are weaponizing GSocket for stealthy C2",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Threat actors are deploying GSocket on compromised Linux servers to keep encrypted remote access after the original vulnerability is patched. Learn how to detect, investigate, and remediate this activity.",
-   "status": "",
-   "tags": [
-    "Linux"
-   ]
-  },
-  {
-   "date": "2026-11-11",
    "ts": 1794421468,
    "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
    "url": "https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/",
@@ -5922,23 +5937,6 @@
    "summary": "Power Apps Public preview: Build flexible file experiences with modern attachments The new modern attachments control gives makers a Fluent file experience that works inside forms or as a standalone control on a canvas.",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-11-10",
-   "ts": 1794326400,
-   "title": "Microsoft is named a Leader in 2026 Gartner\u00ae Magic Quadrant\u2122 for CRM Customer Engagement Center",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/10/microsoft-is-named-a-leader-in-2026-gartner-magic-quadrant-for-crm-customer-engagement-center/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Microsoft is named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for CRM Customer Engagement Center. Explore how Dynamics 365 Customer Service is helping organizations scale agentic service and deliver connected customer experiences.",
-   "status": "",
-   "tags": [
-    "CRM"
-   ]
   },
   {
    "date": "2026-11-09",
