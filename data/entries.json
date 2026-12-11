@@ -1,6 +1,58 @@
 {
- "generated_at": "2026-12-11 13:49 UTC",
+ "generated_at": "2026-12-11 19:59 UTC",
  "entries": [
+  {
+   "date": "2026-12-11",
+   "ts": 1797008724,
+   "title": "Trusted agents need trusted content: what\u2019s new in Azure Document Intelligence and Content Understanding",
+   "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+   "source": "Microsoft Foundry blog",
+   "source_id": "foundry_blog",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "Trusted agents need trusted content. Azure Document Intelligence and Content Understanding gives your agents and apps a knowledge extraction system that reads every page reliably at scale, follows your schema, traces every value to its source and scores its...",
+   "status": "",
+   "tags": [
+    "Content Understanding Series",
+    "Microsoft Foundry",
+    "MSIgnite",
+    "azure-ai",
+    "content-understanding",
+    "document-intelligence"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797008458,
+   "title": "A new collection of Windows wallpapers, designed for you",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "Before you open an app or type a word, your PC has already said something. The wallpaper sets the tone. It can make a device feel calm, expansive, and unmistakably yours.",
+   "status": "",
+   "tags": [
+    "PC"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797008400,
+   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom . NET-based espionage frameworks that incorporate modular architectures, layered...",
+   "status": "",
+   "tags": [
+    "Blizzard"
+   ]
+  },
   {
    "date": "2026-12-11",
    "ts": 1796948129,
@@ -1756,15 +1808,18 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
-   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
+   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
    "lenses": [],
-   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
+   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
    "status": "",
-   "tags": []
+   "tags": [
+    "PC",
+    "Accessibility"
+   ]
   },
   {
    "date": "2026-12-03",
@@ -1787,18 +1842,15 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
-   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
-   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
+   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
    "lenses": [],
-   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
+   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
    "status": "",
-   "tags": [
-    "PC",
-    "Accessibility"
-   ]
+   "tags": []
   },
   {
    "date": "2026-12-03",
@@ -5881,23 +5933,6 @@
    ]
   },
   {
-   "date": "2026-11-12",
-   "ts": 1794502800,
-   "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Microsoft Defender Research and the AI Red Team discuss how poisoned datasets and poisoned model checkpoints can trigger remote code execution and other malicious activities.",
-   "status": "",
-   "tags": [
-    "Supply chain attack"
-   ]
-  },
-  {
    "date": "2026-11-11",
    "ts": 1794421468,
    "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
@@ -5953,21 +5988,6 @@
    "status": "",
    "tags": [
     "Content Understanding Series"
-   ]
-  },
-  {
-   "date": "2026-11-09",
-   "ts": 1794243305,
-   "title": "Shop faster and save money with built-in tools in Microsoft Edge",
-   "url": "https://blogs.windows.com/msedgedev/2026/11/09/shop-faster-and-save-money-with-built-in-tools-in-microsoft-edge/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "It's 11 p.m. Fifteen tabs are open, the reviews don't agree, and you've checked the price three times. Then, just when you think you're done, a promo code box appears with a code you don't have. So, you keep shopping, long past the point you wanted t",
-   "status": "",
-   "tags": [
-    "Uncategorized"
    ]
   },
   {
@@ -6029,29 +6049,6 @@
    "summary": "We&#8217;re pleased to introduce preview support for Power Pages sites built with web templates and Liquid (non-SPA or traditional portals). With the Power Pages plugin for GitHub Copilot CLI and Claude Code, describe the site you want to create or edit. The...",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-11-05",
-   "ts": 1793912145,
-   "title": "Microsoft Foundry extension for Azure Developer CLI is generally available",
-   "url": "https://devblogs.microsoft.com/foundry/microsoft-foundry-azure-developer-cli-ga/",
-   "source": "Microsoft Foundry blog",
-   "source_id": "foundry_blog",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Set up, test, evaluate, and deploy hosted agents with the generally available Microsoft Foundry extension for Azure Developer CLI, keeping agent and deployment configuration alongside your code.",
-   "status": "",
-   "tags": [
-    "Microsoft Foundry",
-    "agent-framework",
-    "azd",
-    "azure-developer-cli",
-    "ci-cd",
-    "evaluations",
-    "Hosted Agents"
-   ]
   },
   {
    "date": "2026-11-05",
