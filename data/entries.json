@@ -1,6 +1,184 @@
 {
- "generated_at": "2026-12-11 19:59 UTC",
+ "generated_at": "2026-12-12 13:49 UTC",
  "entries": [
+  {
+   "date": "2026-12-12",
+   "ts": 1797045624,
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Agents",
+    "Security happenings"
+   ],
+   "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs)....",
+   "status": "",
+   "tags": [
+    "ARTEX",
+    "CVE-2026-105519",
+    "CVE-2026-142748",
+    "Vulnerability"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797030139,
+   "title": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Use natural language when building a workflow from scratch in the Teams Workflows app. Describe what you want to automate, and AI helps create the workflow steps for you to review and refine. GA date: February CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Desktop",
+    "Mac"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797030139,
+   "title": "Microsoft Teams: Refresh your deck without resharing",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582951",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Keep your presentation on track even when your content evolves on the fly. If a teammate fixes a number or updates a slide while you\u2019re presenting in PowerPoint Live, click Refresh. Your deck updates in place, so you can keep going without resharing it. GA...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Desktop",
+    "Mac"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797030139,
+   "title": "Microsoft Clipchamp: A seamless new recording experience with voiceovers in Clipchamp",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581722",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Introducing a faster, more reliable recording experience that feels like a natural part of the Clipchamp editor. The new inline recorder makes it easier to capture your screen, camera, or audio while staying connected to your editing Introducing an updated...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Clipchamp",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797030139,
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Modern Invoicing",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580476",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Brings contract information, invoice lines, and billable transactions together in a more streamlined project invoice experience. Billing teams can review financial information and make supported line-detail adjustments with less navigation, helping them...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797030139,
+   "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Purview",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797030139,
+   "title": "Work IQ: Enterprise profiles in Work IQ",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Work IQ",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797030139,
+   "title": "Dynamics 365 Business Central: Governance & Administration - Match sandbox database configuration to production",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=574127",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Match to production lets administrators temporarily match a sandbox environment's database configuration to that of a typical production environment for up to 72 hours. This enables more realistic performance testing and migration validation without requiring...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Business Central",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797025218,
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP. NET on . NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.",
+   "status": "",
+   "tags": [
+    "ASP.NET",
+    "CVE-2026-105519",
+    "CVE-2026-142748"
+   ]
+  },
   {
    "date": "2026-12-11",
    "ts": 1797008724,
@@ -1808,22 +1986,6 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
-   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
-   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
-   "status": "",
-   "tags": [
-    "PC",
-    "Accessibility"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
    "title": "What\u2019s new in Microsoft Security: December 2026",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
    "source": "Microsoft Security blog",
@@ -1837,6 +1999,22 @@
    "tags": [
     "In the Loop",
     "Microsoft Agent 365"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
+   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
+   "status": "",
+   "tags": [
+    "PC",
+    "Accessibility"
    ]
   },
   {
@@ -3734,151 +3912,6 @@
     "Worldwide (Standard Multi-Tenant)",
     "GCC",
     "Dynamics 365 Commerce",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Dynamics 365 Supply Chain Management: ATP with customer & product lead time",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581798",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "This feature adds lead times set per customer or per product to the ATP promise date, so the date reflects how each customer and each item is actually served. Customer lead time: time that applies to everything shipped to a given customer, such as agreed...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Dynamics 365 Supply Chain Management",
-    "Desktop",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Dynamics 365 Supply Chain Management: Configurable ATP with Receipt Control",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581797",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "This feature lets a business choose which incoming supply counts when the system calculates available-to-promise (ATP), so delivery promises match its own order-promising policy. It is in preview from version 10.0.50. It allows business to design ATP...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Dynamics 365 Supply Chain Management",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Microsoft Power Platform governance and administration: Unify finance and operations system administrator user and role management in Power Platform admin center",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581777",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Administrators can now manage system administrator users and security roles for both finance and operations apps and Dataverse from a single, unified experience in Power Platform admin center. Instead of switching between the finance and operations Users and...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Power Platform governance and administration",
-    "Dynamics 365 Finance and Operations cross-app",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Dynamics 365 Human Resources: Agent onboarding for new employees",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581772",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Business value Onboarding in Dynamics 365 Human Resources spans several pages and two people: HR administrators hire the candidate, enroll leave and set compensation, while the new employee completes personal details, address, emergency contacts and...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Human Resources",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Dynamics 365 Project Operations: Enable Project Revenue recognition using cost estimate instead of EAC (estimate at complete)",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580871",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "When you enable the Enable Project Revenue recognition using the cost estimate instead of the EAC (estimate at complete) setting, you activate this feature. Uses the original project estimate for PoC calculations: Delivers stable, predictable revenue without...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Microsoft Viva - Viva Glint: Enhanced multi-attribute report exports",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580455",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Enhancements that are a part of this release expand who can use the Multi-attribute report export, increases the supported scale, and gives authorized users more control over the questions and attributes included. GA date: January CY2027",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Microsoft Viva",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Dynamics 365 Field Service: Plan further ahead with 180-day hourly schedule board view",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579966",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Scheduling teams planning work over several months need to see upcoming bookings while retaining an hourly view of their schedules. The current hourly view supports up to 28 days. The planned extended view is designed to help teams review bookings across a...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Field Service",
     "Web"
    ]
   },
@@ -5861,26 +5894,6 @@
    ]
   },
   {
-   "date": "2026-11-17",
-   "ts": 1794874121,
-   "title": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Microsoft Threat Intelligence observed a high-volume phishing campaign using Microsoft 365 outage-themed lures to target organizations across multiple sectors worldwide.",
-   "status": "",
-   "tags": [
-    "Credential theft",
-    "Incident Response",
-    "Phishing",
-    "Social engineering"
-   ]
-  },
-  {
    "date": "2026-11-16",
    "ts": 1794866737,
    "title": "Announcing new builds for 16 November 2026",
@@ -5894,26 +5907,6 @@
    "tags": [
     "PC",
     "Windows Insider Program"
-   ]
-  },
-  {
-   "date": "2026-11-13",
-   "ts": 1794605504,
-   "title": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting.",
-   "status": "",
-   "tags": [
-    "Credential theft",
-    "Lateral movement",
-    "Malware",
-    "Vulnerability"
    ]
   },
   {
