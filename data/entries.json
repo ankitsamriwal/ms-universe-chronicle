@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12 18:48 UTC",
+ "generated_at": "2026-12-13 13:47 UTC",
  "entries": [
   {
    "date": "2026-12-12",
@@ -229,6 +229,24 @@
    "status": "",
    "tags": [
     "Blizzard"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797006600,
+   "title": "Turn quality insights into growth with coaching and development in the Quality Evaluation Agent",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents",
+    "MLOps"
+   ],
+   "summary": "Learn how the Quality Evaluation Agent in Dynamics 365 Contact Center turns quality insights into coaching and development opportunities.",
+   "status": "",
+   "tags": [
+    "AI"
    ]
   },
   {
@@ -821,19 +839,6 @@
   {
    "date": "2026-12-08",
    "ts": 1796749200,
-   "title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "Your real-time data is already flowing through Azure Event Hubs. Now you can bring that stream into Microsoft Fabric without creating another copy for the eventstream's default stream.&nbsp; Today, we're announcing&nbsp; Azure Event Hubs shortcuts to...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-12-08",
-   "ts": 1796749200,
    "title": "What\u2019s new in Dynamics 365 Commerce: Turn changing buying behavior into profitable growth",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce/",
    "source": "Dynamics 365 blog",
@@ -847,6 +852,19 @@
    "tags": [
     "AI"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796749200,
+   "title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Your real-time data is already flowing through Azure Event Hubs. Now you can bring that stream into Microsoft Fabric without creating another copy for the eventstream's default stream.&nbsp; Today, we're announcing&nbsp; Azure Event Hubs shortcuts to...",
+   "status": "",
+   "tags": []
   },
   {
    "date": "2026-12-08",
@@ -5177,21 +5195,6 @@
    "status": "",
    "tags": [
     "Microsoft Foundry"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1795019400,
-   "title": "Microsoft Contact Center Intelligence now generally available: Transform customer interactions",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/microsoft-contact-center-intelligence-now-generally-available-transform-customer-interactions/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Microsoft Contact Center Intelligence is now generally available, helping organizations bring AI-powered agents, omnichannel experiences, enterprise knowledge, and intelligent automation to the contact centers they already use.",
-   "status": "",
-   "tags": [
-    "AI"
    ]
   },
   {
