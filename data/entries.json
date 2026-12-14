@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-13 18:18 UTC",
+ "generated_at": "2026-12-14 06:36 UTC",
  "entries": [
+  {
+   "date": "2026-12-13",
+   "ts": 1797193532,
+   "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Microsoft is introducing a new way to consume Fabric called&nbsp; on-demand billing . This includes a new F0 SKU , enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F SKU with the flexibility...",
+   "status": "",
+   "tags": []
+  },
   {
    "date": "2026-12-12",
    "ts": 1797045624,
@@ -839,6 +852,19 @@
   {
    "date": "2026-12-08",
    "ts": 1796749200,
+   "title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Your real-time data is already flowing through Azure Event Hubs. Now you can bring that stream into Microsoft Fabric without creating another copy for the eventstream's default stream.&nbsp; Today, we're announcing&nbsp; Azure Event Hubs shortcuts to...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796749200,
    "title": "What\u2019s new in Dynamics 365 Commerce: Turn changing buying behavior into profitable growth",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce/",
    "source": "Dynamics 365 blog",
@@ -852,19 +878,6 @@
    "tags": [
     "AI"
    ]
-  },
-  {
-   "date": "2026-12-08",
-   "ts": 1796749200,
-   "title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "Your real-time data is already flowing through Azure Event Hubs. Now you can bring that stream into Microsoft Fabric without creating another copy for the eventstream's default stream.&nbsp; Today, we're announcing&nbsp; Azure Event Hubs shortcuts to...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-12-08",
@@ -2004,6 +2017,19 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
+   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
    "title": "What\u2019s new in Microsoft Security: December 2026",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
    "source": "Microsoft Security blog",
@@ -2034,19 +2060,6 @@
     "PC",
     "Accessibility"
    ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
-   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-12-03",
@@ -3360,19 +3373,6 @@
    "tags": [
     "AI"
    ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796061996,
-   "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "Microsoft is introducing a new way to consume Fabric called&nbsp; on-demand billing . This includes a new F0 SKU , enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F SKU with the flexibility...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-11-30",
