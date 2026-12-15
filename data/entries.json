@@ -1,6 +1,324 @@
 {
- "generated_at": "2026-12-14 06:36 UTC",
+ "generated_at": "2026-12-15 13:44 UTC",
  "entries": [
+  {
+   "date": "2026-12-15",
+   "ts": 1797293277,
+   "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583088",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "DoD",
+    "SharePoint",
+    "SharePoint Syntex",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "ts": 1797293277,
+   "title": "Microsoft Teams: Detect third-party applications capturing Teams meeting audio",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582982",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Teams admins can enable detection of third-party applications capturing Teams meeting audio on participants' devices. This capability helps meeting participants identify potential unauthorized audio capture, improving awareness of meeting privacy risks and...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "Microsoft Teams",
+    "Desktop",
+    "Mac"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "ts": 1797293277,
+   "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582729",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Users whose organization has enabled Copilot Credits can choose which AI model Copilot in SharePoint and OneDrive uses, and set how much reasoning effort it applies, from Light to Max. Auto remains the default and is included with Microsoft 365 Copilot;...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "OneDrive",
+    "SharePoint",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "ts": 1797293277,
+   "title": "Dynamics 365 Finance: Multi-ledgers",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582258",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "This feature will enable organizations to maintain up to two active parallel ledgers alongside a legal entity\u2019s primary ledger. Each parallel ledger will provide a separate accounting view, configured with a currency, fiscal calendar, chart of accounts, and...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Finance",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "ts": 1797293277,
+   "title": "Dynamics 365 Finance: Ledger posting rules",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582256",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Ledger posting rules centralize posting-account configuration in rule sets organized by chart of accounts. Each rule set determines the main accounts used for supported document types. Ledger assignments let you schedule when a rule set takes effect....",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Finance",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "ts": 1797293277,
+   "title": "Dynamics 365 Supply Chain Management: Prospect to Cash with Dual-write Async",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581775",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Faster, more scalable prospect to cash with dual-write async Sales and operations teams can now run the prospect-to-cash process between Dynamics 365 Sales and Dynamics 365 Supply Chain Management with dual-write async. Quotations, orders and invoices sync in...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "Dynamics 365 Supply Chain Management",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "ts": 1797293277,
+   "title": "Dynamics 365 Supply Chain Management: Advanced Backorder Management",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581774",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "**Advanced Backorder Management **makes backorders a fully managed process in Dynamics 365 Supply Chain Management. You decide how unfulfilled sales orders are handled, manage delivery dates as supply changes, and customers are kept informed. **What's new **-...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "Dynamics 365 Supply Chain Management",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "ts": 1797293277,
+   "title": "Power Apps: Use the modern Attachments control in production canvas apps",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580453",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "The modern Attachments control is planned to reach general availability for canvas apps. Makers can add, download, and remove files through a Fluent attachment experience, use the control in forms or standalone, and save changes with SubmitForm or Power Fx....",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Power Apps",
+    "Mobile",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "ts": 1797293277,
+   "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579900",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "ts": 1797285936,
+   "title": "Announcing new builds for 14 December 2026",
+   "url": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "Hey Windows Insiders, We have new Beta and Experimental (Future Platforms) builds today, and expect to share more this week on the other builds. Github Learn publishing is currently down so we will be posting all of today's builds release notes to t",
+   "status": "",
+   "tags": [
+    "PC",
+    "Windows Insider Program"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "ts": 1797278400,
+   "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Point Snowflake, PyIceberg, and other Iceberg readers at your existing tables through OneLake shortcuts, with no data copies and no changes to your source files. Your Iceberg tables may already live in Amazon S3, Azure Data Lake Storage, or Google Cloud...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-14",
+   "ts": 1797274800,
+   "title": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Business events are most useful when they represent meaningful application conditions, such as a sales proposal that requires approval, an order that passes validation, or a payment that needs follow-up. With User Data Functions in Microsoft Fabric,...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-14",
+   "ts": 1797273907,
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Agents",
+    "DevSecOps",
+    "Security happenings"
+   ],
+   "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.",
+   "status": "",
+   "tags": [
+    "ARTEX",
+    "Credential theft",
+    "Malware",
+    "Supply chain attack"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "ts": 1797273590,
+   "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+   "url": "https://azure.microsoft.com/updates?id=580100",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "Databases",
+    "Hybrid + multicloud",
+    "Azure Database for PostgreSQL",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "ts": 1797267612,
+   "title": "Continue reading: MAI Transcribe in Dragon Copilot: Powering 10 million clinical conversations a month",
+   "url": "https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/",
+   "source": "Microsoft AI news",
+   "source_id": "mai_news",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents",
+    "MAI models"
+   ],
+   "summary": "",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-14",
+   "ts": 1797266197,
+   "title": "More control for developers over focus, media, and performance in complex web apps",
+   "url": "https://blogs.windows.com/msedgedev/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "Imagine you're typing into a search box when a customer support chat finishes loading and suddenly moves your cursor into its own input. Or you close a video panel, only to hear the audio continue playing. Small interruptions like these can make an o",
+   "status": "",
+   "tags": [
+    "Uncategorized",
+    "Web Platform"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "ts": 1797260400,
+   "title": "OneLake and the Open Lakehouse: Celebrating progress and what's next for Apache Iceberg, Polaris, and Ossie (Incubating)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/OneLake-and-the-Open-Lakehouse-Celebrating-progress-and-what-s/ba-p/5465560",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Making open data truly open across formats, engines, catalogs, and AI. The future of data and AI is open, and the momentum behind open data technologies has never been stronger. Over the past few years, Apache Iceberg &nbsp;has emerged as a foundational...",
+   "status": "",
+   "tags": []
+  },
   {
    "date": "2026-12-13",
    "ts": 1797193532,
@@ -38,26 +356,6 @@
   {
    "date": "2026-12-11",
    "ts": 1797030139,
-   "title": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Use natural language when building a workflow from scratch in the Teams Workflows app. Describe what you want to automate, and AI helps create the workflow steps for you to review and refine. GA date: February CY2027",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Desktop",
-    "Mac"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "ts": 1797030139,
    "title": "Microsoft Teams: Refresh your deck without resharing",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582951",
    "source": "Microsoft 365 roadmap",
@@ -65,6 +363,28 @@
    "family": "Modern Work",
    "lenses": [],
    "summary": "Keep your presentation on track even when your content evolves on the fly. If a teammate fixes a number or updates a slide while you\u2019re presenting in PowerPoint Live, click Refresh. Your deck updates in place, so you can keep going without resharing it. GA...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Microsoft Teams",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797030139,
+   "title": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Use natural language when building a workflow from scratch in the Teams Workflows app. Describe what you want to automate, and AI helps create the workflow steps for you to review and refine. GA date: February CY2027",
    "status": "In development",
    "tags": [
     "In development",
@@ -2017,6 +2337,22 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
+   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
+   "status": "",
+   "tags": [
+    "PC",
+    "Accessibility"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
    "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
    "source": "Fabric updates blog",
@@ -2043,22 +2379,6 @@
    "tags": [
     "In the Loop",
     "Microsoft Agent 365"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
-   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
-   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
-   "status": "",
-   "tags": [
-    "PC",
-    "Accessibility"
    ]
   },
   {
@@ -2094,10 +2414,10 @@
     "General Availability",
     "Preview",
     "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Desktop",
-    "Mac",
-    "Web"
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Microsoft Teams"
    ]
   },
   {
@@ -3589,107 +3909,6 @@
    ]
   },
   {
-   "date": "2026-11-26",
-   "ts": 1795652214,
-   "title": "Dynamics 365 Finance: Finance explorer skill",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581793",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "This provides the end-to-end traceability of document relationships across the order to cash. GA date: June CY2027 Preview date: March CY2027",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "ts": 1795652214,
-   "title": "Dynamics 365 Finance: Enable Parameter-Based Configuration for Customer Prepayments",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581783",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "The Prepayment customer invoice feature can be enabled per legal entity/country region. GA date: December CY2026",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "ts": 1795652214,
-   "title": "Dynamics 365 Finance: Explorer Skill",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581782",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "This feature provides the end-to-end traceability of document relationships across order to cash. GA date: June CY2027 Preview date: March CY2027",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "ts": 1795652214,
-   "title": "Dynamics 365 Human Resources: Simplify HR case management with employee self-service",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581756",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Enable employees to conveniently create, manage, and track HR-related cases through the Employee Self-Service (ESS) experience in Dynamics 365 Human Resources. Employees can submit HR inquiries, report issues, and request assistance for scenarios related to...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Human Resources",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "ts": 1795652214,
-   "title": "Microsoft Viva: Access Management for Copilot Analytics",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578862",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Admins can now manage who has access to Viva Insights - Copilot Analytics, and what they can do, directly in the product. The new Access Management experience brings role assignment and permissions into one place for Global administrators, AI administrators...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Microsoft Viva",
-    "Web"
-   ]
-  },
-  {
    "date": "2026-11-25",
    "ts": 1795648460,
    "title": "[In preview] Public Preview: ECMP Nexthop",
@@ -3852,85 +4071,6 @@
     "AI",
     "Agent Experience",
     "AX"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Microsoft Teams: Share HDMI content on both room displays outside of meetings",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582052",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Make presentations easier to see from anywhere in the room, even when you're not in a Teams meeting. On Microsoft Teams Rooms on Android with dual displays, content you share through an HDMI connection can now appear on both screens at once. You can start or...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Microsoft Teams: External bot detection and activity reports in Admin Center",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582050",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Admins should be able to track the detection and meeting access activity of external bots in the meetings and events hosted in their tenant. GA date: February CY2027 Preview date: January CY2027",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Microsoft Teams",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "SharePoint: Organization-wide page templates",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581865",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "We are introducing organization-wide page templates in SharePoint, enabling organizations to provide reusable, approved starting points for page creation across sites within a tenant. Managed centrally in the SharePoint site associated with your...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "SharePoint",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795565431,
-   "title": "Dynamics 365 Commerce: UTGST Tax support in Commerce [India Tax Localization]",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581799",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "This feature adds UTGST (Union Territory Goods and Services Tax) to the Commerce channel - store Commerce/POS/Trade POS and e\u2011commerce transactions in union territories. What UTGST is: For union territories in India that don't have a legislature, the GST...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Dynamics 365 Commerce",
-    "Web"
    ]
   },
   {
@@ -4538,19 +4678,6 @@
   },
   {
    "date": "2026-11-23",
-   "ts": 1795456800,
-   "title": "Tune the performance of your medallion pipeline in Fabric Data Warehouse",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Tune-the-performance-of-your-medallion-pipeline-in-Fabric-Data/ba-p/5377545",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "Coauthor - Artur Vieira Part 5 of a series on medallion architecture with Fabric Data Warehouse&nbsp; Measure first, then tune the layer that is actually slow&nbsp; The first four posts covered how to choose a pattern, build the Bronze, Silver, and Gold...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-23",
    "ts": 1795454672,
    "title": "Continue reading: RL infrastructure at Microsoft AI",
    "url": "https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai/",
@@ -4561,19 +4688,6 @@
     "MAI models"
    ],
    "summary": "",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-11-23",
-   "ts": 1795447147,
-   "title": "Scalar User-defined functions (UDFs) in Microsoft Fabric Data Warehouse (Generally Available)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Scalar-User-defined-functions-UDFs-in-Microsoft-Fabric-Data/ba-p/5399753",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "T-SQL scalar user-defined functions (UDFs) are now generally available in Microsoft Fabric Data Warehouse and the SQL analytics endpoint. During preview, scalar UDFs gained support for procedural T-SQL and additional query shapes through Expression Block...",
    "status": "",
    "tags": []
   },
@@ -4794,19 +4908,6 @@
     "managed-compute",
     "open-models"
    ]
-  },
-  {
-   "date": "2026-11-20",
-   "ts": 1795178700,
-   "title": "On-premises data gateway November 2026 release",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-November-2026-release/ba-p/5430005",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "The November 2026 release of the on-premises data gateway (version 3000.342) continues our commitment to secure, reliable and accessible connectivity between on-premises data sources and Microsoft Fabric services. This release focuses on strengthening gateway...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-11-20",
@@ -5630,25 +5731,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794948966,
-   "title": "[In preview] Generally Available: Private endpoint support for Azure HorizonDB clusters",
-   "url": "https://azure.microsoft.com/updates?id=574153",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "You can now connect to Azure HorizonDB clusters privately through Azure Private Link, using a private IP address from your virtual network. Private DNS integration makes connection setup easier, while the option to disable public access keeps database tra",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Databases",
-    "Azure HorizonDB",
-    "Microsoft Ignite",
-    "Feature"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794940843,
    "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
    "url": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
@@ -5873,59 +5955,6 @@
     "Microsoft Fabric",
     "Microsoft Ignite",
     "Microsoft IQ"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794927600,
-   "title": "The risks of device code authentication for AI coding agents",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Agents",
-    "Security happenings"
-   ],
-   "summary": "Lab research shows how device code phishing, a technique that applies to any device-flow client, can extend to AI coding agents, using GitHub Copilot CLI as an illustrative example.",
-   "status": "",
-   "tags": [
-    "CI/CD",
-    "Phishing",
-    "Social engineering",
-    "Token theft"
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "ts": 1794866737,
-   "title": "Announcing new builds for 16 November 2026",
-   "url": "https://blogs.windows.com/windows-insider/2026/11/16/announcing-new-builds-for-16-november-2026/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "Hello Windows Insiders, Today, we\u2019re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta:",
-   "status": "",
-   "tags": [
-    "PC",
-    "Windows Insider Program"
-   ]
-  },
-  {
-   "date": "2026-11-13",
-   "ts": 1794593109,
-   "title": "Announcing new builds for 13 November 2026",
-   "url": "https://blogs.windows.com/windows-insider/2026/11/13/announcing-new-builds-for-13-november-2026/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "Hello Windows Insiders, Today, we\u2019re releasing new Windows 11 Insider Preview builds to the Beta (26H1), Experimental (26H1) and Experimental (Future Platforms) channels only. We will provide updates on the regular Beta and Experimental channels n",
-   "status": "",
-   "tags": [
-    "PC",
-    "Windows Insider Program"
    ]
   },
   {
