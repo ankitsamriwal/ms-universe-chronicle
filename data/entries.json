@@ -1,6 +1,300 @@
 {
- "generated_at": "2026-12-15 21:38 UTC",
+ "generated_at": "2026-12-16 13:27 UTC",
  "entries": [
+  {
+   "date": "2026-12-16",
+   "ts": 1797380733,
+   "title": "Microsoft Agent 365: FinOps - Agent value metrics",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents",
+    "FinOps"
+   ],
+   "summary": "Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes....",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft 365 admin center",
+    "Microsoft Copilot (Microsoft 365)",
+    "Microsoft Copilot Studio",
+    "Microsoft Agent 365"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797380109,
+   "title": "SharePoint: Prompt Gallery in Copilot",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583101",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts for common SharePoint tasks. It helps users get started quickly, discover what Copilot can do across sites, pages, lists, and libraries, and customize prompts to fit their needs. Users...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "SharePoint",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379944,
+   "title": "Dynamics 365 Contact Center: Human assist",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576304",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Empower contact center representatives with AI-powered assistance during customer conversations. Human assist analyzes the ongoing interaction and uses your configured knowledge, instructions, and tools to provide contextual suggested responses, resolution...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Contact Center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379877,
+   "title": "Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579904",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent. GA date: December CY2026 Preview date: November CY2026",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379866,
+   "title": "Power Automate: Built-in Power Automate credential vault",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579908",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Power Automate will introduce a secure, built-in credential store for desktop flows, providing a first-party option for storing and using credentials directly within Power Automate. Makers can securely manage credentials without setting up or maintaining an...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Power Automate",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379856,
+   "title": "Power Automate: Remote monitoring and controlling of unattended machine runs",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579909",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "AIOps"
+   ],
+   "summary": "Power Automate will enable users to remotely monitor and control unattended desktop flow runs directly from Power Automate. Users can view the live execution of a desktop flow and remotely interact with the machine when needed, making it easier to...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Power Automate",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379747,
+   "title": "Microsoft Dataverse: Support Customer Managed Key (CMK) in Sovereign Clouds",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580463",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Customer-managed key (CMK) for Microsoft Dataverse and Power Platform environments will be supported in sovereign clouds. Admins in these clouds can encrypt environment data with their own key, stored in Azure Key Vault, and keep control of key lifecycle...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "GCC",
+    "DoD",
+    "Microsoft Dataverse",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379737,
+   "title": "Dynamics 365 Customer Insights: Enhanced security controls for Customer Insights - Data administrators",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580467",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Customer Insights - Data introduces additional administrative controls that allow super administrators to disable selected product features at the environment level. These controls help organizations tailor the capabilities available to users based on their...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Data",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379539,
+   "title": "Dynamics 365 Customer Insights: Make a copy of a Customer Insights - Data environment",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580469",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Dynamics 365 Customer Insights - Data introduces application lifecycle management capabilities that enable administrators to copy an existing Customer Insights - Data environment, and edit data sources to keep development, pre-production and production...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Data",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379528,
+   "title": "Dynamics 365 Customer Insights: Compare configurations across Customer Insights - Data environments",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580471",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Dynamics 365 Customer Insights - Data introduces a configuration comparison report that enables administrators to identify differences between two Customer Insights - Data instances. The report provides a clear view of configuration differences, helping...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Customer Insights - Data",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379438,
+   "title": "Planner: Manual task dependencies for unified plans",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581738",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Microsoft Planner is adding manual task dependencies to unified plans, enabling users to define relationships between tasks and understand how work is connected across a plan. Users can create the four standard dependency types: Finish-to-Start,...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Planner",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379415,
+   "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581894",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Organizations can securely deploy AI agents to access and interact with Dataverse data by using enterprise\u2011managed Microsoft Entra agent identities. This feature enables Entra agent applications to be provisioned as Dataverse agent application users with...",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "General Availability",
+    "Preview",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Microsoft Copilot (Microsoft 365)",
+    "Microsoft Dataverse"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379396,
+   "title": "Dynamics 365 Contact Center: Orchestrate conversation distribution with natural language playbooks",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582055",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Conversation orchestration in Dynamics 365 Contact Center keeps every conversation actively managed throughout its lifecycle, from initiation through resolution. Instead of applying fixed rules at different stages of a conversation journey, conversation...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "GCC",
+    "Microsoft Copilot (Microsoft 365)",
+    "Dynamics 365 Contact Center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797379375,
+   "title": "Outlook: Status bar in Outlook for Windows and web",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583068",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Get key information at a glance with the new status bar at the bottom of Outlook. View item and unread counts for the current folder, see your reminder count, and quickly adjust your zoom level\u2014all without leaving your inbox. GA date: January CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Outlook",
+    "Desktop",
+    "Web"
+   ]
+  },
   {
    "date": "2026-12-15",
    "ts": 1797364800,
@@ -80,6 +374,29 @@
   },
   {
    "date": "2026-12-15",
+   "ts": 1797354008,
+   "title": "CI/CD for prompt agents in Microsoft Foundry",
+   "url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
+   "source": "Microsoft Foundry blog",
+   "source_id": "foundry_blog",
+   "family": "AI & Copilot",
+   "lenses": [
+    "DevSecOps"
+   ],
+   "summary": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live.",
+   "status": "",
+   "tags": [
+    "Agents",
+    "Foundry Agent Service",
+    "Microsoft Foundry",
+    "agent-versioning",
+    "cicd",
+    "github-actions",
+    "prompt-agents"
+   ]
+  },
+  {
+   "date": "2026-12-15",
    "ts": 1797354000,
    "title": "One stream to many tables: Simplifying event routing with Schema-aware Eventstreams (Preview)",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-stream-to-many-tables-Simplifying-event-routing-with-Schema/ba-p/5466591",
@@ -108,6 +425,25 @@
     "AI & ML",
     "GitHub Copilot",
     "sustainability"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "ts": 1797300321,
+   "title": "Foundry Local and ONNX Runtime repository update",
+   "url": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
+   "source": "Microsoft Foundry blog",
+   "source_id": "foundry_blog",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "Foundry Local and ONNX Runtime repositories are restored.",
+   "status": "",
+   "tags": [
+    "Microsoft Foundry",
+    "Foundry Local",
+    "Local AI",
+    "on-device",
+    "onnxruntime"
    ]
   },
   {
@@ -401,6 +737,26 @@
   },
   {
    "date": "2026-12-14",
+   "ts": 1797267600,
+   "title": "The path from AI spend to AI value runs through your infrastructure",
+   "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+   "source": "Azure blog",
+   "source_id": "azure_blog",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.",
+   "status": "",
+   "tags": [
+    "AI + machine learning",
+    "DevOps",
+    "Management and governance",
+    "Migration",
+    "Copilot",
+    "FinOps"
+   ]
+  },
+  {
+   "date": "2026-12-14",
    "ts": 1797266197,
    "title": "More control for developers over focus, media, and performance in complex web apps",
    "url": "https://blogs.windows.com/msedgedev/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/",
@@ -413,6 +769,25 @@
    "tags": [
     "Uncategorized",
     "Web Platform"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "ts": 1797264018,
+   "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app",
+   "url": "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app/",
+   "source": "Microsoft Foundry blog",
+   "source_id": "foundry_blog",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Start from a scenario, build your agent with Copilot, then test and deploy it to Foundry Agent Service\u2014with the Foundry canvas alongside the conversation where you work. The plugin for Microsoft Foundry is now generally available in the GitHub Copilot app. It...",
+   "status": "",
+   "tags": [
+    "Agents",
+    "Foundry Agent Service",
+    "Microsoft Foundry"
    ]
   },
   {
@@ -475,6 +850,26 @@
     "CVE-2026-105519",
     "CVE-2026-142748",
     "Vulnerability"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797030139,
+   "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Purview",
+    "Web"
    ]
   },
   {
@@ -554,26 +949,6 @@
     "General Availability",
     "Worldwide (Standard Multi-Tenant)",
     "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "ts": 1797030139,
-   "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Security & Identity",
-   "lenses": [],
-   "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Purview",
     "Web"
    ]
   },
@@ -2103,6 +2478,26 @@
   {
    "date": "2026-12-04",
    "ts": 1796343424,
+   "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582559",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Purview",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ts": 1796343424,
    "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
    "source": "Microsoft 365 roadmap",
@@ -2284,26 +2679,6 @@
     "Worldwide (Standard Multi-Tenant)",
     "GCC",
     "Dynamics 365 Contact Center",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "ts": 1796343424,
-   "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582559",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Security & Identity",
-   "lenses": [],
-   "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Purview",
     "Web"
    ]
   },
@@ -3485,171 +3860,6 @@
   {
    "date": "2026-11-30",
    "ts": 1796082975,
-   "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582254",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Meeting recordings and notes now automatically inherit your meeting\u2019s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "GCC",
-    "GCC High",
-    "DoD",
-    "Microsoft Teams",
-    "Android",
-    "Desktop"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "Dynamics 365 Sales: Configure the fields AI-powered Data Enrichment updates and test the agent before rollout",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582072",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "AI-powered Data Enrichment now shows admins which fields the agent updates and lets them test it on a sample email or meeting before sellers see any suggestions. Both are available automatically in the Data Enrichment settings, so admins can tune the agent on...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Sales",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "Dynamics 365 Project Operations: Project Level Policy Documents",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581902",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Lets projects use their own time, expense, and material policy documents when the Approvals Agent reviews submitted entries. Project-specific rules can reflect individual customer agreements or delivery requirements, while organization-wide policies remain...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "Microsoft Teams: Make hybrid meetings feel like everyone's in the room",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581892",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Help remote attendees see who's in the room and feel like part of the conversation. In meetings in Teams Rooms on Android with Cloud IntelliFrame, Teams recognizes you, adds you to the meeting roster and adjusts camera views to frame the people in the room....",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581795",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Customize how citations are copied Choose whether citations are included when you copy a Copilot response. Keep Copy with sources turned on to include citations with your copied content, making it easier to preserve and reference the original sources. Turn it...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "Power Automate: Find UI elements visually with computer vision in desktop flows",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581789",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "Power Automate for desktop brings computer vision to UI automation. Desktop flows can now see the screen the way a person does. They find buttons, fields and other elements by how they look, not only by an app's internal structure. Makers can automate screens...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Power Automate",
-    "Desktop"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "Power Automate: Automatically create and maintain tests for desktop flows with AI assisted testing",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581788",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "The AI assisted testing feature automatically creates test cases for desktop flows in Power Automate for desktop. As makers create new flows or change their flows, AI monitors the flow and either creates new tests or updates existing tests to keep them in...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Power Automate",
-    "Desktop"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "Power Automate: Get help while you build desktop flows with AI assisted authoring",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581787",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "AI-assisted authoring works alongside makers as they build desktop flows. It points out issues early and explains errors, design problems, and rule violations in plain language, then guides makers step-by-step to fix them. Makers can also ask questions about...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Power Automate",
-    "Desktop"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
    "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
    "source": "Microsoft 365 roadmap",
@@ -3659,70 +3869,13 @@
     "Agents"
    ],
    "summary": "Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The...",
-   "status": "In development",
+   "status": "General Availability",
    "tags": [
-    "In development",
+    "Rolling out",
     "General Availability",
     "Worldwide (Standard Multi-Tenant)",
     "Microsoft Viva",
     "Microsoft Copilot (Microsoft 365)",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "Dynamics 365 Customer Insights - Data: Monitor capacity and quota usage",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580485",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "A new Quota page in Dynamics 365 Customer Insights - Data provides administrators with a centralized view of their organization's unified persons entitlement and current usage. The quota page shows the total usage across all the Customer Insights - Data...",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Data",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "PowerPoint: Customize your Presenter view layout",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579891",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "New controls in Presenter view will let you reposition and resize the speaker notes, set speaker notes to a specific text size, and customize the position of slides and notes into a view that works for you. The existing layout will remain the default unless...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "PowerPoint",
-    "Desktop"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "Dynamics 365 Contact Center: Let representatives set next presence to handle routing of work items",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577395",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "When enabled by administrators, next presence lets service representatives schedule a future presence status, such as Away , Do Not Disturb , or Offline , while they are still handling active customer conversations. When a representative selects a new...",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Contact Center",
     "Web"
    ]
   },
@@ -3938,72 +4091,6 @@
     "ARTEX",
     "Frontier AI models",
     "Supply chain attack"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "ts": 1795652214,
-   "title": "Microsoft Teams: Open and collaborate on Pages in Teams",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580886",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "When someone shares a page in chat or a channel, you can open it in Teams, edit, and discuss with teammates. Open a page in your main Teams window or a new window, whichever works best for you. More info:...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "GCC High",
-    "DoD",
-    "Microsoft Teams"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "ts": 1795652214,
-   "title": "Microsoft Power Platform governance and administration: Create and manage Filter-based Security filters in Power Platform Maker portal",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581895",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Admins and makers can create and manage filters for Filter-based Security through a simplified management experience. Filters define which Dataverse records users can access based on configurable conditions, helping organizations implement scalable,...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "GCC",
-    "GCC High",
-    "DoD",
-    "Microsoft Power Platform governance and administration",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "ts": 1795652214,
-   "title": "Dynamics 365 Finance: Customer Transaction Form Enhancement",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581794",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Redesigning the Customer transaction form to improve the performance and include the Multiledger aspect GA date: March CY2027 Preview date: December CY2026",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Web"
    ]
   },
   {
@@ -5336,23 +5423,6 @@
   },
   {
    "date": "2026-11-18",
-   "ts": 1795021218,
-   "title": "Build once, reuse across your agent fleet: Tools and Toolboxes in Foundry",
-   "url": "https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry/",
-   "source": "Microsoft Foundry blog",
-   "source_id": "foundry_blog",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Connecting one tool to one agent is not hard. The challenge is managing a useful set of tools and agentic capabilities across a fleet of production agents at scale. Every new agent shouldn&#8217;t require you to build the same integrations, copy the same...",
-   "status": "",
-   "tags": [
-    "Microsoft Foundry"
-   ]
-  },
-  {
-   "date": "2026-11-18",
    "ts": 1794960009,
    "title": "[In preview] Public Preview: Immutable snapshots for Azure Disk Storage",
    "url": "https://azure.microsoft.com/updates?id=581503",
@@ -5976,21 +6046,6 @@
   },
   {
    "date": "2026-11-11",
-   "ts": 1794421468,
-   "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
-   "url": "https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/",
-   "source": "Microsoft Foundry blog",
-   "source_id": "foundry_blog",
-   "family": "AI & Copilot",
-   "lenses": [],
-   "summary": "Azure Content Understanding now supports the GPT-5.6, GPT-6, and GPT-6.1 model families, giving you more choices for document, text, speech, and video workflows. This adds to the existing set of supported models like the GPT-5 series. To help customers...",
-   "status": "",
-   "tags": [
-    "Microsoft Foundry"
-   ]
-  },
-  {
-   "date": "2026-11-11",
    "ts": 1794416400,
    "title": "Act faster: hourly alerts for your critical flows, apps, and agents",
    "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/11/act-faster-hourly-alerts-for-your-critical-flows-apps-and-agents/",
@@ -6014,23 +6069,6 @@
    "summary": "Power Apps Public preview: Build flexible file experiences with modern attachments The new modern attachments control gives makers a Fluent file experience that works inside forms or as a standalone control on a canvas.",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-11-09",
-   "ts": 1794254640,
-   "title": "When one pass isn\u2019t enough: agentic mode in Azure Content Understanding",
-   "url": "https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/",
-   "source": "Microsoft Foundry blog",
-   "source_id": "foundry_blog",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Most document analysis takes one efficient pass. Learn how agentic mode gives AI a document-native harness for the hardest tasks, and when to choose it over standard mode. \u201cSome books are to be tasted, others to be swallowed, and some few to be chewed and...",
-   "status": "",
-   "tags": [
-    "Content Understanding Series"
-   ]
   },
   {
    "date": "2026-11-09",
@@ -6352,22 +6390,6 @@
    "summary": "The Dataverse MCP Server now supports custom APIs allowing customers to leverage their existing custom business logic, from their Agents, regardless of where they are hosted.",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-10-26",
-   "ts": 1793030400,
-   "title": "Scale reservoir uncertainty analysis with agile reservoir modeling",
-   "url": "https://azure.microsoft.com/en-us/blog/scale-reservoir-uncertainty-analysis-with-agile-reservoir-modeling/",
-   "source": "Azure blog",
-   "source_id": "azure_blog",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "As subsurface data grows in scale and complexity, teams need a faster, more connected way to transform uncertainty into actionable decisions.",
-   "status": "",
-   "tags": [
-    "Storage",
-    "Microsoft Azure Data Manager for Energy"
-   ]
   },
   {
    "date": "2026-10-26",
