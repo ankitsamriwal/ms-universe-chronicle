@@ -1,6 +1,222 @@
 {
- "generated_at": "2026-12-16 13:27 UTC",
+ "generated_at": "2026-12-17 08:24 UTC",
  "entries": [
+  {
+   "date": "2026-12-17",
+   "ts": 1797466534,
+   "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they\u2019ve visited in Microsoft Edge, such as an article they read last...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Edge",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797465725,
+   "title": "Dynamics 365 Supply Chain Management: Unified Pricing Management: Set prices per price unit for low-value items",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577843",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Businesses that sell small, low-value items, such as fasteners, electronic components or packaging, can maintain prices more easily and accurately, without rounding problems from tiny per-unit prices. With this feature, Unified Pricing Management supports...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Supply Chain Management",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797465717,
+   "title": "Products Dynamics 365 Supply Chain Management: Unified Pricing Management: Attribute-based margin thresholds and tiers for approvals and reporting",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577845",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Pricing managers can set margin controls that match how the business actually sells, instead of one threshold for everything. Each product, channel and customer gets the right margin guardrail. With this feature, pricing managers can define margin thresholds...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Supply Chain Management",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797465669,
+   "title": "Dynamics 365 Finance and Operations cross-app: Access Dynamics 365 ERP apps data in Work IQ",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580466",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Using Work IQ, users will be able to use Copilot Chat, Cowork and Agents to retrieve data from the most commonly used finance and operations entities. This will provide governed access to critical ERP data and operations through natural language. GA date:...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Finance and Operations cross-app",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797465659,
+   "title": "Dynamics 365 Commerce: Enterprise-Grade Infrastructure Readiness for Dynamics 365 Commerce MCP Server",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581729",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "This feature establishes enterprise platform readiness for Dynamics 365 Commerce MCP Server through two core capabilities: Availability of per-CSU MCP : Each Commerce Scale Unit (CSU) exposes a Commerce MCP endpoint; enabling agent-ready access to the mapped...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Commerce",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797458724,
+   "title": "Announcing Experimental build for 16 December 2026",
+   "url": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "Hello Windows Insiders, Today, we\u2019re releasing a new Windows 11 Insider Preview build to the Experimental channel, following Monday\u2019s releases to the Beta, Beta (26H1) and Experimental (Future Platforms) channels. Release notes can be found her",
+   "status": "",
+   "tags": [
+    "PC",
+    "Windows Insider Program"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797458400,
+   "title": "Why semantic model AI readiness comes first in conversational analytics",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "When I ask business users what they want from AI in Power BI, the answer is usually some version of, \u201cLet me ask a question and get the right number.\u201d To give that answer, Copilot has to resolve choices that a report author normally makes once at design time:...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797444000,
+   "title": "Use Google BigQuery data with Power BI through Microsoft Fabric Mirroring",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-Google-BigQuery-data-with-Power-BI-through-Microsoft-Fabric/ba-p/5449302",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "A warehouse decision should not have to become a reporting decision. If your team has invested in BigQuery to prepare and manage its data, adopting Power BI should not mean rebuilding that warehouse in another platform\u2014or maintaining a separate copy workflow...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797442304,
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "This step-by-step guide will help you make and improve the skills you use every day.",
+   "status": "",
+   "tags": [
+    "AI & ML",
+    "GitHub Copilot",
+    "VS Code",
+    "AI agents"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797440751,
+   "title": "Edge makes the most of your memory with improved sleeping tabs",
+   "url": "https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "Sleeping tabs have been quietly saving memory in Microsoft Edge since their debut in 2020 . With new improvements, we're now able to return even more memory b",
+   "status": "",
+   "tags": [
+    "Uncategorized",
+    "performance",
+    "Sleeping Tabs",
+    "Tabs"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797440450,
+   "title": "Announcing the Microsoft Store Awards 2026 winners",
+   "url": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "The Microsoft Store Awards celebrate the apps and games that set a high bar for experiences on Windows. This year\u2019s winners show that great Windows experiences can take many forms, from tools that help people create and l",
+   "status": "",
+   "tags": [
+    "PC"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797440400,
+   "title": "Define the outcome, boundaries, and validation for Project Osmos tasks (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Define-the-outcome-boundaries-and-validation-for-Project-Osmos/ba-p/5462259",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "A retail company lands orders in a Fabric Lakehouse every night. Finance asks for a daily revenue table that reconciles completed orders. An engineer asks Project Osmos to \u201cclean the orders and build a revenue table.\u201d The task finishes, and the table exists,...",
+   "status": "",
+   "tags": []
+  },
   {
    "date": "2026-12-16",
    "ts": 1797380733,
@@ -855,6 +1071,26 @@
   {
    "date": "2026-12-11",
    "ts": 1797030139,
+   "title": "Work IQ: Enterprise profiles in Work IQ",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Work IQ",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797030139,
    "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
    "source": "Microsoft 365 roadmap",
@@ -949,26 +1185,6 @@
     "General Availability",
     "Worldwide (Standard Multi-Tenant)",
     "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "ts": 1797030139,
-   "title": "Work IQ: Enterprise profiles in Work IQ",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [],
-   "summary": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Work IQ",
-    "Microsoft Copilot (Microsoft 365)",
     "Web"
    ]
   },
@@ -1920,19 +2136,6 @@
   },
   {
    "date": "2026-12-07",
-   "ts": 1796680800,
-   "title": "Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "When a query in Fabric Data Warehouse runs slower than usual, the first question is usually simple: was the warehouse busy? Until now, Query Insights could tell you whether a SQL pool was under pressure, but not how much of its compute it was actually using....",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-12-07",
    "ts": 1796679158,
    "title": "Hosted agents on your own AKS cluster, in public preview",
    "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
@@ -2783,19 +2986,6 @@
   },
   {
    "date": "2026-12-03",
-   "ts": 1796320800,
-   "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your existing reports, notebooks, and...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-12-03",
    "ts": 1796317328,
    "title": "Continue reading: MAI Transcribe 2.5: The new frontier of speech recognition",
    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
@@ -2836,15 +3026,18 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
-   "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
+   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
    "lenses": [],
-   "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads...",
+   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
    "status": "",
-   "tags": []
+   "tags": [
+    "PC",
+    "Accessibility"
+   ]
   },
   {
    "date": "2026-12-03",
@@ -2862,22 +3055,6 @@
    "tags": [
     "In the Loop",
     "Microsoft Agent 365"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
-   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
-   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
-   "status": "",
-   "tags": [
-    "PC",
-    "Accessibility"
    ]
   },
   {
@@ -3727,83 +3904,6 @@
   },
   {
    "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Dynamics 365 Customer Insights - Data: Enhanced Addresses and Brands and Interests enrichments",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580486",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Enhanced Addresses and Brands and Interests enrichments are now generally available in Dynamics 365 Customer Insights - Data. Enhanced Addresses helps improve the accuracy and completeness of customer address information, while Brands and Interests enriches...",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Data",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Dynamics 365 Customer Insights - Data: Simplify segment creation for marketers by hiding unwanted tables and columns",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580484",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Administrators can configure which tables and columns are visible to users when creating segments in Dynamics 365 Customer Insights - Data. By hiding irrelevant or unnecessary data, administrators can provide a more focused segmentation experience without...",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Data",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Dynamics 365 Project Operations: Withhold and release retention on project invoices",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579964",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "In construction, engineering, infrastructure, and facilities management, customers often withhold a percentage of each invoice, called retention or retainage, until the work is certified complete. Until now, Project Operations billed the full value of...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Dynamics 365 Contact Center: Microsoft Teams presence sync",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577886",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Customers who are using both Dynamics 365 Contact Center and Microsoft Teams often find their representatives getting interrupted by an incoming voice conversation from other tool while they are in active conversation on one tool. Microsoft Teams presence...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Contact Center",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
    "ts": 1796164497,
    "title": "Threat actors use AI-assisted framework to target Linux systems",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
@@ -3855,28 +3955,6 @@
    "status": "",
    "tags": [
     "Gartner Magic Quadrant"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796082975,
-   "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The...",
-   "status": "General Availability",
-   "tags": [
-    "Rolling out",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Viva",
-    "Microsoft Copilot (Microsoft 365)",
-    "Web"
    ]
   },
   {
@@ -4201,25 +4279,6 @@
     "Company news",
     "News & insights",
     "GitHub Shop"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795618800,
-   "title": "How to choose the next safe step in application modernization",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.",
-   "status": "",
-   "tags": [
-    "AI & ML",
-    "GitHub Copilot",
-    "application modernization"
    ]
   },
   {
@@ -5921,21 +5980,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794939656,
-   "title": "Microsoft Ignite 2026: Building Windows for the next era of work",
-   "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "Every major shift in computing has changed what people can do at work, and",
-   "status": "",
-   "tags": [
-    "PC"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794939600,
    "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
    "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
@@ -5969,40 +6013,6 @@
    "summary": "",
    "status": "",
    "tags": []
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794939358,
-   "title": "Windows security at Ignite 2026: Start secure, protect what matters, prepare for AI",
-   "url": "https://blogs.windows.com/windowsexperience/2026/11/17/windows-security-at-ignite-2026-start-secure-protect-what-matters-prepare-for-ai/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "AI is changing the threat landscape as fast as it is changing the way we work. Attackers are using AI to find vulnerabilities, build exploits and scale their campaigns faster than ever, shrinking the time between a weakness being dis",
-   "status": "",
-   "tags": [
-    "PC"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794939301,
-   "title": "Enterprise Deployment of Governed Agents on Windows",
-   "url": "https://blogs.windows.com/windowsdeveloper/2026/11/17/enterprise-deployment-of-governed-agents-on-windows/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "As AI agents become more capable, they promise substantial productivity gains across enterprise workflows. At the same time, they can collapse familiar execution boundaries and introduce new risk paths\u2014from agent to human, agent to agent, agent to",
-   "status": "",
-   "tags": [
-    "PC"
-   ]
   },
   {
    "date": "2026-11-17",
