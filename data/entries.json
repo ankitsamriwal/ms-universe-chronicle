@@ -1,6 +1,159 @@
 {
- "generated_at": "2026-12-17 08:24 UTC",
+ "generated_at": "2026-12-18 08:11 UTC",
  "entries": [
+  {
+   "date": "2026-12-17",
+   "ts": 1797550450,
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+   "status": "",
+   "tags": [
+    "AI & ML",
+    "GitHub Copilot",
+    "AI",
+    "AI models",
+    "code review",
+    "automation"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797541636,
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.",
+   "status": "",
+   "tags": [
+    "Frontier AI models",
+    "Vulnerability"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797536781,
+   "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+   "url": "https://azure.microsoft.com/updates?id=583641",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Announcing the GA of 'Service Tags as inbound rules' support for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in Azure network security perimeter is now generally available. This capab",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "Networking",
+    "Azure Private Link",
+    "Features",
+    "Security"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797534000,
+   "title": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Co-authors&nbsp; Wallenius Wilhelmsen: Jon Terje Tj\u00f8nn (Lead Data Architect), Shuang Wu (Data Engineering Lead), Prateek Vadodaria (Data Governance Lead) Microsoft: Anu Venkataraman (Senior Program Manager), Christian Farestveit (Senior Cloud Solution...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797531448,
+   "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+   "url": "https://azure.microsoft.com/updates?id=583435",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates . NET applications from System. Data. SqlClient to Microsoft. Data. SqlClient, or upgrades older Microsoft. Data. SqlClient versions. It builds a baseline, maps release-note changes...",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "Databases",
+    "Hybrid + multicloud",
+    "Azure SQL Database",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797530400,
+   "title": "Beyond row counts: Benchmarking Project Osmos (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Beyond-row-counts-Benchmarking-Project-Osmos-Preview/ba-p/5465905",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "A pipeline can process every row and still make the wrong decision. It can merge two different customers, fill a review queue with rows nobody can act on, or fail a requirement it was never given. Row counts catch none of these. To see how Project Osmos , the...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797526800,
+   "title": "Plan your Fabric governance architecture with policies (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and workloads should be available, who can use them, and where. Fabric policies help put those...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797525258,
+   "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+   "url": "https://azure.microsoft.com/updates?id=571509",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without r",
+   "status": "In preview",
+   "tags": [
+    "In preview",
+    "Databases",
+    "Hybrid + multicloud",
+    "Azure Database for PostgreSQL",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797497360,
+   "title": "Introducing near real-time data refresh for Power Pages",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/",
+   "source": "Power Platform blog",
+   "source_id": "powerplatform_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Keeping information up to date is essential for delivering seamless digital experiences. When data changes in Dataverse, customers and partners interacting with your Power Pages website expect to see those updates without unnecessary delays. We&#8217;re...",
+   "status": "",
+   "tags": []
+  },
   {
    "date": "2026-12-17",
    "ts": 1797466534,
@@ -169,6 +322,23 @@
     "GitHub Copilot",
     "VS Code",
     "AI agents"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797440971,
+   "title": "The Expense Agent in Dynamics 365 Business Central is now generally available",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent/",
+   "source": "Dynamics 365 blog",
+   "source_id": "d365_blog",
+   "family": "Business Apps (D365)",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "The Expense Agent in Microsoft Dynamics 365 Business Central is now generally available, bringing AI-powered automation to expense reporting. It helps businesses simplify expense management, reduce manual work, and streamline everyday financial processes.",
+   "status": "",
+   "tags": [
+    "AI"
    ]
   },
   {
@@ -1708,21 +1878,6 @@
   },
   {
    "date": "2026-12-09",
-   "ts": 1796839268,
-   "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Data agents in Microsoft Fabric let people ask questions about their data in plain language. Behind every answer, the agent has to turn that question into the right SQL or DAX query. For new or complex questions, the agent needs to explore the schema, reason...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-12-09",
    "ts": 1796839200,
    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
    "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
@@ -1868,34 +2023,6 @@
     "Regions & Datacenters",
     "Feature"
    ]
-  },
-  {
-   "date": "2026-12-08",
-   "ts": 1796752800,
-   "title": "Strengthening security in Microsoft Fabric: Outbound Access Protection expands to more workloads",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Protecting sensitive data and preventing unauthorized data movement are critical priorities for organizations adopting modern analytics platforms. As organizations bring more data and analytics workloads into Microsoft Fabric, they need consistent security...",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-12-08",
-   "ts": 1796749200,
-   "title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "Your real-time data is already flowing through Azure Event Hubs. Now you can bring that stream into Microsoft Fabric without creating another copy for the eventstream's default stream.&nbsp; Today, we're announcing&nbsp; Azure Event Hubs shortcuts to...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-12-08",
@@ -3026,22 +3153,6 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
-   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
-   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
-   "status": "",
-   "tags": [
-    "PC",
-    "Accessibility"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
    "title": "What\u2019s new in Microsoft Security: December 2026",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
    "source": "Microsoft Security blog",
@@ -3055,6 +3166,22 @@
    "tags": [
     "In the Loop",
     "Microsoft Agent 365"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
+   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
+   "status": "",
+   "tags": [
+    "PC",
+    "Accessibility"
    ]
   },
   {
@@ -4266,23 +4393,6 @@
   },
   {
    "date": "2026-11-25",
-   "ts": 1795622400,
-   "title": "Art of play in the age of AI",
-   "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers.",
-   "status": "",
-   "tags": [
-    "Company news",
-    "News & insights",
-    "GitHub Shop"
-   ]
-  },
-  {
-   "date": "2026-11-25",
    "ts": 1795607166,
    "title": "Do inconsistent docs hurt AI coding agents?",
    "url": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
@@ -5073,23 +5183,6 @@
   },
   {
    "date": "2026-11-20",
-   "ts": 1795194000,
-   "title": "Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for SIEM",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "We're honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Security Information and Event Management (SIEM).",
-   "status": "",
-   "tags": [
-    "Gartner Magic Quadrant"
-   ]
-  },
-  {
-   "date": "2026-11-20",
    "ts": 1795186844,
    "title": "Serve open models in production with Foundry Managed Compute",
    "url": "https://devblogs.microsoft.com/foundry/managed-compute-ga/",
@@ -5332,23 +5425,6 @@
     "Azure Databricks",
     "Microsoft Ignite",
     "Announcement"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "ts": 1795024820,
-   "title": "Business Applications in Work IQ is now generally available",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/business-applications-work-iq-generally-available/",
-   "source": "Dynamics 365 blog",
-   "source_id": "d365_blog",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Business Applications in Work IQ is now generally available, grounding Microsoft Copilot and agents in Dynamics 365 and Power Platform business data, processes, and permissions.",
-   "status": "",
-   "tags": [
-    "AI"
    ]
   },
   {
@@ -5830,65 +5906,6 @@
     "Compute",
     "Virtual Machines",
     "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794954929,
-   "title": "[In preview] Public Preview: Azure SQL DB Hyperscale Cross Database Querying",
-   "url": "https://azure.microsoft.com/updates?id=579221",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "Native cross-database queries in Azure SQL Database Hyperscale let applications access and join data across databases in the same Hyperscale elastic pool on a logical server, using familiar T-SQL three-part names such as `database.schema.object`. This ena",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Databases",
-    "Hybrid + multicloud",
-    "Azure SQL Database",
-    "Microsoft Ignite",
-    "Feature"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794952661,
-   "title": "[Launched] Generally Available: Near-instant provisioning for Azure DocumentDB clusters",
-   "url": "https://azure.microsoft.com/updates?id=579349",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "Now the M10 to M30 computer tiers are available for near-instant provisioning. Historically, the free tier in Azure DocumentDB was made available for instant provisioning. The goal was to help you get started without having to wait for 10-15 minutes for",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "Databases",
-    "Azure DocumentDB",
-    "Microsoft Ignite",
-    "Feature"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794949205,
-   "title": "[Launched] Generally Available: Confidential VMs with Intel TDX support on AKS",
-   "url": "https://azure.microsoft.com/updates?id=581130",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Security & Identity",
-   "lenses": [],
-   "summary": "Customers standardized on Intel Trust Domain Extensions (TDX) for attestation and hardware confidentiality can't run those workloads on AKS Confidential VM node pools today, because CVM node images only support AMD SEV-SNP. AKS Confidential VM node pools",
-   "status": "Launched",
-   "tags": [
-    "Launched",
-    "Compute",
-    "Containers",
-    "Azure Kubernetes Service (AKS)",
-    "Microsoft Ignite",
-    "Feature"
    ]
   },
   {
@@ -6418,21 +6435,6 @@
     "Visual Studio Code",
     "postgresql"
    ]
-  },
-  {
-   "date": "2026-10-23",
-   "ts": 1792791294,
-   "title": "AI that understands your business: Dataverse and Work IQ at PPCC 2026",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/23/dataverse-and-workiq-ppcc-2026/",
-   "source": "Power Platform blog",
-   "source_id": "powerplatform_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "With business applications in Work IQ, now in public preview, Copilot and agents understand your business too.",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-10-20",
