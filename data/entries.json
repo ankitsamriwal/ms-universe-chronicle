@@ -1,6 +1,240 @@
 {
- "generated_at": "2026-12-18 08:11 UTC",
+ "generated_at": "2026-12-19 07:52 UTC",
  "entries": [
+  {
+   "date": "2026-12-18",
+   "ts": 1797635716,
+   "title": "SharePoint: Target news notifications to a specific audience",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583626",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "SharePoint",
+    "Microsoft Viva"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797635716,
+   "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "AI & Copilot",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Edge",
+    "Microsoft Copilot (Microsoft 365)",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797635716,
+   "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime. This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Power Platform governance and administration",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797635277,
+   "title": "Dynamics 365 Business Central: Finland - Install Finland localization as an extension to the base app",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573622",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "The localized version for Finland is available as a set of extensions on the W1 base app. This version includes a data upgrade feature to simplify the transition from the previous localization. This release moves the product closer to full delocalization, so...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Business Central",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797622902,
+   "title": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/",
+   "source": "Power Platform blog",
+   "source_id": "powerplatform_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Dataverse storage for agent activity. Choose actions that match your data's purpose. Three choices: keep data needed for active work, retain required history, or remove data with no remaining business or compliance need.",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797618125,
+   "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+   "url": "https://azure.microsoft.com/updates?id=583590",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "Private network gateway for Azure Databricks is now generally available. It connects Azure Databricks serverless compute to resources in a customer's virtual network (VNet), and to networks connected to it, through a single managed gateway. Customers can",
+   "status": "Launched",
+   "tags": [
+    "Launched",
+    "AI + machine learning",
+    "Analytics",
+    "Azure Databricks",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797614149,
+   "title": "Moving to post-quantum cryptography with Windows",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "How Windows helps organizations protect sensitive data with post-quantum cryptography algorithms and APIs, available today Cryptography is the foundation",
+   "status": "",
+   "tags": [
+    "Uncategorized"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797613225,
+   "title": "Strengthening security through modernization",
+   "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+   "source": "Azure blog",
+   "source_id": "azure_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.",
+   "status": "",
+   "tags": [
+    "Databases",
+    "Hybrid + multicloud",
+    "Management and governance",
+    "Migration",
+    "Security"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797613200,
+   "title": "Accelerating the transition to stronger cryptography",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.",
+   "status": "",
+   "tags": [
+    "Quantum"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797613200,
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797609600,
+   "title": "Adding custom CodeQL queries to Code Scanning",
+   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "DevSecOps"
+   ],
+   "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
+   "status": "",
+   "tags": [
+    "Security",
+    "GitHub Security Lab",
+    "CodeQL"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797606000,
+   "title": "On-premises data gateway December 2026 release",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "The December 2026 release of the on-premises data gateway (version 3000.346) continues our commitment to secure, reliable, and accessible connectivity between on-premises data sources and Microsoft Fabric services. This release focuses on strengthening...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-18",
+   "ts": 1797596822,
+   "title": "Power Platform Git integration support for Power Pages",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/",
+   "source": "Power Platform blog",
+   "source_id": "powerplatform_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "DevSecOps"
+   ],
+   "summary": "We&#8217;re excited to announce the general availability of Power Platform Git integration for Power Pages. You can connect a Power Pages site in the development environment to an Azure DevOps Git repository, then commit site changes and pull your...",
+   "status": "",
+   "tags": []
+  },
   {
    "date": "2026-12-17",
    "ts": 1797550450,
@@ -108,6 +342,26 @@
    "summary": "A pipeline can process every row and still make the wrong decision. It can merge two different customers, fill a review queue with rows nobody can act on, or fail a requirement it was never given. Row counts catch none of these. To see how Project Osmos , the...",
    "status": "",
    "tags": []
+  },
+  {
+   "date": "2026-12-17",
+   "ts": 1797526800,
+   "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+   "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+   "source": "Azure blog",
+   "source_id": "azure_blog",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.",
+   "status": "",
+   "tags": [
+    "AI + machine learning",
+    "DevOps",
+    "Management and governance",
+    "AI",
+    "Datacenter",
+    "Generative AI"
+   ]
   },
   {
    "date": "2026-12-17",
@@ -290,6 +544,26 @@
    "summary": "When I ask business users what they want from AI in Power BI, the answer is usually some version of, \u201cLet me ask a question and get the right number.\u201d To give that answer, Copilot has to resolve choices that a report author normally makes once at design time:...",
    "status": "",
    "tags": []
+  },
+  {
+   "date": "2026-12-16",
+   "ts": 1797454800,
+   "title": "Sovereignty you can verify: How Microsoft and Intel\u00ae build trust into every layer",
+   "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+   "source": "Azure blog",
+   "source_id": "azure_blog",
+   "family": "Security & Identity",
+   "lenses": [],
+   "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.",
+   "status": "",
+   "tags": [
+    "Compute",
+    "Containers",
+    "Hybrid + multicloud",
+    "Azure confidential computing",
+    "Generative AI",
+    "Microsoft Sovereign Cloud"
+   ]
   },
   {
    "date": "2026-12-16",
@@ -825,8 +1099,8 @@
    "summary": "Foundry Local and ONNX Runtime repositories are restored.",
    "status": "",
    "tags": [
-    "Microsoft Foundry",
     "Foundry Local",
+    "Microsoft Foundry",
     "Local AI",
     "on-device",
     "onnxruntime"
@@ -1616,19 +1890,6 @@
    "tags": [
     "Security"
    ]
-  },
-  {
-   "date": "2026-12-10",
-   "ts": 1796936687,
-   "title": "Share ontologies across organizations with IQ Sharing (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Share-ontologies-across-organizations-with-IQ-Sharing-Preview/ba-p/5464304",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "Organizations everywhere are deploying agents to boost productivity. To turn data into reliable insights, those agents need context: what each entity represents and how entities relate to each other. The people who produce the data understand that meaning...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-12-10",
@@ -3153,6 +3414,22 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
+   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "source": "Windows blog",
+   "source_id": "windows_blog",
+   "family": "Windows & Devices",
+   "lenses": [],
+   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
+   "status": "",
+   "tags": [
+    "PC",
+    "Accessibility"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ts": 1796317200,
    "title": "What\u2019s new in Microsoft Security: December 2026",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
    "source": "Microsoft Security blog",
@@ -3166,22 +3443,6 @@
    "tags": [
     "In the Loop",
     "Microsoft Agent 365"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
-   "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
-   "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
-   "status": "",
-   "tags": [
-    "PC",
-    "Accessibility"
    ]
   },
   {
@@ -3949,88 +4210,6 @@
   },
   {
    "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Dynamics 365 Commerce: Czech Republic EET 2.0 fiscal integration",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581781",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "This feature provides an EFSTA/EFR fiscal integration sample for implementation partners and developers connecting Store Commerce transactions to the Czech Republic's EET 2.0 electronic sales reporting model. The sample uses EFSTA's unified integration...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Commerce",
-    "Android",
-    "Desktop",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Power Platform governance and administration: Route Monitor alert notifications to any connector backed destination",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581767",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "What's changing: Power Platform Monitor alerts no longer have to reach your team only by email. A new \"When an alert fires\" trigger in the Power Platform for Admins V2 connector lets tenant admins build a Power Automate cloud flow that runs whenever an...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Power Platform governance and administration",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Viva: Inline images in discussion posts",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581740",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Viva Engage is introducing support for inline images in discussion posts, making it easier to create rich, visually engaging conversations. Users will be able to insert images directly within the body of a post, alongside text, rather than having images...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Viva",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Clipchamp: Copilot features and interface improvements for Clipchamp Player in web app",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580874",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Enhancements to the Copilot experience in Clipchamp Player help deliver insights from your videos faster on the web. Ask questions, understand key information, and interact with video content through a familiar Microsoft 365 Copilot experience, all without...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Clipchamp",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
    "ts": 1796164497,
    "title": "Threat actors use AI-assisted framework to target Linux systems",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
@@ -4337,58 +4516,6 @@
     "Internet of Things",
     "Azure Functions",
     "Retirements"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795630146,
-   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Agents",
-    "Security happenings"
-   ],
-   "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential...",
-   "status": "",
-   "tags": [
-    "ARTEX"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795626900,
-   "title": "Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Email Security",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "We're honored to share that Microsoft has been named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Email Security, for the second consecutive year.",
-   "status": "",
-   "tags": [
-    "Gartner Magic Quadrant"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "ts": 1795622400,
-   "title": "Art of play in the age of AI",
-   "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [],
-   "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here\u2019s what we can learn through that process as developers.",
-   "status": "",
-   "tags": [
-    "News & insights",
-    "Company news",
-    "GitHub Shop"
    ]
   },
   {
@@ -5892,46 +6019,6 @@
   },
   {
    "date": "2026-11-17",
-   "ts": 1794955250,
-   "title": "[In development] Private Preview: Azure DH/EHasv8 VMs based on 6th Gen AMD EPYC\u2122 (\u201cVenice\u201d) processors",
-   "url": "https://azure.microsoft.com/updates?id=581308",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "We are announcing the preview of the new Azure DHasv8, DHalsv8 and EHasv8-series virtual machines (VMs), powered by 6th Generation AMD EPYC\u2122 (\u201cVenice\u201d) processors. Designed for the next generation of cloud applications, these VMs deliver expanded compute",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "Compute",
-    "Virtual Machines",
-    "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794940843,
-   "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
-   "url": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
-   "source": "Windows blog",
-   "source_id": "windows_blog",
-   "family": "Windows & Devices",
-   "lenses": [],
-   "summary": "https://www.youtube.com/watch?v=eK7msluMltY Summary: Edge for Business is the most used enterprise browser in the world. At Microsoft Ignite 2026, we're introducing new ways for users and agents to get more done. Deeper integrat",
-   "status": "",
-   "tags": [
-    "Uncategorized",
-    "Agent 365",
-    "agentic browsing",
-    "browser data loss prevention",
-    "browser extension security",
-    "browser security for AI",
-    "Cowork in Edge for Business",
-    "enterprise browser"
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "ts": 1794940500,
    "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
    "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
@@ -6207,38 +6294,6 @@
    ]
   },
   {
-   "date": "2026-11-04",
-   "ts": 1793808000,
-   "title": "Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads",
-   "url": "https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/",
-   "source": "Azure blog",
-   "source_id": "azure_blog",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "Azure Failure Prediction and Detection (AFPD) helps reduce interruptions by predicting hardware failures, moving eligible workloads, and notifying customers when action is needed. See what that means for SAP on Azure and other mission-critical workloads.",
-   "status": "",
-   "tags": [
-    "Compute",
-    "Advancing reliability",
-    "Azure HPC"
-   ]
-  },
-  {
-   "date": "2026-11-02",
-   "ts": 1793652742,
-   "title": "The Platform Behind the Next AI Breakthrough",
-   "url": "https://www.wired.com/sponsored/story/the-platform-behind-the-next-ai-breakthrough/",
-   "source": "Azure blog",
-   "source_id": "azure_blog",
-   "family": "AI & Copilot",
-   "lenses": [],
-   "summary": "The next frontier of AI is coming into focus as agents take on longer, more strategic work.",
-   "status": "",
-   "tags": [
-    "AI + machine learning"
-   ]
-  },
-  {
    "date": "2026-11-02",
    "ts": 1793635200,
    "title": "Dataverse goes where you build: Copilot Cowork, coding agents and n8n",
@@ -6286,27 +6341,6 @@
    "tags": []
   },
   {
-   "date": "2026-10-29",
-   "ts": 1793289600,
-   "title": "Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance",
-   "url": "https://azure.microsoft.com/en-us/blog/azure-cloud-hsm-hardware-audit-logging-verifiable-audit-trails-for-security-and-compliance/",
-   "source": "Azure blog",
-   "source_id": "azure_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "AIOps",
-    "Security happenings"
-   ],
-   "summary": "Security, compliance, and operations teams can use this hardware-originated evidence for monitoring, compliance reporting, and forensic investigations.",
-   "status": "",
-   "tags": [
-    "DevOps",
-    "Hybrid + multicloud",
-    "Management and governance",
-    "Security"
-   ]
-  },
-  {
    "date": "2026-10-28",
    "ts": 1793220601,
    "title": "From one prompt to a governed Dataverse app: the Dataverse plugin lands in Copilot Cowork",
@@ -6344,21 +6378,6 @@
     "OIDC",
     "Trusted Publishing"
    ]
-  },
-  {
-   "date": "2026-10-27",
-   "ts": 1793127600,
-   "title": "Invite agentic coauthors to collaborate with you directly in canvas studio!",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/invite-agentic-coauthors-to-collaborate-with-you-directly-in-canvas-studio/",
-   "source": "Power Platform blog",
-   "source_id": "powerplatform_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Today we&#8217;re excited to share big news for canvas app makers: agentic authoring in canvas studio using your GitHub account is now available in preview! In September, the canvas authoring agent plugin became generally available (GA), so you could build...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-10-27",
@@ -6402,19 +6421,6 @@
     "MAI models"
    ],
    "summary": "",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-10-26",
-   "ts": 1793032795,
-   "title": "Custom APIs just landed in the Dataverse MCP Server, Agents just got smarter",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/26/custom-apis-just-landed-in-the-dataverse-mcp-server-agents-just-got-smarter/",
-   "source": "Power Platform blog",
-   "source_id": "powerplatform_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "The Dataverse MCP Server now supports custom APIs allowing customers to leverage their existing custom business logic, from their Agents, regardless of where they are hosted.",
    "status": "",
    "tags": []
   },
