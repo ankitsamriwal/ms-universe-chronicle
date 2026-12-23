@@ -1,6 +1,187 @@
 {
- "generated_at": "2026-12-22 08:50 UTC",
+ "generated_at": "2026-12-23 08:45 UTC",
  "entries": [
+  {
+   "date": "2026-12-23",
+   "ts": 1797996912,
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.",
+   "status": "",
+   "tags": [
+    "AOF",
+    "Credential theft",
+    "Storm"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "ts": 1797993788,
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.",
+   "status": "",
+   "tags": [
+    "CVE-2026-143945",
+    "Node.js",
+    "Remote code execution",
+    "Vulnerability"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "ts": 1797984915,
+   "title": "SharePoint: AI-powered workflows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "SharePoint",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "ts": 1797984915,
+   "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Security & Identity",
+   "lenses": [
+    "Agents",
+    "Security happenings"
+   ],
+   "summary": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "GCC High",
+    "Microsoft Purview",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "ts": 1797984915,
+   "title": "Microsoft Edge: User education for clearing browsing data on exit with policy control",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583416",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Microsoft Edge shows a warning when the browser closes, a notice in the password save and update bubble, and a banner on the Passwords settings page when an organization requires clear browsing data on exit. Administrators can turn these messages on or off...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Edge",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "ts": 1797984814,
+   "title": "Microsoft Purview: Data Loss Prevention-Data Security for non-Microsoft connected apps",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575286",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Security & Identity",
+   "lenses": [
+    "Security happenings"
+   ],
+   "summary": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app ie Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, Cisco Webex. The conditions and applications supported for each of these applications...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Microsoft Purview",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "ts": 1797984676,
+   "title": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582563",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Files shared by users in Teams chats are stored in the Microsoft Teams chat files folder under My Files in OneDrive. This is now a special folder in OneDrive, which means users can rename the folder as they want. GA date: February CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Teams",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "ts": 1797984649,
+   "title": "Planner: Undo and redo in unified plans",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583108",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "You can now undo and redo changes in unified plans in Microsoft Planner. If you make an edit by mistake, such as changing a task's details, moving a task, or deleting something, you can quickly reverse it with undo. If you change your mind, use redo to apply...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "Planner",
+    "Desktop",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "ts": 1797955200,
+   "title": "What if your data analytics agent can learn in between requests?",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "This is a first step toward a self-improving analytics agent.",
+   "status": "",
+   "tags": [
+    "AI & ML",
+    "GitHub Copilot"
+   ]
+  },
   {
    "date": "2026-12-22",
    "ts": 1797904800,
@@ -184,6 +365,22 @@
    "tags": [
     "AI & ML",
     "GitHub Copilot"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "ts": 1797861600,
+   "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world\u2019s hardest problems, from the cloud customers trust",
+   "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "source": "Azure blog",
+   "source_id": "azure_blog",
+   "family": "AI & Copilot",
+   "lenses": [],
+   "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.",
+   "status": "",
+   "tags": [
+    "AI + machine learning",
+    "Microsoft IQ"
    ]
   },
   {
@@ -1708,6 +1905,8 @@
    "status": "",
    "tags": [
     "ARTEX",
+    "CVE-2026-105519",
+    "CVE-2026-142748",
     "Vulnerability"
    ]
   },
@@ -3645,23 +3844,6 @@
    ]
   },
   {
-   "date": "2026-12-03",
-   "ts": 1796265266,
-   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.",
-   "status": "",
-   "tags": [
-    "Malware"
-   ]
-  },
-  {
    "date": "2026-12-02",
    "ts": 1796255907,
    "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
@@ -4258,156 +4440,6 @@
   },
   {
    "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project\u2019s context and outputs to inform chat responses in the...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft 365 app",
-    "Microsoft Copilot (Microsoft 365)",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Power Automate: Invoke LLM with expanded model and tool support in desktop flows",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582057",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "We're expanding the Invoke LLM action in Power Automate for desktop, enabling makers to incorporate AI-powered reasoning, content processing, and tool-based capabilities into their desktop flows. Makers can connect to their preferred AI models, submit natural...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "GCC High",
-    "DoD",
-    "Power Automate"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Clipchamp: Create videos from PowerPoint with Copilot",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582054",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "We're introducing a new way to transform PowerPoint presentations into engaging, shareable videos using Copilot and Clipchamp. Users can create videos directly from PowerPoint, making it easier to repurpose existing presentations into compelling video...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Clipchamp",
-    "Desktop",
-    "Mac"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Dynamics 365 Finance: Financial Close Center",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581966",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Run and steer the financial close in Dynamics 365 Finance from one workspace, with a live view of close progress, risk by legal entity, task dependencies and blockers. Turn your existing close checklist into a period plan, choose which tasks are completed...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Finance",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Power Platform governance and administration: Operational health metrics for Power Pages sites in Power Platform Monitor",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581786",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "What's changing: Power Pages sites now appear in Monitor in the Power Platform admin center. Admins can track site health in the same place they already monitor apps, flows and agents. Each site shows three daily metrics with 30 days of history: Session count...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Power Platform governance and administration",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Power Platform governance and administration: Low-latency alerts and metrics in Monitor",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581785",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "What's changing: Monitor can now check alert rules on business-critical resources every hour instead of once a day. When admins create an alert rule, they can set the Data review period to 1 hour for a supported metric on a specific app, flow or agent. You...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Power Platform governance and administration",
-    "Microsoft 365 admin center",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796164497,
-   "title": "Threat actors use AI-assisted framework to target Linux systems",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.",
-   "status": "",
-   "tags": [
-    "CyberStrike",
-    "Lateral movement",
-    "Linux",
-    "Malware"
-   ]
-  },
-  {
-   "date": "2026-12-01",
    "ts": 1796145980,
    "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
    "url": "https://azure.microsoft.com/updates?id=582081",
@@ -4538,25 +4570,6 @@
    "ts": 1796059800,
    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
-   "status": "",
-   "tags": [
-    "AI & ML",
-    "GitHub Copilot",
-    "GitHub Copilot code review"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796059800,
-   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
    "source": "GitHub blog",
    "source_id": "github_blog",
    "family": "Developer",
@@ -6254,21 +6267,6 @@
    "status": "",
    "tags": [
     "AI + machine learning"
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "ts": 1793894400,
-   "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
-   "url": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/",
-   "source": "Azure blog",
-   "source_id": "azure_blog",
-   "family": "Azure",
-   "lenses": [],
-   "summary": "Discover how Microsoft is accelerating electronic design automation (EDA) workloads with Azure Cobalt 200 VMs. Explore early performance results demonstrating faster simulation, verification, and static timing analysis, along with the benefits of scalable...",
-   "status": "",
-   "tags": [
-    "Compute"
    ]
   },
   {
