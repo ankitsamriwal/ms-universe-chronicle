@@ -1,6 +1,66 @@
 {
- "generated_at": "2026-12-23 08:45 UTC",
+ "generated_at": "2026-12-24 08:48 UTC",
  "entries": [
+  {
+   "date": "2026-12-24",
+   "ts": 1798070452,
+   "title": "Microsoft Edge: Modernized network error pages",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Microsoft Edge is modernizing its built-in network error pages with updated visual styling and accessibility improvements using the latest Edge UI design system. Existing error page functionality, offline behavior, and enterprise policies remain unchanged. GA...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Edge",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "ts": 1798070348,
+   "title": "Power Automate: Auto-recovery of desktop flows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580473",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Power Automate will automatically recover desktop flows after unexpected failures, helping preserve work in progress and minimize the loss of unsaved changes. Makers can quickly resume their work without having to recreate changes made before the failure. GA...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Power Automate",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "ts": 1798064549,
+   "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Agents",
+    "Security happenings"
+   ],
+   "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.",
+   "status": "",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "CyberStrike",
+    "DeepSeek",
+    "Frontier AI models"
+   ]
+  },
   {
    "date": "2026-12-23",
    "ts": 1797996912,
@@ -3812,24 +3872,6 @@
   {
    "date": "2026-12-03",
    "ts": 1796317200,
-   "title": "What\u2019s new in Microsoft Security: December 2026",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "This month\u2019s In the Loop focuses on their practical implications for security, endpoint, and identity teams.",
-   "status": "",
-   "tags": [
-    "In the Loop",
-    "Microsoft Agent 365"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "ts": 1796317200,
    "title": "2026 \u2013 A year in recap \u2013 Windows Accessibility",
    "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
    "source": "Windows blog",
@@ -4391,50 +4433,6 @@
     "GCC High",
     "Planner",
     "Desktop",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Dynamics 365 Commerce: Advanced product search",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582071",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Advanced product search prepares and publishes product data for search in Microsoft Dynamics 365 Commerce. It combines product, variant, channel, and attribute relationships in headquarters to simplify search publishing. Administrators turn on the pipeline...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Supply Chain Management",
-    "Dynamics 365 Commerce",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582069",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft 365 app",
-    "Microsoft Copilot (Microsoft 365)",
     "Web"
    ]
   },
