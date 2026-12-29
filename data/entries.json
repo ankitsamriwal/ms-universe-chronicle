@@ -1,6 +1,327 @@
 {
- "generated_at": "2026-12-28 09:46 UTC",
+ "generated_at": "2026-12-29 09:30 UTC",
  "entries": [
+  {
+   "date": "2026-12-29",
+   "ts": 1798503313,
+   "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583881",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "GCC High",
+    "Microsoft Copilot Studio",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798503313,
+   "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583880",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "GCC",
+    "Microsoft Copilot Studio",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798503313,
+   "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583879",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account. GA date: February CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "GCC High",
+    "Microsoft Copilot Studio",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798503313,
+   "title": "Copilot Studio: Service principal owner for workflows in GCC",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583878",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account. GA date: January CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "GCC",
+    "Microsoft Copilot Studio",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798503313,
+   "title": "Viva Glint: View and export deleted users",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583497",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Glint service admins can view and export a list of eligible deleted users, including deletion details, to support user management, auditing, and reconciliation. The view is read-only and does not restore users. GA date: February CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "Microsoft Viva",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798503313,
+   "title": "Outlook: Select a range of cells in a table column in received email on Outlook on the web and new Outlook for Windows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583235",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "When you receive a table in an email on Outlook Web or New Outlook for Windows, your ability to select content will be much improved. Soon, you will be able to use your mouse to select content in a column, not just content across a row or the whole table. GA...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "Outlook",
+    "Desktop",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798502842,
+   "title": "Dynamics 365 Contact Center: Personalized overflow and transfer experiences for DID overflows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580878",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Enhance DID overflow with more flexible, context-aware actions when a dialed-in user is unable to accept a call. Using Conversation Orchestration playbooks, organizations can tailor the overflow experience based on the dialed user and give callers multiple...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Contact Center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798502742,
+   "title": "Dynamics 365 Project Operations: Enable Scheduled Vendor Invoices Auto-Matching and Confirmation",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582577",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "This feature supports reliable subcontract vendor invoice processing in environments that use asynchronous dual-write. When the feature is enabled, vendor invoice line matching and vendor invoice confirmation are performed through scheduled processing instead...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Project Operations",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798502734,
+   "title": "Outlook: Quick Actions for Calendar Events",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582580",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Enable users to quickly edit, duplicate, RSVP to, and manage events directly from the calendar grid without opening event details. Simply long-press an event when viewing your calendar, and select the action from the context menu. GA date: January CY2027",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "Outlook",
+    "Android",
+    "iOS"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798502651,
+   "title": "Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including GitHub Copilot CLI , Claude Code , Codex , Cursor , and...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Preview",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Power Automate"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798502639,
+   "title": "Power Automate: Replay desktop flow runs in the designer",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582582",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "We're introducing a new debugging experience in Power Automate for desktop that enables makers to open previously executed desktop flow runs directly from the Power Automate portal and replay them in the designer. Instead of investigating execution logs...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Power Automate",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798502633,
+   "title": "Power Automate: Access desktop flow execution logs from external logging systems",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582583",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "We're introducing a new capability that allows organizations to access desktop flow execution logs stored in their own external logging systems directly from Power Automate. Organizations can configure an external logging URL at the environment level. When...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD",
+    "Power Automate",
+    "Desktop"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798502616,
+   "title": "Dynamics 365 Contact Center: Enhanced conversation supervision",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582958",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Conversation supervision and actions are now built into the new supervisor application. Supervisors can see what is happening in any ongoing conversation and take action without switching to another app. Key capabilities include: \u2022 Conversation details: Open...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Contact Center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "ts": 1798477142,
+   "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
+   "url": "https://azure.microsoft.com/updates?id=583246",
+   "source": "Azure updates",
+   "source_id": "azure_updates",
+   "family": "Azure",
+   "lenses": [],
+   "summary": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine",
+   "status": "In preview",
+   "tags": [
+    "In preview",
+    "Databases",
+    "Hybrid + multicloud",
+    "Azure SQL Database",
+    "Feature"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "ts": 1798473600,
+   "title": "Re-architecting GitHub\u2019s DNS: Building a simpler, more resilient stack",
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [],
+   "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro\u2026",
+   "status": "",
+   "tags": [
+    "Engineering",
+    "Architecture & optimization"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "ts": 1798468593,
+   "title": "Plan your Fabric governance architecture with policies (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+   "source": "Fabric updates blog",
+   "source_id": "fabric_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "Co-author with Arunas Baubinas (Senior Consultant, Microsoft) Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and workloads should be available, who...",
+   "status": "",
+   "tags": []
+  },
   {
    "date": "2026-12-24",
    "ts": 1798070452,
@@ -820,19 +1141,6 @@
     "Datacenter",
     "Generative AI"
    ]
-  },
-  {
-   "date": "2026-12-17",
-   "ts": 1797526800,
-   "title": "Plan your Fabric governance architecture with policies (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
-   "source": "Fabric updates blog",
-   "source_id": "fabric_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [],
-   "summary": "Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and workloads should be available, who can use them, and where. Fabric policies help put those...",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-12-17",
@@ -4087,175 +4395,6 @@
   },
   {
    "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Project Operations: Default task grid view",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581760",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Configure consistent, project-ready task grid layouts using reusable Grid View Templates in Dynamics 365 Project Operations. Administrators can define which standard and custom columns appear and their display order, then set an organization-wide default for...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Invoice Editing Updates",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580481",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Enhances the project invoicing experience by allowing billing teams to edit invoice line details and billable transactions directly within the modern invoice form. Users can make individual or bulk updates, review pending charges, and validate adjustments...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Customer Insights - Journeys: Understand account engagement in one view",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582574",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "See how accounts respond to marketing, which people are interacting and where new leads are emerging, all in one account-level view. Spot rising or declining account interest over time, so you know when to engage or adjust your approach. See the latest...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Customer Insights - Journeys: Turn your account strategy into a ready-to-engage audience",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582573",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Turn an account strategy into a people audience. Select accounts or account criteria and reach the associated contacts or leads in their account context. Start with selected accounts or account attributes, such as industry, size or region. Build a segment of...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Customer Insights - Journeys: Engage the right people and nurture target accounts with personalized journeys",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582572",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Create account-aware journeys that preserve the person-account relationship from targeting to follow-up, enabling personalized engagement and accurate attribution. Create account-aware journeys using segment or triggers that support channels, wait conditions,...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys. Add confirmed contacts as...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Reach the right decision-makers across every account. The Target Group skill in&nbsp;Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision. Share your outreach goal and...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Turn an outreach prompt into a reviewed account list. The&nbsp;Account Context skill&nbsp;in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts&nbsp;to engage for your outreach. Describe your...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Dynamics 365 Customer Insights - Journeys",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
    "ts": 1796243222,
    "title": "What\u2019s new in Dynamics 365 Human Resources",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/02/ynamics-365-human-resources-innovations/",
@@ -4328,112 +4467,6 @@
     "Internet of things",
     "Management and governance",
     "Storage"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Teams: See two shared screens side by side in Teams Rooms",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582103",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Keep meetings in Teams Rooms on Android moving with fewer interruptions from passing screen sharing back and forth. You can now view up to two shared screens side by side and switch to an expanded view when you want to focus on one. You can see who is...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Android"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Teams: Share key moments from your large events with Event Highlights",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581727",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Help people quickly catch up on what mattered after your large events in Teams. Event Highlights is coming soon for eligible users and uses AI to create highlights from the transcript of events optimized for scale (previously called town halls). After your...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "GCC High",
-    "DoD",
-    "Microsoft Teams",
-    "Desktop"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Planner: Custom templates in shared and private channels in Microsoft Teams",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582255",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "You can now use custom templates in Planner through shared and private channels in Microsoft Teams. This will let you create and publish a new template or reuse an existing template published to the channel. GA date: February CY2027 Preview date: January...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Teams",
-    "Planner",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Microsoft Copilot (Microsoft 365)",
-    "Desktop",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "ts": 1796169572,
-   "title": "Planner: Search tasks by keyword across task fields, notes, checklists and attachments",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582252",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Modern Work",
-   "lenses": [],
-   "summary": "Filter by keyword in Planner now searches beyond task titles. Find tasks by task fields such as Labels, Bucket, Dates, Priority and custom fields, plus Notes, Checklists and Attachments. Matches are highlighted. Also available in My Day and My Tasks. GA date:...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "GCC High",
-    "Planner",
-    "Desktop",
-    "Web"
    ]
   },
   {
@@ -4561,25 +4594,6 @@
     "Storage",
     "Azure Files",
     "Announcement"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "ts": 1796059800,
-   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
-   "status": "",
-   "tags": [
-    "AI & ML",
-    "GitHub Copilot",
-    "GitHub Copilot code review"
    ]
   },
   {
@@ -6001,24 +6015,6 @@
     "Agents"
    ],
    "summary": "Azure Workload Center for SAP, together with the Azure Copilot Run SAP Agent, is a workload-aware experience, powered by Workload Virtual Instance (WVI) for operating SAP workloads on Azure. Azure Workload Center for SAP helps teams understand workload he",
-   "status": "In preview",
-   "tags": [
-    "In preview",
-    "Microsoft Ignite"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "ts": 1794955590,
-   "title": "[In preview] Limited Preview: Azure Workload Center for Oracle and Azure Copilot Run Oracle Agent",
-   "url": "https://azure.microsoft.com/updates?id=581214",
-   "source": "Azure updates",
-   "source_id": "azure_updates",
-   "family": "AI & Copilot",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "Azure Workload Center for Oracle, together with the Azure Copilot Run Oracle Agent, is a workload-aware experience, powered by Workload Virtual Instance (WVI) for operating Oracle workloads on Azure. Azure Workload Center for Oracle helps teams understand",
    "status": "In preview",
    "tags": [
     "In preview",
