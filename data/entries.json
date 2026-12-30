@@ -1,6 +1,94 @@
 {
- "generated_at": "2026-12-29 09:30 UTC",
+ "generated_at": "2026-12-30 09:17 UTC",
  "entries": [
+  {
+   "date": "2026-12-30",
+   "ts": 1798611900,
+   "title": "Customize Power Pages with Client API: Generally Available",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/customize-power-pages-with-client-api-generally-available/",
+   "source": "Power Platform blog",
+   "source_id": "powerplatform_blog",
+   "family": "Power Platform & Fabric",
+   "lenses": [],
+   "summary": "The Power Pages client API is generally available, giving your scripts a supported way to work with a page without depending on its HTML structure. If you&#8217;ve written custom JavaScript code for a Power Pages site, you&#8217;ve probably used selectors...",
+   "status": "",
+   "tags": []
+  },
+  {
+   "date": "2026-12-30",
+   "ts": 1798588814,
+   "title": "Copilot Studio: Agent triggers for GCCHigh",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583883",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Power Platform & Fabric",
+   "lenses": [
+    "Agents"
+   ],
+   "summary": "Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks. This helps teams reduce manual effort, act sooner,...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "GCC High",
+    "Microsoft Copilot Studio",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798588657,
+   "title": "Dynamics 365 Contact Center: Unlock deeper insights with additional metrics and reporting capabilities in real time streaming analytics",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582810",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Business Apps (D365)",
+   "lenses": [],
+   "summary": "Enhance real-time streaming analytics with additional performance metrics and aggregated business unit insights to help supervisors monitor contact center operations more effectively. Key enhancements include: Additional performance metrics: Monitor Average...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Dynamics 365 Contact Center",
+    "Web"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798588644,
+   "title": "Microsoft Edge: Simpler downloads with completion pop-ups, direct Save As, and Undo for download history removal",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582961",
+   "source": "Microsoft 365 roadmap",
+   "source_id": "m365_roadmap",
+   "family": "Modern Work",
+   "lenses": [],
+   "summary": "Microsoft Edge is updating the downloads experience on Windows and macOS. When \"Ask where to save each file before downloading\" is turned on, Edge will open the system Save As dialog directly, instead of first asking users whether to \u2018Open', 'Save as', or...",
+   "status": "In development",
+   "tags": [
+    "In development",
+    "General Availability",
+    "Worldwide (Standard Multi-Tenant)",
+    "Microsoft Edge",
+    "Desktop",
+    "Mac"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ts": 1798560000,
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "source": "GitHub blog",
+   "source_id": "github_blog",
+   "family": "Developer",
+   "lenses": [],
+   "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+   "status": "",
+   "tags": [
+    "Security"
+   ]
+  },
   {
    "date": "2026-12-29",
    "ts": 1798503313,
@@ -4336,65 +4424,6 @@
   },
   {
    "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Enhance experience for project team members",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581763",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Overview The Enhanced Team Member experience in Dynamics 365 Project Operations provides team members with a centralized experience to track their project bookings, manage assigned tasks, organize their work, and streamline time entry. Team members can view...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Delegate time entries during a specified date range",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581762",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Supported deployments: Project Operations Core and Project Operations Integrated with ERP. Overview Time Entry Delegation in Dynamics 365 Project Operations allows team members to temporarily delegate time entry responsibilities to another user. Delegates can...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Worldwide (Standard Multi-Tenant)",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796255907,
-   "title": "Dynamics 365 Project Operations: Manage task grid column permissions",
-   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581761",
-   "source": "Microsoft 365 roadmap",
-   "source_id": "m365_roadmap",
-   "family": "Business Apps (D365)",
-   "lenses": [],
-   "summary": "Enable granular control over which task grid columns users can edit in Dynamics 365 Project Operations through reusable privilege templates. Administrators can define editable and read-only standard and custom columns, set an organization-wide default, and...",
-   "status": "In development",
-   "tags": [
-    "In development",
-    "General Availability",
-    "Preview",
-    "Worldwide (Standard Multi-Tenant)",
-    "GCC",
-    "Dynamics 365 Project Operations",
-    "Web"
-   ]
-  },
-  {
-   "date": "2026-12-02",
    "ts": 1796243222,
    "title": "What\u2019s new in Dynamics 365 Human Resources",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/02/ynamics-365-human-resources-innovations/",
@@ -4408,25 +4437,6 @@
    "status": "",
    "tags": [
     "AI"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "ts": 1796236234,
-   "title": "How do you build securely when AI is writing more of the code?",
-   "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-   "source": "GitHub blog",
-   "source_id": "github_blog",
-   "family": "Developer",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.",
-   "status": "",
-   "tags": [
-    "Security",
-    "Application security",
-    "application security"
    ]
   },
   {
@@ -6326,21 +6336,6 @@
    "family": "Power Platform & Fabric",
    "lenses": [],
    "summary": "Five years in, PPCC is still built by makers. Explore the ideas, innovations, and community moments that shaped this year\u2019s event.",
-   "status": "",
-   "tags": []
-  },
-  {
-   "date": "2026-10-28",
-   "ts": 1793220601,
-   "title": "From one prompt to a governed Dataverse app: the Dataverse plugin lands in Copilot Cowork",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/28/dataverse-plugin-copilot-cowork/",
-   "source": "Power Platform blog",
-   "source_id": "powerplatform_blog",
-   "family": "Power Platform & Fabric",
-   "lenses": [
-    "Agents"
-   ],
-   "summary": "The Microsoft Dataverse plugin for Copilot Cowork turns a plain-language request into real Dataverse tables, sample data and a published app, with every change approved by you and every action running under your own permissions.",
    "status": "",
    "tags": []
   },
