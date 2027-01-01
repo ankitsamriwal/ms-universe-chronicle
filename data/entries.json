@@ -1,6 +1,23 @@
 {
- "generated_at": "2026-12-31 09:22 UTC",
+ "generated_at": "2027-01-01 09:44 UTC",
  "entries": [
+  {
+   "date": "2026-12-31",
+   "ts": 1798747200,
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "source": "Microsoft Security blog",
+   "source_id": "security_blog",
+   "family": "Security & Identity",
+   "lenses": [
+    "Agents",
+    "MAI models",
+    "Security happenings"
+   ],
+   "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs.",
+   "status": "",
+   "tags": []
+  },
   {
    "date": "2026-12-30",
    "ts": 1798664400,
@@ -2800,21 +2817,6 @@
    "tags": [
     "Security"
    ]
-  },
-  {
-   "date": "2026-12-10",
-   "ts": 1796935038,
-   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-   "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-   "source": "Microsoft Security blog",
-   "source_id": "security_blog",
-   "family": "Security & Identity",
-   "lenses": [
-    "Security happenings"
-   ],
-   "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact.",
-   "status": "",
-   "tags": []
   },
   {
    "date": "2026-12-10",
