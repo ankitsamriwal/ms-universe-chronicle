@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 09:44 UTC",
+ "generated_at": "2027-01-02 09:05 UTC",
  "entries": [
   {
    "date": "2026-12-31",
@@ -6599,21 +6599,6 @@
     "azure canvases",
     "developer tools"
    ]
-  },
-  {
-   "date": "2026-09-03",
-   "ts": 1788444000,
-   "title": "MAI-Transcribe-2",
-   "url": "https://microsoft.ai/models/mai-transcribe-2/",
-   "source": "Microsoft AI news",
-   "source_id": "mai_news",
-   "family": "AI & Copilot",
-   "lenses": [
-    "MAI models"
-   ],
-   "summary": "",
-   "status": "",
-   "tags": []
   }
  ]
 }
